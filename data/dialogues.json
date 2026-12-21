@@ -1,0 +1,858 @@
+[
+  {
+    "id": "dlg_g1_1",
+    "track": "gov_real",
+    "week": 1,
+    "word_id": "g114_2",
+    "title": "Municipal Policy Briefing",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Did you catch the mayor's press conference this morning?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yes, she strongly advocated stricter gun control and community safety programs to lower the crime rate."
+      },
+      {
+        "speaker": "A",
+        "text": "That makes sense. Still, I hope there isn't any ambiguity in how the new rules will be enforced."
+      }
+    ],
+    "question": "What did the mayor publicly support during the press conference?",
+    "options": [
+      "Stricter gun control and safety programs",
+      "Auctioning off old city equipment for charity",
+      "Delaying school tuition installment plans",
+      "Reducing lighting in municipal buildings"
+    ],
+    "answerIndex": 0,
+    "explanation": "對話中提到市長力主 (advocated) 更嚴格的槍枝管制與社區安全計畫，以降低犯罪率。"
+  },
+  {
+    "id": "dlg_g1_2",
+    "track": "gov_real",
+    "week": 1,
+    "word_id": "g114_8",
+    "title": "University Tuition Office",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Excuse me, can I pay my semester tuition in monthly installments?"
+      },
+      {
+        "speaker": "B",
+        "text": "Certainly. Just submit this form before Friday so your payment schedule unfolds smoothly without late fees."
+      },
+      {
+        "speaker": "A",
+        "text": "Thank you, that really elates me—I was worried about paying everything at once."
+      }
+    ],
+    "question": "Why is the student relieved after talking to the staff member?",
+    "options": [
+      "The university agreed to spread out the tuition payments.",
+      "The tuition fee was completely waived for the semester.",
+      "The deadline for submitting forms was moved to next month.",
+      "A charity auction covered half of the student's expenses."
+    ],
+    "answerIndex": 0,
+    "explanation": "學生詢問能否分期繳納學費 (in monthly installments)，承辦人員同意只要週五前交表即可辦理。"
+  },
+  {
+    "id": "dlg_g2_1",
+    "track": "gov_real",
+    "week": 1,
+    "word_id": "g113_3",
+    "title": "Public Relations Strategy",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Reporters keep asking about the factory audit. How should we handle today's briefing?"
+      },
+      {
+        "speaker": "B",
+        "text": "Whatever we do, don't try to divert their attention—that only makes our alibi look suspicious."
+      },
+      {
+        "speaker": "A",
+        "text": "Agreed. Let's showcase the safety upgrades we've already completed instead."
+      }
+    ],
+    "question": "What does Speaker B warn against doing during the briefing?",
+    "options": [
+      "Trying to distract reporters from the audit questions",
+      "Sharing details about the completed safety upgrades",
+      "Collaborating with independent medical inspectors",
+      "Explaining the underlying cause of the delay"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker B 明確警告不要試圖轉移記者注意力 (divert their attention)，否則會顯得更可疑。"
+  },
+  {
+    "id": "dlg_g2_2",
+    "track": "gov_real",
+    "week": 2,
+    "word_id": "g113_11",
+    "title": "Public Health Clinic",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Why are we prioritizing flu shots for seniors and young children this month?"
+      },
+      {
+        "speaker": "B",
+        "text": "Because both groups are especially vulnerable to severe complications when winter arrives."
+      },
+      {
+        "speaker": "A",
+        "text": "True, and it's almost inevitable that infection rates will climb once schools reopen."
+      }
+    ],
+    "question": "Why are seniors and children receiving flu shots first?",
+    "options": [
+      "They face a higher risk of serious illness from the flu.",
+      "They requested vaccinations more frequently than adults.",
+      "The clinic has a surplus of expiring vaccines.",
+      "Adults have already achieved complete immunity."
+    ],
+    "answerIndex": 0,
+    "explanation": "對話指出長者與幼童對流感併發症最為脆弱 (vulnerable)，因此優先施打。"
+  },
+  {
+    "id": "dlg_g3_1",
+    "track": "gov_real",
+    "week": 2,
+    "word_id": "g112_1",
+    "title": "Economic Policy Debate",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Have you seen the proposal to impose a higher tax on luxury imports?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yes, the ministry hopes the extra revenue will help underprivileged families, though some worry it could cripple retail sales."
+      },
+      {
+        "speaker": "A",
+        "text": "Well, they're offering green tax incentives at the same time to balance things out."
+      }
+    ],
+    "question": "What is the government's goal in raising taxes on luxury imports?",
+    "options": [
+      "To fund support programs for disadvantaged households",
+      "To ban all biodegradable packaging materials",
+      "To reduce the deputy minister's administrative budget",
+      "To encourage citizens to travel overseas"
+    ],
+    "answerIndex": 0,
+    "explanation": "對話說明課徵奢侈品稅的額外收入 (revenue) 將用來幫助弱勢家庭 (underprivileged families)。"
+  },
+  {
+    "id": "dlg_g3_2",
+    "track": "gov_real",
+    "week": 2,
+    "word_id": "g112_11",
+    "title": "Project Scheduling",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Our annual environmental audit happens to coincide with the city marathon next weekend."
+      },
+      {
+        "speaker": "B",
+        "text": "Oh no, that means street closures! Should we appoint a deputy coordinator to handle logistics?"
+      },
+      {
+        "speaker": "A",
+        "text": "Good call. Let's finalize the schedule today so nothing gets delayed."
+      }
+    ],
+    "question": "What problem does Speaker A mention about next weekend?",
+    "options": [
+      "Two major events are scheduled for the exact same time.",
+      "The marathon was canceled due to severe weather.",
+      "The deputy coordinator resigned before the audit.",
+      "No biodegradable cups were ordered for the runners."
+    ],
+    "answerIndex": 0,
+    "explanation": "coincide with 表示「同時發生／撞期」，年度環保稽核與城市馬拉松剛好在同一週末。"
+  },
+  {
+    "id": "dlg_g4_1",
+    "track": "gov_real",
+    "week": 3,
+    "word_id": "g111_10",
+    "title": "Crisis Management Meeting",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Our supplier's shipment went awry last quarter, which hurt our delivery timeline."
+      },
+      {
+        "speaker": "B",
+        "text": "That's why we need proactive contingency planning—we must pinpoint supply risks before they hit us."
+      },
+      {
+        "speaker": "A",
+        "text": "Right. Otherwise, one delay becomes a huge liability for our entire team."
+      }
+    ],
+    "question": "What does Speaker B recommend to prevent future delivery failures?",
+    "options": [
+      "Identifying potential supply risks ahead of time",
+      "Waiting until a shipment fails before reacting",
+      "Cutting the team's emergency budget in half",
+      "Ignoring minor delays from overseas suppliers"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker B 建議採取主動應變規劃 (proactive planning)，提前精準找出 (pinpoint) 供應鏈風險。"
+  },
+  {
+    "id": "dlg_g4_2",
+    "track": "gov_real",
+    "week": 3,
+    "word_id": "g111_7",
+    "title": "Academic Journal Review",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Why is the new report on wage inequality so contentious among economists?"
+      },
+      {
+        "speaker": "B",
+        "text": "Many scholars argue the sampling method had glaring flaws, so its policy implications might be misleading."
+      },
+      {
+        "speaker": "A",
+        "text": "I see. They shouldn't succumb to pressure to publish before double-checking the data."
+      }
+    ],
+    "question": "Why are scholars criticizing the new report?",
+    "options": [
+      "Its data collection method contained obvious errors.",
+      "It was written in an overly humorous tone.",
+      "It ignored the history of early industrial workers.",
+      "It was published ten years behind schedule."
+    ],
+    "answerIndex": 0,
+    "explanation": "許多學者認為該報告的抽樣方法有明顯瑕疵 (glaring flaws)，因此極具爭議 (contentious)。"
+  },
+  {
+    "id": "dlg_g5_1",
+    "track": "gov_real",
+    "week": 3,
+    "word_id": "g11x_1",
+    "title": "Marine Biology Podcast",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Scientists have only studied the immortal jellyfish sporadically, yet it could help us understand cell regeneration."
+      },
+      {
+        "speaker": "B",
+        "text": "Does that mean we can eradicate ageing soon?"
+      },
+      {
+        "speaker": "A",
+        "text": "Not yet. Even though its biology is remarkable, keeping the jellyfish alive in labs is surprisingly tough."
+      }
+    ],
+    "question": "What challenge do scientists face when studying the immortal jellyfish?",
+    "options": [
+      "It is very difficult to keep them alive in laboratory conditions.",
+      "They are too large to fit inside research tanks.",
+      "They already outnumber other fish in the ocean.",
+      "Researchers have studied them continuously for a century."
+    ],
+    "answerIndex": 0,
+    "explanation": "對話提到研究燈塔水母只零星進行 (sporadically)，而且在實驗室維持其存活非常困難。"
+  },
+  {
+    "id": "dlg_g5_2",
+    "track": "gov_real",
+    "week": 3,
+    "word_id": "g11x_6",
+    "title": "Guide Dog Training Center",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "How do trainers evaluate puppies in the second stage of guide dog training?"
+      },
+      {
+        "speaker": "B",
+        "text": "The dogs are assessed at regular intervals and checked for a calm temperament around traffic."
+      },
+      {
+        "speaker": "A",
+        "text": "If a dog seems too apprehensive in crowds, does it graduate?"
+      },
+      {
+        "speaker": "B",
+        "text": "Usually not—only candidates with steady nerves make the cut."
+      }
+    ],
+    "question": "What happens if a puppy remains nervous in crowded places?",
+    "options": [
+      "It probably will not qualify to become a guide dog.",
+      "It is sent back to the breeding farm immediately.",
+      "It skips the second stage and joins a handler early.",
+      "It is evaluated only once a year instead."
+    ],
+    "answerIndex": 0,
+    "explanation": "只有性情穩定 (calm temperament) 的犬隻能通過篩選 (make the cut)，過度焦慮 (apprehensive) 者通常不會過關。"
+  },
+  {
+    "id": "dlg_g6_1",
+    "track": "gov_real",
+    "week": 4,
+    "word_id": "g114d_3",
+    "title": "City Tourism Council",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Residents are complaining about overcrowded streets. How will the council counter excessive tourism?"
+      },
+      {
+        "speaker": "B",
+        "text": "We're formulating a new visitor tax and limiting tour group sizes starting next quarter."
+      },
+      {
+        "speaker": "A",
+        "text": "Make sure the policy memo is concise so local businesses understand the rules right away."
+      }
+    ],
+    "question": "What measure is the city taking to manage overcrowding?",
+    "options": [
+      "Introducing a tourist tax and capping tour group sizes",
+      "Offering free hotel allowances to international visitors",
+      "Closing all downtown museums for six months",
+      "Increasing airline flights during peak summer months"
+    ],
+    "answerIndex": 0,
+    "explanation": "市議會透過開徵觀光稅與限制團客人數來反制過度觀光 (counter excessive tourism)。"
+  },
+  {
+    "id": "dlg_g6_2",
+    "track": "gov_real",
+    "week": 4,
+    "word_id": "g115_5",
+    "title": "Corporate Sustainability Briefing",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Fuel prices continue to fluctuate, and our carbon emissions went up this year."
+      },
+      {
+        "speaker": "B",
+        "text": "Is it financially feasible to offset those emissions by funding coastal reforestation?"
+      },
+      {
+        "speaker": "A",
+        "text": "Yes, and employees with over two years of service are eligible to join our volunteer planting days."
+      }
+    ],
+    "question": "How does the company plan to compensate for its higher carbon emissions?",
+    "options": [
+      "By investing in coastal tree-planting projects",
+      "By cutting employee parental leave benefits",
+      "By shutting down its long-haul flight routes",
+      "By extracting raw materials from local forests"
+    ],
+    "answerIndex": 0,
+    "explanation": "公司計畫資助沿海造林計畫來抵銷 (offset) 碳排放。"
+  },
+  {
+    "id": "dlg_g7_1",
+    "track": "gov_real",
+    "week": 4,
+    "word_id": "g114d_5",
+    "title": "Management Coaching",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "I was devastated when my previous startup downsized, but joining this team turned out to be a blessing in disguise."
+      },
+      {
+        "speaker": "B",
+        "text": "I'm glad to hear that! We really applaud your talent for resolving conflicts calmly under pressure."
+      },
+      {
+        "speaker": "A",
+        "text": "Thanks—it really underscores how important clear communication is."
+      }
+    ],
+    "question": "How does Speaker A feel about leaving the previous startup now?",
+    "options": [
+      "It unexpectedly led to a much better opportunity.",
+      "It caused lasting conflict among team members.",
+      "It blurred the boundaries of their career goals.",
+      "It left them without any management experience."
+    ],
+    "answerIndex": 0,
+    "explanation": "a blessing in disguise 意指「因禍得福」，離開前公司反而帶來更好的發展。"
+  },
+  {
+    "id": "dlg_g7_2",
+    "track": "gov_real",
+    "week": 5,
+    "word_id": "g113d_6",
+    "title": "Environmental Forum",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Why is ocean plastic pollution so hard to tackle?"
+      },
+      {
+        "speaker": "B",
+        "text": "Because conventional plastics don't biodegrade—they just break into tiny pieces that marine animals ingest."
+      },
+      {
+        "speaker": "A",
+        "text": "Even with abundant volunteers, scooping microplastics out of the whole ocean isn't realistic."
+      }
+    ],
+    "question": "Why is cleaning up ocean microplastics considered impractical?",
+    "options": [
+      "The plastics break into tiny fragments across vast oceans.",
+      "Marine animals consume all the plastic within days.",
+      "Governments lack volunteers to monitor local beaches.",
+      "Ocean plastics dissolve completely after heavy rainfall."
+    ],
+    "answerIndex": 0,
+    "explanation": "塑膠無法生物分解 (biodegrade)，只會碎成細小微粒遍布廣大海域，極難清理。"
+  },
+  {
+    "id": "dlg_g8_1",
+    "track": "gov_real",
+    "week": 5,
+    "word_id": "g112d_4",
+    "title": "IT Department Expansion",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "We need to recruit three more engineers before we deploy the new cloud platform."
+      },
+      {
+        "speaker": "B",
+        "text": "True, and whoever supervises the rollout must implement strict security checks so we don't risk a data violation."
+      },
+      {
+        "speaker": "A",
+        "text": "Let's allocate a larger proportion of next quarter's budget to cybersecurity testing."
+      }
+    ],
+    "question": "What does Speaker A suggest doing with next quarter's budget?",
+    "options": [
+      "Devoting a bigger share to security testing",
+      "Cutting back on recruiting new IT engineers",
+      "Delaying the cloud deployment until next year",
+      "Replacing the current project supervisor"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker A 提議將下季預算的更大比例 (larger proportion) 撥給資安測試。"
+  },
+  {
+    "id": "dlg_g8_2",
+    "track": "gov_real",
+    "week": 5,
+    "word_id": "g111d_3",
+    "title": "Media Literacy Seminar",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Modern AI tools are much more persuasive than their predecessors from a few years ago."
+      },
+      {
+        "speaker": "B",
+        "text": "That's why students must learn to discern credible journalism from fabricated rumors."
+      },
+      {
+        "speaker": "A",
+        "text": "Absolutely. Clear evidence should always convey the truth better than flashy headlines."
+      }
+    ],
+    "question": "What skill do the speakers say students need most today?",
+    "options": [
+      "Distinguishing reliable reporting from false information",
+      "Building faster AI chatbots than older predecessors",
+      "Writing persuasive headlines for social media",
+      "Memorizing historical journalism guidelines"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker B 強調學生必須學會辨別 (discern) 可信新聞與捏造謠言。"
+  },
+  {
+    "id": "dlg_t1_1",
+    "track": "toeic_new",
+    "week": 1,
+    "word_id": "t4",
+    "title": "Product Launch Coordination",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Have we finalized the travel itinerary for the Tokyo trade show?"
+      },
+      {
+        "speaker": "B",
+        "text": "It's still tentative—we noticed a slight discrepancy in the hotel invoice, so procurement is checking it."
+      },
+      {
+        "speaker": "A",
+        "text": "Let's ask them to expedite that review before we adjourn today."
+      }
+    ],
+    "question": "Why is the trade show itinerary not finalized yet?",
+    "options": [
+      "There is a mismatch on the hotel billing document.",
+      "The procurement team adjourned early for the weekend.",
+      "Flight bookings were canceled due to a port strike.",
+      "Management rejected the travel reimbursement policy."
+    ],
+    "answerIndex": 0,
+    "explanation": "對話指出飯店發票上有細微差異 (discrepancy)，因此行程表仍是暫定 (tentative)。"
+  },
+  {
+    "id": "dlg_t1_2",
+    "track": "toeic_new",
+    "week": 1,
+    "word_id": "t7",
+    "title": "Logistics Risk Review",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "If the port strike delays our parts shipment, how will we stay compliant with client deadlines?"
+      },
+      {
+        "speaker": "B",
+        "text": "We drafted a contingency plan to streamline air-freight routing, though it will reduce profits on that lucrative contract."
+      },
+      {
+        "speaker": "A",
+        "text": "Better safe than sorry—please delegate the customs paperwork to Mark."
+      }
+    ],
+    "question": "How does the company plan to avoid missing client deadlines?",
+    "options": [
+      "By activating a backup air-shipping plan",
+      "By canceling the lucrative client contract",
+      "By waiting for the port strike to end naturally",
+      "By delegating all factory production to another firm"
+    ],
+    "answerIndex": 0,
+    "explanation": "他們擬定了應變計畫 (contingency plan)，改走精簡後的空運路線來準時交貨。"
+  },
+  {
+    "id": "dlg_t2_1",
+    "track": "toeic_new",
+    "week": 2,
+    "word_id": "t13",
+    "title": "HR Onboarding Check-in",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Since we redesigned our onboarding workshop and added a remote work stipend, employee turnover dropped 18%."
+      },
+      {
+        "speaker": "B",
+        "text": "That's fantastic! During the upcoming performance appraisal, let's solicit feedback from new hires to refine it further."
+      }
+    ],
+    "question": "What will the HR team do during the upcoming performance appraisal?",
+    "options": [
+      "Collect suggestions from newly hired staff",
+      "Eliminate the monthly remote work allowance",
+      "Cut the onboarding workshop down to one day",
+      "Review quarterly merchandise sales targets"
+    ],
+    "answerIndex": 0,
+    "explanation": "他們計畫在績效評估期間向新進員工徵求回饋意見 (solicit feedback)。"
+  },
+  {
+    "id": "dlg_t2_2",
+    "track": "toeic_new",
+    "week": 2,
+    "word_id": "t19",
+    "title": "Customer Service Desk",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "A customer brought back defective merchandise purchased two weeks ago at our renovated downtown branch."
+      },
+      {
+        "speaker": "B",
+        "text": "Since it's well within the two-year warranty, we can offer a full refund or an immediate replacement."
+      }
+    ],
+    "question": "Why does the customer qualify for a refund or replacement?",
+    "options": [
+      "The faulty item is still covered by its warranty.",
+      "The downtown branch is closing permanently next week.",
+      "The subsidiary company waived all receipt requirements.",
+      "The customer agreed to sign a confidentiality form."
+    ],
+    "answerIndex": 0,
+    "explanation": "該瑕疵商品仍在兩年保固期 (warranty) 內，因此可全額退費或換貨。"
+  },
+  {
+    "id": "dlg_g1_3",
+    "track": "gov_real",
+    "week": 1,
+    "word_id": "g114_4",
+    "title": "Office Confidentiality Reminder",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Please lower your voice when discussing client budgets in the hallway. Someone could easily eavesdrop near the elevator."
+      },
+      {
+        "speaker": "B",
+        "text": "Good point. Let's move into Conference Room B and close the door."
+      }
+    ],
+    "question": "Why does Speaker A suggest moving into Conference Room B?",
+    "options": [
+      "To prevent others from overhearing sensitive financial details",
+      "To wait for the elevator repair technician to arrive",
+      "To hold a public auction for surplus office furniture",
+      "To practice a speech for the upcoming press conference"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker A 擔心走廊有人偷聽 (eavesdrop) 客戶預算，因此建議進會議室關門談。"
+  },
+  {
+    "id": "dlg_g2_3",
+    "track": "gov_real",
+    "week": 1,
+    "word_id": "g113_4",
+    "title": "Traffic Infrastructure Debate",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "With the commuter population growing every year, some gridlock during peak hours seems almost inevitable."
+      },
+      {
+        "speaker": "B",
+        "text": "Perhaps, but expanding the express bus lanes next quarter should noticeably ease congestion."
+      }
+    ],
+    "question": "What solution does Speaker B mention to reduce traffic congestion?",
+    "options": [
+      "Adding more express bus lanes next quarter",
+      "Banning private vehicles from downtown indefinitely",
+      "Raising commuter rail fares during rush hour",
+      "Canceling road maintenance projects this year"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker B 提到下季擴增快捷公車專用道 (express bus lanes) 應能明顯舒緩壅塞。"
+  },
+  {
+    "id": "dlg_g3_3",
+    "track": "gov_real",
+    "week": 2,
+    "word_id": "g112_5",
+    "title": "Museum Exhibition Planning",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Our winter retrospective aims to honor the architect's lasting legacy in sustainable public housing."
+      },
+      {
+        "speaker": "B",
+        "text": "That's wonderful. I'll ask the deputy curator to prepare the original blueprints for display."
+      }
+    ],
+    "question": "What will the deputy curator be asked to prepare?",
+    "options": [
+      "The architect's original design blueprints",
+      "A budget report for next summer's renovation",
+      "Tickets for the museum's opening night gala",
+      "Brochures for an overseas sculpture tour"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker B 表示會請副館長 (deputy curator) 準備原始建築藍圖供展覽使用。"
+  },
+  {
+    "id": "dlg_g4_3",
+    "track": "gov_real",
+    "week": 3,
+    "word_id": "g111_5",
+    "title": "Economic Forecast Briefing",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Looking at the latest export figures, do you expect the upward trajectory to continue into next year?"
+      },
+      {
+        "speaker": "B",
+        "text": "Only if supply chains remain stable; a glaring shortage of raw materials could slow manufacturing down."
+      }
+    ],
+    "question": "What risk could slow down the positive economic trend?",
+    "options": [
+      "A serious shortage of raw materials",
+      "An unexpected drop in domestic tourism",
+      "New tariffs imposed on agricultural imports",
+      "A sudden decline in consumer internet usage"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker B 指出原料明顯短缺 (glaring shortage) 可能會拖慢製造業與成長軌跡。"
+  },
+  {
+    "id": "dlg_g5_3",
+    "track": "gov_real",
+    "week": 3,
+    "word_id": "g11x_4",
+    "title": "Emergency Response Drill",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "How often does the coastal rescue unit conduct tactical drills for severe typhoon flooding?"
+      },
+      {
+        "speaker": "B",
+        "text": "At regular intervals—usually once every two months—so teams stay sharp before storm season."
+      }
+    ],
+    "question": "How frequently does the rescue unit hold its drills?",
+    "options": [
+      "Roughly once every two months",
+      "Only after a major typhoon makes landfall",
+      "Once a year during the winter holidays",
+      "Every Friday afternoon without exception"
+    ],
+    "answerIndex": 0,
+    "explanation": "Speaker B 說明救援隊會定期 (at regular intervals) 大約每兩個月進行一次戰術演練。"
+  },
+  {
+    "id": "dlg_g6_3",
+    "track": "gov_real",
+    "week": 4,
+    "word_id": "g115_6",
+    "title": "Green Energy Subsidy Inquiry",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Is our neighborhood cooperative eligible for the solar panel installation grant this year?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yes, as long as your application thoroughly documents how the panels will offset peak electricity demand."
+      }
+    ],
+    "question": "What must the cooperative include in its grant application?",
+    "options": [
+      "Detailed proof of how solar power will offset peak demand",
+      "Signed letters from every resident on the street",
+      "A deposit covering half of the installation cost",
+      "Records of electricity bills from ten years ago"
+    ],
+    "answerIndex": 0,
+    "explanation": "申請書必須詳盡說明太陽能板將如何抵銷 (offset) 尖峰用電需求，才符合補助資格 (eligible)。"
+  },
+  {
+    "id": "dlg_g7_3",
+    "track": "gov_real",
+    "week": 4,
+    "word_id": "g114d_8",
+    "title": "Documentary Film Interview",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Your documentary offered rare insight into how rural teachers adapt to digital classrooms."
+      },
+      {
+        "speaker": "B",
+        "text": "Thanks! We wanted to portray their daily resilience honestly rather than exaggerate the challenges."
+      }
+    ],
+    "question": "What was the filmmaker's main goal in the documentary?",
+    "options": [
+      "To depict rural teachers' resilience truthfully",
+      "To criticize the government's technology budget",
+      "To promote a new line of classroom tablets",
+      "To compare urban and international test scores"
+    ],
+    "answerIndex": 0,
+    "explanation": "導演希望誠實描繪 (portray) 偏鄉教師日常的韌性，而非誇大困難。"
+  },
+  {
+    "id": "dlg_g8_3",
+    "track": "gov_real",
+    "week": 5,
+    "word_id": "g112d_6",
+    "title": "Consumer Protection Hearing",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Did the committee find the agency's argument persuasive enough to tighten labeling regulations?"
+      },
+      {
+        "speaker": "B",
+        "text": "Definitely. They presented clear evidence of repeated violations by three major food distributors."
+      }
+    ],
+    "question": "Why was the committee convinced to tighten labeling rules?",
+    "options": [
+      "There was clear proof of repeated violations by distributors.",
+      "Consumers volunteered to pay higher prices for organic food.",
+      "Several grocery chains requested stricter government fines.",
+      "The agency promised to recruit fifty additional inspectors."
+    ],
+    "answerIndex": 0,
+    "explanation": "該機構提出三大食品經銷商屢次違規 (violation) 的明確證據，說服力十足 (persuasive)。"
+  },
+  {
+    "id": "dlg_t1_3",
+    "track": "toeic_new",
+    "week": 1,
+    "word_id": "toeic_4",
+    "title": "Executive Travel Schedule",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Here is the tentative itinerary for next week's Tokyo client visits. Should I book the flights now?"
+      },
+      {
+        "speaker": "B",
+        "text": "Hold off until noon—marketing is still confirming whether we need an extra day for the Osaka branch."
+      }
+    ],
+    "question": "Why should Speaker A wait before booking the flights?",
+    "options": [
+      "Another department may add an extra stop to the trip.",
+      "Flight prices are expected to drop after midnight.",
+      "The Tokyo client asked to postpone the meeting by a month.",
+      "Travel reimbursement forms have not been approved yet."
+    ],
+    "answerIndex": 0,
+    "explanation": "行程仍屬暫定 (tentative)，行銷部門還在確認是否需要多留一天前往大阪分公司。"
+  },
+  {
+    "id": "dlg_t2_3",
+    "track": "toeic_new",
+    "week": 1,
+    "word_id": "toeic_17",
+    "title": "Marketing Campaign Strategy",
+    "turns": [
+      {
+        "speaker": "A",
+        "text": "Our recent survey shows shifting demographics among online shoppers—younger buyers strongly prefer short video demos."
+      },
+      {
+        "speaker": "B",
+        "text": "Let's reallocate part of our print ad budget toward short-form product clips for next quarter."
+      }
+    ],
+    "question": "How does Speaker B propose responding to the survey findings?",
+    "options": [
+      "Shift some print advertising funds to short video clips",
+      "Discontinue online sales for younger customers",
+      "Print more product catalogs for retail stores",
+      "Lower prices across all seasonal merchandise"
+    ],
+    "answerIndex": 0,
+    "explanation": "因應客群人口結構 (demographics) 變化，Speaker B 建議把部分平面廣告預算轉投短影音。"
+  }
+]

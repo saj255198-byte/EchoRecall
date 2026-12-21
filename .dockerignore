@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.DS_Store
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.tmp
+reports/
+tests/
+*.pdf
+*.md
+deploy_cloudrun.sh

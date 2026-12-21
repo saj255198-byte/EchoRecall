@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1E5B47">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="apple-touch-icon" href="/static/icons/icon-192.png">
+  <link rel="manifest" href="/static/manifest.json">
+  <title>EchoRecall · AI 記憶曲線單字鍛鍊</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            serif: ['"Newsreader"', '"Noto Serif TC"', 'Georgia', 'serif']
+          },
+          colors: {
+            paper: { 50: '#FDFBF7', 100: '#FAF6F0', 200: '#F2ECE2', 300: '#E5DCCD' },
+            ink: { 900: '#1C1917', 700: '#44403C', 500: '#78716C' },
+            forest: { 50: '#ECF5F1', 100: '#D4EAE1', 200: '#A9D5C3', 600: '#1E5B47', 700: '#174939', 900: '#0F3328' },
+            terra: { 50: '#FDF2EE', 100: '#FBE2D9', 200: '#F4C1AF', 600: '#C45733', 700: '#A64526' }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-paper: #FAF6F0;
+      --surface-paper: #FFFDF9;
+      --border-warm: #E5DCCD;
+      --ink-primary: #1C1917;
+      --forest-primary: #1E5B47;
+      --terra-accent: #C45733;
+    }
+    body {
+      background-color: var(--bg-paper);
+      background-image:
+        radial-gradient(at 12% 0%, rgba(30, 91, 71, 0.045) 0px, transparent 48%),
+        radial-gradient(at 88% 4%, rgba(196, 87, 51, 0.045) 0px, transparent 44%);
+      color: var(--ink-primary);
+    }
+    /* Editorial Warm Paper 精品卡片與邊框質感 */
+    .bg-white {
+      background-color: var(--surface-paper) !important;
+    }
+    .border-slate-200, .border-slate-200\/70, .border-slate-200\/80 {
+      border-color: var(--border-warm) !important;
+    }
+    .bg-slate-50 {
+      background-color: #F6F1E9 !important;
+    }
+    .bg-slate-100, .bg-slate-100\/80 {
+      background-color: #EFE9DF !important;
+    }
+    .bg-slate-900 {
+      background-color: #1F1C18 !important;
+    }
+    .bg-indigo-600 {
+      background-color: #1E5B47 !important;
+    }
+    .hover\:bg-indigo-700:hover {
+      background-color: #174939 !important;
+    }
+    .bg-indigo-50, .bg-indigo-50\/80, .bg-indigo-50\/70, .bg-indigo-50\/60 {
+      background-color: #ECF5F1 !important;
+    }
+    .bg-indigo-100 {
+      background-color: #D9ECE4 !important;
+    }
+    @keyframes echoRipple {
+      0% { box-shadow: 0 0 0 0 rgba(30, 91, 71, 0.35); }
+      70% { box-shadow: 0 0 0 14px rgba(30, 91, 71, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(30, 91, 71, 0); }
+    }
+    .echo-node-active {
+      animation: echoRipple 2.2s infinite;
+    }
+    @keyframes readyBreath {
+      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(30, 91, 71, 0.45); }
+      50% { opacity: 0.78; box-shadow: 0 0 0 9px rgba(30, 91, 71, 0); }
+    }
+    #btnCheckAnswer {
+      color: #FFFFFF !important;
+    }
+    #btnCheckAnswer:disabled {
+      opacity: 0.48;
+      animation: none;
+    }
+    #btnCheckAnswer:not(:disabled) {
+      animation: readyBreath 2.1s ease-in-out infinite;
+    }
+    .text-indigo-600, .text-indigo-700, .text-indigo-800, .text-indigo-900 {
+      color: #1E5B47 !important;
+    }
+    .border-indigo-200, .border-indigo-200\/80, .border-indigo-300 {
+      border-color: #B7D7CA !important;
+    }
+    .border-indigo-500, .border-indigo-600 {
+      border-color: #1E5B47 !important;
+    }
+    .bg-amber-50 {
+      background-color: #FDF2EE !important;
+    }
+    .border-amber-200, .border-amber-300 {
+      border-color: #F2C7B7 !important;
+    }
+    .text-amber-700, .text-amber-800, .text-amber-900 {
+      color: #A64526 !important;
+    }
+    .bg-amber-500 {
+      background-color: #C45733 !important;
+    }
+    .hover\:bg-amber-600:hover {
+      background-color: #A64526 !important;
+    }
+    .editorial-card {
+      background-color: var(--surface-paper);
+      border: 1px solid var(--border-warm);
+      box-shadow: 0 1px 2px rgba(28, 25, 23, 0.04), 0 8px 24px -16px rgba(28, 25, 23, 0.12);
+    }
+    .editorial-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .editorial-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px -14px rgba(30, 91, 71, 0.22);
+    }
+    @keyframes shake { 0%, 100% { transform: translateX(0); } 25%, 75% { transform: translateX(-5px); } 50% { transform: translateX(5px); } }
+    .anim-shake { animation: shake 0.32s ease-in-out; }
+    .match-card.selected { border-color: #1E5B47 !important; background-color: #ECF5F1 !important; color: #174939 !important; }
+    .match-card.matched { opacity: 0.28; pointer-events: none; border-color: #1E5B47 !important; background-color: #ECF5F1 !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .safe-bottom { padding-bottom: calc(0.5rem + env(safe-area-inset-bottom)); }
+    .mobile-shell { max-width: 480px; margin-left: auto; margin-right: auto; width: 100%; }
+    .tier-silver { background: #3F3D39; color: #F5F2ED; border-color: #57534E; }
+    .tier-gold { background: linear-gradient(135deg, #B45309, #D97706); color: #FFFBEB; border-color: #F59E0B; }
+    .tier-platinum { background: linear-gradient(135deg, #0F3328, #1E5B47 60%, #2C7A62); color: #ECFDF5; border-color: #6EE7B7; }
+    input, textarea, select { font-size: 16px; }
+  </style>
+</head>
+<body class="min-h-[100dvh] flex flex-col font-sans antialiased overflow-x-hidden pb-20">
+
+  <!-- 手機優先精簡頂部狀態列 -->
+  <header id="appTopHeader" class="sticky top-0 z-30 bg-[#FAF6F0]/95 backdrop-blur-md border-b border-[#E5DCCD]">
+    <div class="mobile-shell px-4 py-2.5 flex items-center justify-between gap-2">
+      <button type="button" class="flex items-center gap-2.5 cursor-pointer shrink-0 text-left min-h-[44px]" onclick="app.showScreen('study')" aria-label="返回 EchoRecall 今日首頁">
+        <div class="w-9 h-9 rounded-xl bg-[#1E5B47] text-[#FAF6F0] flex items-center justify-center shadow-xs">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12h2.5l2-5 3 10 2.5-7 2 4H21"/>
+            <circle cx="19.5" cy="6.5" r="2" fill="#E9967A" stroke="none"/>
+          </svg>
+        </div>
+        <div>
+          <div class="font-serif text-lg font-bold tracking-tight text-stone-900 leading-none">EchoRecall</div>
+          <div class="text-[11px] text-stone-500 font-medium mt-0.5">AI 記憶曲線單字鍛鍊</div>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button type="button" onclick="app.openStreakCalendar()" class="min-h-[36px] flex items-center gap-1 px-2.5 py-1 rounded-full bg-white border border-[#E5DCCD] hover:border-[#1E5B47] text-stone-800 font-bold text-xs whitespace-nowrap transition" aria-label="檢視真實連勝日曆與每週學習統計">
+          <span>🔥</span><span id="topStreak">0</span>
+        </button>
+        <button type="button" onclick="app.showScreen('profile')" class="min-h-[36px] flex items-center gap-1 px-2.5 py-1 rounded-full border font-bold text-xs whitespace-nowrap tier-silver transition" id="topTierBadge" aria-label="檢視會員等級與點數獎勵">
+          <span id="topTierText">銀</span>
+          <span class="opacity-80">Lv.<span id="topLevel">1</span></span>
+        </button>
+        <button type="button" onclick="app.showScreen('profile')" class="min-h-[36px] flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FDF2EE] border border-[#F2C7B7] text-[#A64526] font-bold text-xs whitespace-nowrap" title="可用休息一天券">
+          <span>🎟️</span><span id="topRestPasses">0</span>
+        </button>
+      </div>
+    </div>
+    <span id="topTotalXp" class="hidden">0</span>
+    <div id="topGoalPill" class="hidden"></div>
+  </header>
+
+  <!-- 語音設定 Bottom Sheet -->
+  <div id="azureModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-[480px] w-full p-5 sm:p-6 border-t sm:border border-slate-200 shadow-2xl space-y-4 max-h-[88dvh] overflow-y-auto safe-bottom">
+      <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h3 class="text-base font-bold text-slate-900">語音引擎設定（選配個人 Azure Speech）</h3>
+          <p class="text-xs text-slate-500 mt-0.5">免費版預設免金鑰；填入個人 Azure F0 金鑰即可在 Day 3 啟用四維發音評分。</p>
+        </div>
+        <button type="button" onclick="app.closeAzureModal()" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-slate-500 hover:text-slate-700 font-bold text-lg" aria-label="關閉">✕</button>
+      </div>
+      <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs text-slate-600 space-y-1 leading-relaxed">
+        <p>• <strong>通用展示模式（預設）</strong>：免金鑰，採用瀏覽器原生 Web Speech API 進行發音與口說辨識。</p>
+        <p>• <strong>個人進階模式（BYOK）</strong>：在下方填入您自行申請的 Azure Speech F0 金鑰（僅存於您的瀏覽器本機，絕不寫入伺服器），Day 3 即自動切換為 <strong>Azure Pronunciation Assessment</strong>（準確度、流暢度、完整度、總分）。</p>
+      </div>
+      <div class="space-y-3">
+        <label class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-xl p-3 cursor-pointer">
+          <span class="text-xs font-bold text-slate-800">啟用個人 Azure Speech 引擎（含 Day 3 發音評分）</span>
+          <input id="azureEnabledToggle" type="checkbox" class="w-4 h-4 accent-indigo-600">
+        </label>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Azure Speech Key（僅存於本機瀏覽器）</label>
+          <input id="azureKeyInput" type="password" placeholder="貼上您自行申請的 Azure Speech Key 1" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs font-mono focus:outline-none focus:border-indigo-500">
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Region</label>
+            <select id="azureRegionSelect" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+              <option value="eastasia">eastasia (香港/東亞)</option>
+              <option value="japaneast">japaneast (日本東部)</option>
+              <option value="southeastasia">southeastasia (新加坡)</option>
+              <option value="eastus">eastus (美國東部)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Neural 播報員</label>
+            <select id="azureVoiceSelect" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs bg-white">
+              <option value="en-US-JennyNeural">Jenny (美式女聲)</option>
+              <option value="en-US-GuyNeural">Guy (美式男聲)</option>
+              <option value="en-GB-SoniaNeural">Sonia (英式女聲)</option>
+            </select>
+          </div>
+        </div>
+        <div id="azureTestFeedback" class="hidden"></div>
+      </div>
+      <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+        <button onclick="app.testAzureSettings()" class="px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs">測試連線</button>
+        <div class="flex gap-2">
+          <button onclick="app.closeAzureModal()" class="px-3.5 py-2 rounded-lg text-slate-600 hover:bg-slate-100 font-semibold text-xs">關閉</button>
+          <button onclick="app.saveAzureSettings()" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs">儲存設定</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 每週單字量選擇 Bottom Sheet -->
+  <div id="paceSheetModal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-[480px] w-full p-5 sm:p-6 border-t sm:border border-slate-200 shadow-2xl space-y-4 safe-bottom">
+      <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h3 class="font-serif text-lg font-bold text-stone-900">調整每週練習單字量</h3>
+          <p class="text-xs text-stone-500 mt-0.5">各方案的每週進度表獨立保存，單字記憶狀態完全共用不遺失。</p>
+        </div>
+        <button type="button" onclick="app.closePaceSheet()" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-stone-500 font-bold text-lg" aria-label="關閉">✕</button>
+      </div>
+      <div id="paceOptionsList" class="space-y-2.5"></div>
+      <div class="text-xs text-stone-500 bg-[#F6F1E9] rounded-xl p-3 border border-[#E5DCCD]">
+        💡 免費「銀」會員預設每週 10 字；可用升級點數兌換「金」會員，或升級「白金」會員解鎖 20 / 30 字與魔鬼強度。
+      </div>
+    </div>
+  </div>
+
+  <!-- Whisper 多語自由測試區 Bottom Sheet -->
+  <div id="whisperLabModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-[480px] w-full p-5 sm:p-6 border-t sm:border border-slate-200 shadow-2xl space-y-4 max-h-[88dvh] overflow-y-auto safe-bottom">
+      <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h3 class="text-base font-bold text-slate-900">🧪 Whisper 多語自由測試區</h3>
+          <p class="text-xs text-slate-500 mt-0.5">不限單字與語言！錄音後可回放原音，比對「自己唸的」與「Whisper 聽到的」差異。</p>
+        </div>
+        <button onclick="app.closeWhisperLabModal()" class="text-slate-400 hover:text-slate-600 font-bold text-lg">✕</button>
+      </div>
+
+      <div class="flex items-center justify-between gap-3 bg-slate-50 border border-slate-200 rounded-xl p-3">
+        <label for="whisperLabLangSelect" class="text-xs font-bold text-slate-700 shrink-0">語言偵測模式</label>
+        <select id="whisperLabLangSelect" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs bg-white font-medium text-slate-800">
+          <option value="">🌐 自動偵測任意語言 (Auto)</option>
+          <option value="en">🇺🇸 英文 (en)</option>
+          <option value="zh">🇹🇼 中文 (zh)</option>
+          <option value="ja">🇯🇵 日文 (ja)</option>
+          <option value="ko">🇰🇷 韓文 (ko)</option>
+          <option value="fr">🇫🇷 法文 (fr)</option>
+          <option value="de">🇩🇪 德文 (de)</option>
+          <option value="es">🇪🇸 西班牙文 (es)</option>
+        </select>
+      </div>
+
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center space-y-3">
+        <button id="btnWhisperLabRecord" onclick="app.toggleFreeWhisperRecord()" class="mx-auto w-20 h-20 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white text-3xl flex items-center justify-center shadow-md transition">
+          🎙️
+        </button>
+        <div id="whisperLabStatus" class="text-xs font-semibold text-slate-700">點擊麥克風開始錄音（中文、英文、日文或任何語言皆可）</div>
+      </div>
+
+      <div id="whisperLabResultBox" class="hidden space-y-3">
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-1.5">
+          <div class="text-[11px] font-bold text-slate-500">🎧 您的原始錄音回放（先聽看看麥克風收音與發音是否清楚）</div>
+          <audio id="whisperLabAudio" controls class="w-full h-9"></audio>
+        </div>
+
+        <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3.5 space-y-2.5">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <span id="whisperLabLangBadge" class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-[11px] font-bold">偵測語言：--</span>
+            <span id="whisperLabModelTag" class="text-[11px] font-mono text-slate-500">Whisper turbo</span>
+          </div>
+          <div id="whisperLabTranscript" class="text-sm font-bold text-slate-900 bg-white border border-indigo-100 rounded-lg p-3 min-h-[44px]">--</div>
+          <div class="grid grid-cols-2 gap-3 text-xs">
+            <div class="bg-white border border-slate-200 rounded-lg p-2.5">
+              <div class="text-[11px] text-slate-500">聲學信心度 (Confidence)</div>
+              <div id="whisperLabConfidence" class="text-base font-extrabold text-indigo-700 mt-0.5">--%</div>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-lg p-2.5">
+              <div class="text-[11px] text-slate-500">語音清晰度 (Clarity)</div>
+              <div id="whisperLabClarity" class="text-base font-extrabold text-teal-700 mt-0.5">--%</div>
+            </div>
+          </div>
+          <div id="whisperLabDiagnosticTip" class="text-[11px] text-slate-600 leading-relaxed"></div>
+        </div>
+      </div>
+
+      <div class="flex justify-end pt-2 border-t border-slate-100">
+        <button onclick="app.closeWhisperLabModal()" class="px-4 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs">關閉測試區</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="flex-1 mobile-shell px-3.5 py-4 flex flex-col overflow-x-hidden">
+
+    <!-- ==================== 畫面 1：鍛鍊（聲波傳送路徑・手機優先打開即練） ==================== -->
+    <section id="screenStudy" class="space-y-4 pb-6">
+      <!-- 溫暖鼓勵與考科進度卡 -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3 min-w-0">
+        <div id="studyCoachBanner" class="rounded-xl bg-[#ECF5F1] border border-[#B7D7CA] px-3.5 py-2.5 text-xs text-[#174939] leading-relaxed font-medium">
+          👋 歡迎回來！今天也用 10 分鐘，讓單字在腦中留下清晰的回音吧。
+        </div>
+        <div class="space-y-2">
+          <div id="trackSwitcher" class="flex items-center gap-1.5 flex-wrap"></div>
+          <div class="flex items-center justify-between gap-2">
+            <div id="weekSelector" class="flex items-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar flex-1" aria-label="週次切換列"></div>
+            <button type="button" onclick="app.openPaceSheet()" class="min-h-[36px] px-2.5 py-1 rounded-lg bg-[#ECF5F1] border border-[#B7D7CA] text-[#1E5B47] font-bold text-xs whitespace-nowrap shrink-0" aria-label="調整每週單字量">
+              <span id="studyPaceBtnLabel">10字/週</span> ▾
+            </button>
+          </div>
+        </div>
+        <div class="space-y-1.5">
+          <div class="flex items-baseline justify-between gap-2">
+            <h1 id="heroTrackTitle" class="font-serif text-lg font-bold text-stone-900 tracking-tight truncate">載入中...</h1>
+            <span id="heroProgressLabel" class="text-xs font-bold text-[#1E5B47] whitespace-nowrap shrink-0">0 / 7 天</span>
+          </div>
+          <p id="heroTrackDesc" class="hidden"></p>
+          <span id="heroPaceSummary" class="hidden"></span>
+          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+            <div id="heroProgressBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 0%;"></div>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btnHeroStartToday" type="button" class="flex-1 min-h-[48px] py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition text-center leading-snug">開始今日鍛鍊 →</button>
+          <button id="btnWeekBlindTest" type="button" onclick="app.startWeekFlashcardPreview()" class="min-h-[48px] px-3.5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition whitespace-nowrap">盲測</button>
+        </div>
+      </div>
+
+      <!-- 記憶遺忘曲線主動預警卡（有單字快忘記時主動跳出，邀請優先複習） -->
+      <div id="urgentReviewCard" class="hidden rounded-2xl p-4 bg-[#FDF2EE] border-2 border-[#C45733]/50 shadow-xs space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="text-xs font-extrabold text-[#A64526]">🧠 記憶曲線預警 · 趁快忘記前先救回來！</div>
+            <p id="urgentReviewDesc" class="text-xs text-stone-700 mt-0.5 leading-relaxed">有單字即將掉到遺忘警戒線，建議優先快速複習。</p>
+          </div>
+          <span id="urgentReviewBadge" class="px-2.5 py-0.5 rounded-full bg-[#C45733] text-white text-xs font-extrabold shrink-0">0 字</span>
+        </div>
+        <div id="urgentWordsPills" class="flex flex-wrap gap-1.5"></div>
+        <button id="btnUrgentReviewStart" type="button" onclick="app.startAiSmartReview(12)" class="w-full min-h-[44px] py-2.5 px-4 rounded-xl bg-[#C45733] hover:bg-[#A64526] text-white font-bold text-xs transition">
+          ⚡ 優先複習易忘單字 →
+        </button>
+      </div>
+
+      <!-- 每週 7 天聲波傳送路徑 ＋ 週回音獎勵 -->
+      <div class="space-y-2">
+        <div class="flex items-center justify-between gap-2 px-0.5">
+          <h3 class="font-serif text-base font-bold text-stone-900">🌊 本週聲波鍛鍊路徑</h3>
+          <span class="text-xs text-stone-500">走完 7 天解鎖回音獎勵</span>
+        </div>
+        <div id="sevenDayGrid" class="relative py-3"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 畫面 2：學習診斷與智慧複習 ==================== -->
+    <section id="screenAnalytics" class="hidden space-y-4 pb-8">
+      <div>
+        <h2 class="font-serif text-xl font-bold text-stone-900">學習診斷與記憶報告</h2>
+        <p id="mlActiveModelHeader" class="text-xs text-[#1E5B47] mt-0.5 font-semibold">系統會依你的答題速度與間隔天數，抓出最容易忘記的單字</p>
+      </div>
+
+      <!-- 白話說明診斷的核心目的 -->
+      <div class="rounded-2xl p-4 bg-[#ECF5F1] border border-[#B7D7CA] space-y-1.5">
+        <div class="text-xs font-extrabold text-[#174939]">🎯 這份診斷想幫你做到什麼？</div>
+        <p class="text-xs text-stone-700 leading-relaxed">
+          每個人忘記單字的速度都不同。系統會觀察你「<strong>多久沒碰這個字、答對幾次、想了幾秒才答出來</strong>」，自動選出當下預測最準的方式，算出每個字現在「<strong>還記得幾成</strong>」——<strong>趁它快掉出記憶區前先拉回來一次，就能省下重新死背的時間！</strong>
+        </p>
+      </div>
+
+      <!-- 智慧複習排程卡片（由首頁移至此） -->
+      <div class="bg-[#1F1C18] text-[#FAF6F0] rounded-2xl p-5 shadow-md border border-[#35302A] flex flex-col justify-between gap-3.5 min-w-0">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span id="aiActiveModelBadge" class="px-2.5 py-0.5 rounded-full bg-[#1E5B47]/40 text-[#A9D5C3] border border-[#1E5B47] text-xs font-semibold truncate">智慧記憶排程</span>
+            <span class="text-xs text-stone-300 shrink-0">已累積 <span id="mlModelSamples" class="text-white font-bold">--</span> 筆紀錄</span>
+          </div>
+          <h3 class="font-serif text-xl font-bold tracking-tight text-[#FAF6F0]">今日記憶複習抽考</h3>
+          <p id="aiCardUrgentHint" class="text-xs text-stone-300 leading-relaxed">
+            系統會從你學過的單字裡，優先挑出「快要忘記」與「曾答錯」的字幫你複習。<strong id="aiCardModelName" class="hidden"></strong>
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-2 text-center bg-white/5 rounded-xl p-3 border border-white/10">
+          <div><div class="text-xs text-stone-300">全部單字</div><div id="aiTotalWords" class="text-base font-bold text-[#FAF6F0]">--</div></div>
+          <div><div class="text-xs text-stone-300">已學過</div><div id="aiLearnedWords" class="text-base font-bold text-[#7ECBB0]">--</div></div>
+          <div><div class="text-xs text-stone-300">建議複習</div><div id="aiDueWords" class="text-base font-bold text-[#F09D7E]">--</div></div>
+        </div>
+        <button type="button" onclick="app.startAiSmartReview(12)" class="w-full min-h-[46px] py-2.5 px-4 rounded-xl bg-[#C45733] hover:bg-[#A64526] text-white font-bold text-sm transition">🧠 開始智慧複習抽考</button>
+      </div>
+
+      <!-- 白話文核心數據（2x2 手機卡片） -->
+      <div class="grid grid-cols-2 gap-3">
+        <div class="editorial-card rounded-2xl p-4">
+          <div class="text-xs font-semibold text-stone-500">累計練習題數</div>
+          <div id="mlStatSamples" class="text-2xl font-extrabold text-stone-900 mt-1">0</div>
+          <div class="text-[11px] text-stone-500 mt-1">練越多，排程越準</div>
+        </div>
+        <div class="editorial-card rounded-2xl p-4">
+          <div class="text-xs font-semibold text-stone-500">記憶預測準度</div>
+          <div id="mlStatAccuracy" class="text-2xl font-extrabold text-[#1E5B47] mt-1">—</div>
+          <div class="text-[11px] text-stone-500 mt-1">抓出易忘字的命中率</div>
+        </div>
+        <div class="editorial-card rounded-2xl p-4">
+          <div class="text-xs font-semibold text-stone-500">排程精準評分</div>
+          <div id="mlStatConfidence" class="text-2xl font-extrabold text-[#1E5B47] mt-1">—</div>
+          <div class="text-[11px] text-stone-500 mt-1">滿分 100 的複習拿捏度</div>
+        </div>
+        <div class="editorial-card rounded-2xl p-4">
+          <div class="text-xs font-semibold text-stone-500">口說發音清晰度</div>
+          <div id="mlStatSpeechConf" class="text-2xl font-extrabold text-[#C45733] mt-1">—</div>
+          <div class="text-[11px] text-stone-500 mt-1">語音辨識對發音的評分</div>
+        </div>
+      </div>
+
+      <!-- 30 天記憶曲線（白話解說） -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h3 class="text-sm font-bold text-stone-900">你的 30 天記憶遺忘曲線</h3>
+          <div class="flex items-center gap-2.5 text-[11px] font-semibold flex-wrap">
+            <span class="flex items-center gap-1 text-[#1E5B47]"><span class="w-2.5 h-2.5 rounded-full bg-[#1E5B47]"></span>熟記的字</span>
+            <span class="flex items-center gap-1 text-[#C45733]"><span class="w-2.5 h-2.5 rounded-full bg-[#C45733]"></span>剛背的新字</span>
+            <span id="curveThresholdLegend" class="text-[#A64526]">--- 複習線 (80%)</span>
+          </div>
+        </div>
+        <div id="forgettingCurveSvgBox" class="w-full"></div>
+        <p class="text-xs text-stone-600 bg-[#F6F1E9] p-3 rounded-xl border border-[#E5DCCD] leading-relaxed">
+          💡 <strong>怎麼看這張圖？</strong> 剛背完的新字（橘線）前 3 天忘得最快；只要在它掉到虛線（<span id="plainCurveThresholdPct">80%</span>）附近時複習答對一次，它就會變成穩固的綠線，能記上好幾個禮拜！
+        </p>
+      </div>
+
+      <!-- 聽說讀寫體檢 -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3">
+        <h3 class="text-sm font-bold text-stone-900">聽・說・讀・寫 四科體檢</h3>
+        <div id="mlSkillBreakdown" class="grid grid-cols-2 gap-2.5"></div>
+        <div id="plainSkillAdvice" class="text-xs text-[#174939] bg-[#ECF5F1] border border-[#B7D7CA] rounded-xl p-3.5 leading-relaxed">
+          🌱 完成第一個練習單元後，這裡會用白話告訴你哪一科最穩、哪一科建議多加強！
+        </div>
+      </div>
+
+      <!-- 系統自動調校之專屬訓練強度 -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3">
+        <div>
+          <h3 class="text-sm font-bold text-stone-900">🎯 專屬訓練強度（系統自動調校）</h3>
+          <p class="text-xs text-stone-500 mt-0.5">初始皆為均衡步調，滿一週後系統會依你的答題表現自動調整為穩健、均衡或進階挑戰，不需手動設定。</p>
+        </div>
+        <div id="plainCoachCards" class="grid grid-cols-1 gap-3"></div>
+      </div>
+
+      <!-- 影響記憶的因素 -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3">
+        <div>
+          <h3 class="text-sm font-bold text-stone-900">哪些習慣最影響你記住單字？</h3>
+          <p class="text-xs text-stone-500 mt-0.5">系統依你的實際作答紀錄整理出的記憶觀察。</p>
+        </div>
+        <div id="plainMemoryFactors" class="grid grid-cols-1 gap-2.5"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 畫面 3：考科詞庫（含本週目標單字） ==================== -->
+    <section id="screenLexicon" class="hidden space-y-4 pb-8">
+      <div class="flex items-center justify-between flex-wrap gap-3">
+        <div>
+          <h2 class="font-serif text-xl font-bold text-stone-900">考科詞庫與記憶狀態</h2>
+          <p class="text-xs text-stone-500">點擊單字即可聽發音，圓點代表目前的熟悉程度</p>
+        </div>
+        <input id="lexiconSearch" type="text" oninput="app.renderLexiconGrid()" placeholder="搜尋單字、中文或例句..." class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DCCD] bg-white text-sm focus:outline-none focus:border-[#1E5B47]">
+      </div>
+
+      <!-- 本週目標單字（預設收合，點選才展開） -->
+      <details class="editorial-card rounded-2xl p-3.5 group">
+        <summary class="flex items-center justify-between cursor-pointer list-none min-h-[36px]">
+          <span class="text-xs font-bold text-stone-800">本週目標單字（點此展開發音）</span>
+          <span class="text-xs text-stone-500 group-open:rotate-180 transition">▾</span>
+        </summary>
+        <div class="pt-3 mt-2 border-t border-[#E5DCCD] space-y-2.5">
+          <div class="flex items-center gap-3 text-[11px] text-stone-500">
+            <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-slate-300"></span>未練</span>
+            <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-500"></span>複習中</span>
+            <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-teal-500"></span>已熟記</span>
+          </div>
+          <div id="weekWordsPreview" class="flex flex-wrap gap-2"></div>
+        </div>
+      </details>
+
+      <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar">
+        <button id="lexTab_currentWeek" onclick="app.setLexiconTab('currentWeek')" class="min-h-[38px] px-3.5 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-semibold shrink-0">本週單字</button>
+        <button id="lexTab_gov_real" onclick="app.setLexiconTab('gov_real')" class="min-h-[38px] px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-600 text-xs font-semibold shrink-0">公職國考 (100)</button>
+        <button id="lexTab_toeic_new" onclick="app.setLexiconTab('toeic_new')" class="min-h-[38px] px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-600 text-xs font-semibold shrink-0">TOEIC 多益 (40)</button>
+      </div>
+      <div id="lexiconGrid" class="grid grid-cols-1 gap-3"></div>
+    </section>
+
+    <!-- ==================== 畫面 4：簡明使用說明（全白話） ==================== -->
+    <section id="screenGuide" class="hidden space-y-4 pb-8">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h2 class="font-serif text-2xl font-bold text-stone-900">EchoRecall 使用說明</h2>
+          <p class="text-xs text-stone-500 mt-1">每天花 10–15 分鐘，用最輕鬆的節奏把考科單字真正記進長期記憶。</p>
+        </div>
+        <button type="button" onclick="app.showScreen('profile')" class="min-h-[38px] px-3 py-1.5 rounded-xl bg-white border border-[#E5DCCD] text-xs font-semibold text-stone-700 whitespace-nowrap">← 返回會員</button>
+      </div>
+
+      <div class="space-y-3">
+        <div class="editorial-card rounded-2xl p-4 space-y-1.5">
+          <div class="text-sm font-bold text-[#1E5B47]">1. 鍛鍊頁：沿著聲波路徑前進，集滿 7 天領回音獎勵</div>
+          <p class="text-xs text-stone-600 leading-relaxed">在「鍛鍊」頁選好考試軌道與週次，順著聲波節點一天推進一關（涵蓋詞義、多國口音聽力、口說跟讀、聽寫與語境填空）。走完一週 7 天就能開啟終點的「週回音寶箱」，領取額外經驗與點數！</p>
+        </div>
+        <div class="editorial-card rounded-2xl p-4 space-y-1.5">
+          <div class="text-sm font-bold text-[#1E5B47]">2. 每日適量鍛鍊最有效（加碼獎勵 ＋ 適度休息提醒）</div>
+          <p class="text-xs text-stone-600 leading-relaxed">每天完成 1 個單元即可延續連勝；若手感正熱，完成第 2～3 個單元可獲得額外加碼獎勵。超過 3 個單元後獎勵會大幅遞減，並提醒你讓大腦好好休息——每天持續一點點，比單日苦讀更能形成長期記憶。</p>
+        </div>
+        <div class="editorial-card rounded-2xl p-4 space-y-1.5">
+          <div class="text-sm font-bold text-[#1E5B47]">3. 每週字數下週生效 ＋ 難度自動調校</div>
+          <p class="text-xs text-stone-600 leading-relaxed">調整每週 10 / 20 / 30 字會從「下週」生效，本週進度不會歸零。系統初始會以均衡步調陪你暖身，滿一週後自動依據你的作答表現微調題目強度，不需要自己傷腦筋設定。</p>
+        </div>
+        <div class="editorial-card rounded-2xl p-4 space-y-1.5">
+          <div class="text-sm font-bold text-[#1E5B47]">4. 連勝日曆、休息券與會員權益</div>
+          <p class="text-xs text-stone-600 leading-relaxed">點擊右上角 🔥 可打開真實日曆查看連勝與本週練字量；升級會贈送「休息一天券」與獎勵點數（點數 60 天內有效，累積 250 點可換 1 週金會員，每 30 天限換 1 週，解鎖下週 20／30 字）。白金會員另享精細發音矯正與專屬學習成就獎狀！</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 畫面 4：沉浸式練習介面 ==================== -->
+    <section id="screenQuiz" class="hidden flex-1 flex flex-col justify-between max-w-3xl mx-auto w-full">
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="app.confirmExitQuiz()" aria-label="離開練習" class="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl text-slate-500 hover:bg-slate-200/70 hover:text-slate-800 font-bold text-base">✕</button>
+          <div class="flex-1 h-2 bg-slate-200 rounded-full overflow-hidden"><div id="quizProgressBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 0%;"></div></div>
+          <span class="text-xs font-mono font-semibold text-slate-600 whitespace-nowrap">⏱ <span id="quizTimerText">00:00</span></span>
+          <span class="text-xs font-bold text-slate-700 bg-slate-200/70 px-2.5 py-1 rounded-full whitespace-nowrap"><span id="quizCurrentNum">1</span> / <span id="quizTotalNum">12</span></span>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span id="quizBadgeType" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200">練習</span>
+            <span id="quizBadgeSource" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600">核心字</span>
+            <span id="quizMlPredictBadge" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200">AI 預測保留率 --%</span>
+          </div>
+          <button id="btnToggleWeakStar" type="button" onclick="app.toggleCurrentWordWeak()" class="min-h-[40px] text-xs font-semibold px-3 py-2 rounded-lg bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 whitespace-nowrap">☆ 標記不熟</button>
+        </div>
+
+        <div id="quizAdaptiveBanner" class="hidden text-xs font-medium text-indigo-800 bg-indigo-50/80 border border-indigo-200/80 rounded-xl px-3.5 py-2"></div>
+
+        <div id="quizQuestionBox" class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 shadow-xs space-y-4">
+          <div id="quizInstruction" tabindex="-1" class="text-xs sm:text-sm font-semibold text-slate-600 focus:outline-none"></div>
+          <div id="quizPromptArea"></div>
+          <div id="quizOptionsContainer" class="space-y-2.5 pt-1"></div>
+        </div>
+      </div>
+
+      <div class="mt-6 pb-4">
+        <div id="quizDefaultFooter" class="flex justify-between items-center gap-3">
+          <button type="button" onclick="app.skipOrShowAnswer()" class="min-h-[44px] px-4 py-3 rounded-xl border border-slate-200 bg-white text-slate-600 font-semibold text-sm hover:bg-slate-50 whitespace-nowrap">略過 / 看解析</button>
+          <button id="btnCheckAnswer" type="button" onclick="app.checkCurrentAnswer()" disabled class="flex-1 sm:flex-none sm:w-52 min-h-[44px] px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition disabled:cursor-not-allowed whitespace-nowrap">檢查答案</button>
+        </div>
+
+        <div id="bannerSuccess" aria-live="polite" class="hidden bg-teal-50 border border-teal-200 rounded-2xl p-5 space-y-3">
+          <div class="flex items-start justify-between gap-4 flex-wrap">
+            <div class="space-y-1"><div class="text-sm font-bold text-teal-900">✓ 回答正確</div><div id="successDetail" class="text-sm text-slate-800"></div></div>
+            <button type="button" onclick="app.nextQuizQuestion()" class="w-full sm:w-auto min-h-[44px] px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm">下一題 →</button>
+          </div>
+          <div id="successEtymologyBox" class="text-xs text-teal-950 font-medium pt-2 border-t border-teal-200/70"></div>
+          <div id="successSentenceDeepDive" class="p-3 bg-white rounded-xl border border-teal-200/70"></div>
+        </div>
+
+        <div id="bannerError" aria-live="polite" class="hidden bg-rose-50 border border-rose-200 rounded-2xl p-5 space-y-3">
+          <div class="flex items-start justify-between gap-4 flex-wrap">
+            <div class="space-y-1"><div class="text-sm font-bold text-rose-900">✕ 已紀錄錯題並調整記憶穩定度</div><div id="errorCorrectAnswer" class="text-sm text-slate-800"></div></div>
+            <button onclick="app.nextQuizQuestion()" class="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-semibold text-sm">繼續 →</button>
+          </div>
+          <div id="errorExplanationBox" class="text-xs text-rose-950 font-medium pt-2 border-t border-rose-200/70"></div>
+          <div id="errorSentenceDeepDive" class="p-3 bg-white rounded-xl border border-rose-200/70"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 畫面 5：結算畫面 ==================== -->
+    <section id="screenVictory" class="hidden flex-1 flex flex-col items-center justify-center text-center py-10 space-y-5">
+      <div class="w-16 h-16 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-3xl font-bold">✓</div>
+      <div><h2 class="text-2xl font-extrabold text-slate-900">訓練單元完成！</h2><p id="victorySubtitle" class="text-sm text-slate-500 mt-1"></p></div>
+      <div id="victoryStreakMsg" class="px-4 py-1.5 rounded-full bg-indigo-50 text-indigo-700 font-semibold text-xs border border-indigo-200"></div>
+      <div id="victoryPacingNote" class="hidden max-w-md w-full px-4 py-3 rounded-2xl text-xs font-medium leading-relaxed text-left"></div>
+      <div id="victoryLevelUpBanner" class="hidden px-4 py-2 rounded-xl bg-amber-50 text-amber-900 font-bold text-xs border border-amber-300 shadow-xs"></div>
+      <div class="grid grid-cols-3 gap-3 w-full max-w-md">
+        <div class="bg-white border border-slate-200 rounded-xl p-4"><div class="text-xs text-slate-400">經驗值</div><div id="victoryXp" class="text-xl font-bold text-indigo-600 mt-1">+150 XP</div></div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4"><div class="text-xs text-slate-400">正確率</div><div id="victoryAccuracy" class="text-xl font-bold text-teal-600 mt-1">100%</div></div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4"><div class="text-xs text-slate-400">耗時</div><div id="victoryDuration" class="text-xl font-bold text-slate-800 mt-1">6分10秒</div></div>
+      </div>
+      <div class="flex gap-3 w-full max-w-md">
+        <button onclick="app.showScreen('study')" class="flex-1 min-h-[48px] py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm">返回鍛鍊路徑</button>
+        <button onclick="app.showScreen('profile')" class="flex-1 min-h-[48px] py-3 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-semibold text-sm">檢視點數與獎勵</button>
+      </div>
+    </section>
+
+    <!-- ==================== 畫面 6：會員（等級・經驗與休息券・點數兌換・設定） ==================== -->
+    <section id="screenProfile" class="hidden space-y-4 pb-8">
+      <!-- 會員身分卡 -->
+      <div id="profileTierCard" class="rounded-2xl p-5 border shadow-sm space-y-3 tier-silver">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <div class="text-xs opacity-80 font-medium">目前會員方案</div>
+            <h2 id="profileTierName" class="font-serif text-2xl font-bold mt-0.5">銀會員（免費版）</h2>
+          </div>
+          <span id="profileLevelPill" class="px-3 py-1 rounded-full bg-white/15 text-xs font-bold">Lv.1</span>
+        </div>
+        <div id="profileTierExpiry" class="text-xs opacity-90">無期限 · 享有完整 7 天練習循環與記憶排程</div>
+        <div class="grid grid-cols-3 gap-2 pt-2 border-t border-white/15 text-center text-xs">
+          <div class="bg-white/10 rounded-xl p-2"><div class="opacity-75 text-[11px]">每週字數</div><div id="profilePaceStat" class="font-bold mt-0.5">10 字</div></div>
+          <div class="bg-white/10 rounded-xl p-2"><div class="opacity-75 text-[11px]">點數餘額</div><div id="profilePointsStat" class="font-bold mt-0.5">0 點</div></div>
+          <div class="bg-white/10 rounded-xl p-2"><div class="opacity-75 text-[11px]">休息券</div><div id="profileRestStat" class="font-bold mt-0.5">0 張</div></div>
+        </div>
+        <!-- 本機開發測試切換列（正式環境自動隱藏） -->
+        <div id="devTierSwitchBar" class="pt-2 border-t border-white/15 flex items-center justify-between gap-2 flex-wrap">
+          <span class="text-[11px] opacity-80">本機測試切換方案：</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" onclick="app.devSwitchTier('silver')" class="min-h-[32px] px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-bold">銀</button>
+            <button type="button" onclick="app.devSwitchTier('gold')" class="min-h-[32px] px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-bold">金</button>
+            <button type="button" onclick="app.devSwitchTier('platinum')" class="min-h-[32px] px-2.5 py-1 rounded-lg bg-white/25 hover:bg-white/35 text-xs font-bold">白金</button>
+          </div>
+        </div>
+        <!-- 正式環境專屬測試金鑰入口（僅設定 ECHORECALL_ADMIN_KEY 時顯示） -->
+        <div id="adminKeyUnlockBar" class="hidden pt-2 border-t border-white/15 flex items-center justify-between gap-2">
+          <span class="text-[11px] opacity-80">開發者手機測試：</span>
+          <button type="button" onclick="app.promptAdminPlatinum()" class="min-h-[32px] px-3 py-1 rounded-lg bg-white/20 hover:bg-white/30 text-xs font-bold">🔑 金鑰切換方案</button>
+        </div>
+      </div>
+
+      <!-- 等級經驗與休息一天券（由首頁移至此） -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
+          <div class="flex items-center gap-2">
+            <span id="rewardLevelBadge" class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-xs font-extrabold">Lv.1</span>
+            <span class="text-sm font-bold text-stone-900">升級進度與休息券</span>
+          </div>
+          <span id="rewardXpText" class="text-xs font-semibold text-[#1E5B47]">0 / 150 經驗</span>
+        </div>
+        <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+          <div id="rewardXpBar" class="h-full bg-gradient-to-r from-[#1E5B47] to-[#C45733] rounded-full transition-all duration-300" style="width: 0%;"></div>
+        </div>
+        <div class="flex items-center justify-between gap-3 pt-1">
+          <div class="text-xs text-stone-600">
+            可用休息券：<span id="rewardPassesCount" class="text-[#A64526] font-extrabold text-sm">0</span> 張（忙碌日可保護連勝）
+          </div>
+          <button id="btnUseRestPass" type="button" onclick="app.useRestDayPass()" class="min-h-[40px] px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 disabled:bg-stone-200 disabled:text-stone-400 disabled:cursor-not-allowed text-white font-bold text-xs transition whitespace-nowrap">
+            🎟️ 使用休息一天
+          </button>
+        </div>
+      </div>
+
+      <!-- 點數兌換金會員 -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <h3 class="font-serif text-base font-bold text-stone-900">點數與金會員兌換</h3>
+            <p class="text-xs text-stone-500 mt-0.5">每次升級與週獎勵可得點數（250 點＝1 週金會員，每 30 天限兌換 1 週）</p>
+            <p id="profilePointsExpiryHint" class="text-[11px] text-[#A64526] font-semibold mt-0.5">點數自獲得日起 60 天內有效</p>
+          </div>
+          <span id="profilePointsBadge" class="px-3 py-1 rounded-full bg-[#FDF2EE] border border-[#F2C7B7] text-[#A64526] font-extrabold text-sm whitespace-nowrap">0 點</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button id="btnRedeemGold1d" type="button" onclick="app.redeemGoldMember(1)" class="flex-1 min-h-[46px] px-4 py-2.5 rounded-xl bg-[#C45733] hover:bg-[#A64526] disabled:bg-stone-200 disabled:text-stone-400 text-white font-bold text-xs transition">
+            ✨ 250 點兌換 1 週（7天）金會員
+          </button>
+          <button type="button" onclick="app.openPaceSheet()" class="min-h-[46px] px-3.5 py-2.5 rounded-xl bg-[#ECF5F1] border border-[#B7D7CA] text-[#1E5B47] font-bold text-xs whitespace-nowrap">
+            調整每週字數
+          </button>
+        </div>
+        <div class="text-xs text-stone-600 space-y-1 bg-[#F6F1E9] rounded-xl p-3 border border-[#E5DCCD]">
+          <div>• <strong>銀（免費）</strong>：每週 10 字、穩健／均衡難度、完整聽說讀寫。</div>
+          <div>• <strong>金（點數兌換）</strong>：解鎖每週 20／30 字與高難度模式。</div>
+          <div>• <strong>白金（付費訂閱）</strong>：全部功能 ＋ 精細發音矯正評分。</div>
+        </div>
+        <div class="space-y-1.5">
+          <div class="text-xs font-bold text-stone-700">最近點數紀錄</div>
+          <div id="profilePointsLedger" class="space-y-1.5 text-xs text-stone-600"></div>
+        </div>
+      </div>
+
+      <!-- 每日鍛鍊提醒（依前一天鍛鍊時間自動提前 3 小時） -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <h3 class="font-serif text-base font-bold text-stone-900">⏰ 每日鍛鍊提醒</h3>
+            <p id="reminderScheduleDesc" class="text-xs text-stone-600 mt-0.5 leading-relaxed">系統會依您前一天練習的時間，自動提前 3 小時提醒您回來鍛鍊。</p>
+          </div>
+          <span id="reminderTimeBadge" class="px-2.5 py-1 rounded-full bg-[#ECF5F1] border border-[#B7D7CA] text-[#1E5B47] font-mono font-extrabold text-xs whitespace-nowrap shrink-0">19:00</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btnToggleReminder" type="button" onclick="app.toggleDailyReminder()" class="flex-1 min-h-[44px] px-3.5 py-2 rounded-xl bg-[#1E5B47] hover:bg-[#174939] text-white font-bold text-xs transition">
+            🔔 開啟每日提醒通知
+          </button>
+          <button type="button" onclick="app.downloadReminderIcs()" class="min-h-[44px] px-3 py-2 rounded-xl bg-[#F6F1E9] border border-[#E5DCCD] hover:bg-[#EFE9DF] text-stone-800 font-semibold text-xs whitespace-nowrap transition">
+            📅 加入行事曆
+          </button>
+        </div>
+      </div>
+
+      <!-- 帳號登入與資料授權同意 -->
+      <div class="editorial-card rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h3 class="font-serif text-base font-bold text-stone-900">帳號綁定與學習資料授權</h3>
+            <p class="text-xs text-stone-500 mt-0.5">正式上架後支援 Google 帳號跨裝置同步進度與會員資格</p>
+          </div>
+        </div>
+        <button type="button" onclick="app.showToast('正式上架時將啟用 Google OAuth 2.0 登入與跨裝置同步！', 'info')" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-white border border-[#E5DCCD] hover:bg-[#F6F1E9] text-stone-800 font-semibold text-xs flex items-center justify-center gap-2 transition">
+          <span>G</span><span>使用 Google 帳號登入（正式上架串接預留）</span>
+        </button>
+        <label class="flex items-start gap-2.5 bg-[#F6F1E9] border border-[#E5DCCD] rounded-xl p-3 cursor-pointer">
+          <input id="consentAiCheckbox" type="checkbox" onchange="app.toggleAiConsent(this.checked)" class="mt-0.5 w-4 h-4 accent-[#1E5B47]">
+          <span class="text-xs text-stone-700 leading-relaxed">
+            <strong>協助改善個人化學習體驗</strong>：允許 EchoRecall 以去識別化方式分析學習互動紀錄，用於持續優化個人化複習排程與題庫品質。您隨時可在此調整設定。
+          </span>
+        </label>
+      </div>
+
+      <!-- 個人設定選單（全白話） -->
+      <div class="editorial-card rounded-2xl divide-y divide-[#E5DCCD] overflow-hidden">
+        <button type="button" onclick="app.openCertificateModal()" class="w-full min-h-[52px] px-4 py-3 flex items-center justify-between text-left hover:bg-[#F6F1E9] transition">
+          <span class="text-sm font-semibold text-[#1E5B47]">🏆 專屬學習成就獎狀與診斷報表（白金）</span>
+          <span class="text-xs text-stone-400">→</span>
+        </button>
+        <button type="button" onclick="app.openFeedbackModal()" class="w-full min-h-[52px] px-4 py-3 flex items-center justify-between text-left hover:bg-[#F6F1E9] transition">
+          <span class="text-sm font-semibold text-stone-800">💬 會員意見反饋與問題回報</span>
+          <span class="text-xs text-stone-400">→</span>
+        </button>
+        <button type="button" onclick="app.openWhisperLabModal()" class="w-full min-h-[52px] px-4 py-3 flex items-center justify-between text-left hover:bg-[#F6F1E9] transition">
+          <span class="text-sm font-semibold text-stone-800">🎤 麥克風與多語發音測試</span>
+          <span class="text-xs text-stone-400">→</span>
+        </button>
+        <button id="navAzureBtn" type="button" onclick="app.openAzureModal()" class="w-full min-h-[52px] px-4 py-3 flex items-center justify-between text-left hover:bg-[#F6F1E9] transition">
+          <span class="text-sm font-semibold text-stone-800">🔊 語音與發音設定</span>
+          <span class="text-xs text-stone-400">→</span>
+        </button>
+        <button type="button" onclick="app.showScreen('guide')" class="w-full min-h-[52px] px-4 py-3 flex items-center justify-between text-left hover:bg-[#F6F1E9] transition">
+          <span class="text-sm font-semibold text-stone-800">📖 使用說明</span>
+          <span class="text-xs text-stone-400">→</span>
+        </button>
+        <button type="button" onclick="app.openResetGuardModal()" class="w-full min-h-[52px] px-4 py-3 flex items-center justify-between text-left hover:bg-rose-50 transition">
+          <span class="text-sm font-semibold text-rose-700">🗑️ 清空並重新開始學習</span>
+          <span class="text-xs text-rose-400">→</span>
+        </button>
+      </div>
+      <div class="text-center text-xs text-stone-400" id="anonSessionLabel">載入中...</div>
+    </section>
+
+  </main>
+
+  <!-- 手機優先底部固定分頁列 (Bottom Tab Bar) -->
+  <nav id="mobileTabBar" aria-label="主導覽列" class="fixed bottom-0 inset-x-0 z-40 bg-[#FFFDF9]/96 backdrop-blur-md border-t border-[#E5DCCD] safe-bottom">
+    <div class="mobile-shell grid grid-cols-4 px-2 pt-1.5">
+      <button id="navTab_study" type="button" onclick="app.showScreen('study')" aria-current="page" class="min-h-[52px] flex flex-col items-center justify-center gap-0.5 rounded-xl bg-[#ECF5F1] text-[#1E5B47] font-bold text-xs transition">
+        <span class="text-lg leading-none">🌊</span><span>鍛鍊</span>
+      </button>
+      <button id="navTab_analytics" type="button" onclick="app.showScreen('analytics')" class="min-h-[52px] flex flex-col items-center justify-center gap-0.5 rounded-xl text-stone-500 font-semibold text-xs transition">
+        <span class="text-lg leading-none">📊</span><span>診斷</span>
+      </button>
+      <button id="navTab_lexicon" type="button" onclick="app.showScreen('lexicon')" class="min-h-[52px] flex flex-col items-center justify-center gap-0.5 rounded-xl text-stone-500 font-semibold text-xs transition">
+        <span class="text-lg leading-none">📚</span><span>詞庫</span>
+      </button>
+      <button id="navTab_profile" type="button" onclick="app.showScreen('profile')" class="min-h-[52px] flex flex-col items-center justify-center gap-0.5 rounded-xl text-stone-500 font-semibold text-xs transition">
+        <span class="text-lg leading-none">👑</span><span>會員</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 全域 Toast 通知區與底部抽屜確認對話框 -->
+  <div id="toastContainer" aria-live="polite" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 w-[90%] max-w-[440px] pointer-events-none"></div>
+
+  <div id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-[480px] w-full p-5 sm:p-6 border-t sm:border border-slate-200 shadow-2xl space-y-4 safe-bottom">
+      <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
+      <h3 id="confirmModalTitle" class="font-serif text-lg font-bold text-stone-900">確認操作</h3>
+      <p id="confirmModalMsg" class="text-sm text-stone-600 leading-relaxed"></p>
+      <div class="flex gap-2.5 pt-2 border-t border-slate-100">
+        <button id="confirmModalCancelBtn" type="button" class="flex-1 min-h-[46px] px-4 py-2 rounded-xl bg-stone-100 text-stone-700 font-semibold text-sm">取消</button>
+        <button id="confirmModalOkBtn" type="button" class="flex-1 min-h-[46px] px-4 py-2 rounded-xl bg-[#1E5B47] hover:bg-[#174939] text-white font-semibold text-sm">確定</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 真實連勝日曆 Bottom Sheet -->
+  <div id="streakCalendarModal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-[480px] w-full p-5 border-t sm:border border-slate-200 shadow-2xl space-y-4 safe-bottom">
+      <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h3 class="font-serif text-lg font-bold text-stone-900">🔥 學習連勝日曆</h3>
+          <p id="streakCalMonthLabel" class="text-xs text-stone-500 mt-0.5">-- 年 -- 月</p>
+        </div>
+        <button type="button" onclick="document.getElementById('streakCalendarModal').classList.add('hidden')" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-stone-500 font-bold text-lg" aria-label="關閉">✕</button>
+      </div>
+      <div class="grid grid-cols-2 gap-2.5 text-center">
+        <div class="bg-[#ECF5F1] border border-[#B7D7CA] rounded-xl p-3">
+          <div class="text-xs text-[#1E5B47] font-semibold">目前連續學習</div>
+          <div class="text-2xl font-extrabold text-[#174939] mt-0.5"><span id="calStreakDays">0</span> 天</div>
+        </div>
+        <div class="bg-[#FDF2EE] border border-[#F2C7B7] rounded-xl p-3">
+          <div class="text-xs text-[#A64526] font-semibold">本週已練單字</div>
+          <div class="text-2xl font-extrabold text-[#A64526] mt-0.5"><span id="calWeeklyWords">0</span> 字</div>
+        </div>
+      </div>
+      <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-bold text-stone-400">
+        <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+      </div>
+      <div id="streakCalendarGrid" class="grid grid-cols-7 gap-1.5 text-center text-xs"></div>
+      <div class="flex items-center justify-center gap-4 text-[11px] text-stone-500 pt-1">
+        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-[#1E5B47]"></span>有練習</span>
+        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-[#C45733]"></span>使用休息券</span>
+        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full border-2 border-[#1E5B47]"></span>今天</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 會員意見反饋 Bottom Sheet -->
+  <div id="feedbackModal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-[480px] w-full p-5 border-t sm:border border-slate-200 shadow-2xl space-y-4 safe-bottom">
+      <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h3 class="font-serif text-lg font-bold text-stone-900">💬 意見反饋與問題回報</h3>
+          <p class="text-xs text-stone-500 mt-0.5">歡迎告訴我們使用建議、抓到的 Bug 或單字勘誤</p>
+        </div>
+        <button type="button" onclick="document.getElementById('feedbackModal').classList.add('hidden')" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-stone-500 font-bold text-lg" aria-label="關閉">✕</button>
+      </div>
+      <div class="space-y-3">
+        <select id="feedbackCategory" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DCCD] bg-white text-sm font-semibold text-stone-800">
+          <option value="功能建議">💡 功能建議</option>
+          <option value="問題回報">🐞 問題回報 / 抓 Bug</option>
+          <option value="題庫勘誤">📝 單字或題目勘誤</option>
+          <option value="其他">💬 其他意見</option>
+        </select>
+        <textarea id="feedbackMessage" rows="4" placeholder="請描述您的建議或遇到的狀況（至少 3 個字）..." class="w-full p-3.5 rounded-xl border border-[#E5DCCD] bg-white text-sm text-stone-800 focus:outline-none focus:border-[#1E5B47]"></textarea>
+      </div>
+      <div class="flex gap-2.5">
+        <button type="button" onclick="document.getElementById('feedbackModal').classList.add('hidden')" class="flex-1 min-h-[46px] rounded-xl bg-stone-100 text-stone-700 font-semibold text-sm">取消</button>
+        <button type="button" onclick="app.submitFeedback()" class="flex-1 min-h-[46px] rounded-xl bg-[#1E5B47] hover:bg-[#174939] text-white font-bold text-sm">送出反饋</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 雙重防呆：5 秒鎖定清空學習紀錄確認 Modal -->
+  <div id="resetGuardModal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-[480px] w-full p-5 border-t sm:border border-rose-200 shadow-2xl space-y-4 safe-bottom">
+      <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
+      <div class="space-y-1.5">
+        <h3 class="font-serif text-lg font-bold text-rose-700">⚠️ 再次確認：要清空所有學習紀錄嗎？</h3>
+        <p class="text-xs text-stone-600 leading-relaxed">此操作將永久清除您的連勝天數、經驗等級、點數與所有練習歷史，<strong>清空後無法復原</strong>。為避免誤觸，確認按鈕將在 5 秒後解鎖。</p>
+      </div>
+      <div class="flex gap-2.5 pt-1">
+        <button type="button" onclick="app.closeResetGuardModal()" class="flex-1 min-h-[46px] rounded-xl bg-stone-100 text-stone-700 font-semibold text-sm">取消</button>
+        <button id="btnConfirmResetExec" type="button" disabled onclick="app.executeResetSession()" class="flex-1 min-h-[46px] rounded-xl bg-rose-600 hover:bg-rose-700 disabled:bg-stone-200 disabled:text-stone-400 text-white font-bold text-sm transition">確認清空 (5s)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 白金專屬：學習成就獎狀與診斷報表 Modal -->
+  <div id="certificateModal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-end sm:items-center justify-center sm:p-4">
+    <div class="bg-[#FFFDF9] rounded-t-3xl sm:rounded-2xl max-w-[480px] w-full p-5 border-t sm:border-2 border-[#C45733]/40 shadow-2xl space-y-4 max-h-[90dvh] overflow-y-auto safe-bottom">
+      <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
+      <div id="certificatePrintableArea" class="rounded-2xl border-2 border-[#1E5B47]/40 bg-[#FAF6F0] p-5 space-y-4 text-center relative">
+        <div class="text-xs font-bold tracking-widest text-[#C45733] uppercase">ECHORECALL LEARNING CERTIFICATE</div>
+        <div>
+          <div class="text-3xl">🏆</div>
+          <h3 class="font-serif text-2xl font-bold text-stone-900 mt-1">英文學習成就獎狀</h3>
+          <div id="certIssuedDate" class="text-xs text-stone-500 mt-0.5">頒發日期：--</div>
+        </div>
+        <p id="certPraiseMsg" class="text-sm font-medium text-[#174939] bg-[#ECF5F1] border border-[#B7D7CA] rounded-xl p-3.5 leading-relaxed text-left"></p>
+        <div class="grid grid-cols-3 gap-2">
+          <div class="bg-white border border-[#E5DCCD] rounded-xl p-2.5"><div class="text-[11px] text-stone-500">已學單字</div><div id="certLearnedWords" class="text-lg font-extrabold text-[#1E5B47]">0</div></div>
+          <div class="bg-white border border-[#E5DCCD] rounded-xl p-2.5"><div class="text-[11px] text-stone-500">連續學習</div><div id="certStreak" class="text-lg font-extrabold text-[#C45733]">0 天</div></div>
+          <div class="bg-white border border-[#E5DCCD] rounded-xl p-2.5"><div class="text-[11px] text-stone-500">總正確率</div><div id="certAccuracy" class="text-lg font-extrabold text-stone-900">0%</div></div>
+        </div>
+        <div class="bg-white border border-[#E5DCCD] rounded-xl p-3 text-left space-y-2">
+          <div class="text-xs font-bold text-stone-800">📊 聽・說・讀・寫 個人診斷摘要</div>
+          <div id="certSkillSummary" class="grid grid-cols-2 gap-2 text-xs"></div>
+        </div>
+        <div class="text-[11px] text-stone-400 font-serif italic">Keep going — every word brings you closer to your goal.</div>
+      </div>
+      <div class="flex gap-2.5">
+        <button type="button" onclick="document.getElementById('certificateModal').classList.add('hidden')" class="flex-1 min-h-[46px] rounded-xl bg-stone-100 text-stone-700 font-semibold text-sm">關閉</button>
+        <button type="button" onclick="window.print()" class="flex-1 min-h-[46px] rounded-xl bg-[#1E5B47] hover:bg-[#174939] text-white font-bold text-sm">🖨️ 列印 / 儲存獎狀</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/speech.js?v=20261221_3"></script>
+  <script src="/static/js/app.js?v=20261221_3"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

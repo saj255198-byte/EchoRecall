@@ -1,0 +1,32 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database & Personal Learning Records (NEVER commit)
+data/*.db
+data/*.db*
+data/*.sqlite*
+data/*.tmp
+
+# Secrets, Env Files & Keys (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Packaged Mobile Binaries & Signing Files
+apk/
+*.apk
+*.aab
+*.zip
+
+# OS & Legacy Backup
+.DS_Store
+legacy/
+*.pdf

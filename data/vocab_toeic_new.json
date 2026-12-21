@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "toeic_1",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "itinerary",
+    "blankWord": "itinerary",
+    "pos": "n.",
+    "phonetic": "/aɪˈtɪn.ə.rer.i/",
+    "zh": "行程表；旅行計畫",
+    "examRef": "TOEIC Part 7 商務差旅",
+    "sentence": "Please review the attached itinerary and confirm your flight arrival time before Friday.",
+    "sentenceZh": "請檢視附件的行程表，並在週五前確認您的班機抵達時間。",
+    "examNote": "多益差旅題必考字！常搭配 travel itinerary / detailed itinerary。",
+    "enHint": "a planned route, schedule, or detailed plan of a journey or business trip",
+    "sentenceGlossary": [
+      {
+        "en": "attached",
+        "pos": "adj.",
+        "zh": "附加的（信件附件）"
+      },
+      {
+        "en": "confirm",
+        "pos": "v.",
+        "zh": "確認"
+      }
+    ]
+  },
+  {
+    "id": "toeic_2",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "reimbursement",
+    "blankWord": "reimbursement",
+    "pos": "n.",
+    "phonetic": "/ˌriː.ɪmˈbɝːs.mənt/",
+    "zh": "報銷；費用補償",
+    "examRef": "TOEIC Part 5 財務報帳",
+    "sentence": "Employees must submit original receipts within ten days to qualify for travel reimbursement.",
+    "sentenceZh": "員工必須在十天內提交原始收據，才符合差旅費報銷資格。",
+    "examNote": "動詞 reimburse (報銷、償還) 也是高考三等常考字，多益常考 expense reimbursement。",
+    "enHint": "repayment of money spent on business or travel expenses",
+    "sentenceGlossary": [
+      {
+        "en": "receipt",
+        "pos": "n.",
+        "zh": "收據"
+      },
+      {
+        "en": "qualify for",
+        "pos": "phr.",
+        "zh": "符合…資格"
+      }
+    ]
+  },
+  {
+    "id": "toeic_3",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "procurement",
+    "blankWord": "procurement",
+    "pos": "n.",
+    "phonetic": "/prəˈkjʊr.mənt/",
+    "zh": "採購；取得",
+    "examRef": "TOEIC Part 6 供應鏈",
+    "sentence": "The procurement department negotiated a 15 percent discount with our primary raw material supplier.",
+    "sentenceZh": "採購部門與我們的主要原料供應商談妥了 15% 的折扣。",
+    "examNote": "動詞 procure (採購、取得)。多益閱讀常見 procurement policy / procurement officer。",
+    "enHint": "the process of obtaining or purchasing goods and services for a business",
+    "sentenceGlossary": [
+      {
+        "en": "negotiate",
+        "pos": "v.",
+        "zh": "協商；談判"
+      },
+      {
+        "en": "supplier",
+        "pos": "n.",
+        "zh": "供應商"
+      }
+    ]
+  },
+  {
+    "id": "toeic_4",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "tentative",
+    "blankWord": "tentative",
+    "pos": "adj.",
+    "phonetic": "/ˈten.t̬ə.tɪv/",
+    "zh": "暫定的；初步的",
+    "examRef": "TOEIC Part 3 會議排程",
+    "sentence": "We have set a tentative launch date for October 12, pending final approval from the board.",
+    "sentenceZh": "我們已暫定 10 月 12 日為上市日期，尚待董事會最終核准。",
+    "examNote": "聽力與閱讀超高頻！常搭配 tentative schedule / tentative agreement。",
+    "enHint": "not certain or fixed; provisional and subject to change",
+    "sentenceGlossary": [
+      {
+        "en": "pending",
+        "pos": "prep./adj.",
+        "zh": "待定的；在…之前"
+      },
+      {
+        "en": "board",
+        "pos": "n.",
+        "zh": "董事會"
+      }
+    ]
+  },
+  {
+    "id": "toeic_5",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "streamline",
+    "blankWord": "streamline",
+    "pos": "v.",
+    "phonetic": "/ˈstriːm.laɪn/",
+    "zh": "精簡；使流程更順暢",
+    "examRef": "TOEIC Part 5 企業營運",
+    "sentence": "The new cloud software will streamline our invoicing process and reduce manual data entry errors.",
+    "sentenceZh": "新的雲端軟體將精簡我們的開立發票流程，並減少人工輸入資料的錯誤。",
+    "examNote": "字面是「流線型化」-> 讓工作流程更有效率。常搭配 streamline operations / workflow。",
+    "enHint": "to make a system, organization, or process simpler and more efficient",
+    "sentenceGlossary": [
+      {
+        "en": "invoice",
+        "pos": "n./v.",
+        "zh": "發票；請款單"
+      },
+      {
+        "en": "manual",
+        "pos": "adj.",
+        "zh": "人工的；手動的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_6",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "compliant",
+    "blankWord": "compliant",
+    "pos": "adj.",
+    "phonetic": "/kəmˈplaɪ.ənt/",
+    "zh": "符合規定（法規）的",
+    "examRef": "TOEIC Part 5 法規遵循",
+    "sentence": "All imported electronics must be fully compliant with international safety standards.",
+    "sentenceZh": "所有進口電子產品都必須完全符合國際安全標準。",
+    "examNote": "必考介系詞搭配：be compliant with = comply with (遵守)。名詞 compliance (合規)。",
+    "enHint": "acting in accordance with a rule, law, or official standard (used with with)",
+    "sentenceGlossary": [
+      {
+        "en": "comply with",
+        "pos": "phr.",
+        "zh": "遵守；符合"
+      },
+      {
+        "en": "standard",
+        "pos": "n.",
+        "zh": "標準；規範"
+      }
+    ]
+  },
+  {
+    "id": "toeic_7",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "contingency",
+    "blankWord": "contingency",
+    "pos": "n.",
+    "phonetic": "/kənˈtɪn.dʒən.si/",
+    "zh": "緊急應變；突發事件",
+    "examRef": "TOEIC Part 7 風險管理",
+    "sentence": "Management drafted a contingency plan in case the port strike delays our overseas shipments.",
+    "sentenceZh": "管理層擬定了應變計畫，以防港口罷工延誤我們的海外貨運。",
+    "examNote": "黃金搭配 contingency plan (應變計畫) / contingency fund (緊急預備金)。",
+    "enHint": "a possible future event or emergency that must be prepared for in advance",
+    "sentenceGlossary": [
+      {
+        "en": "draft",
+        "pos": "v./n.",
+        "zh": "起草；草稿"
+      },
+      {
+        "en": "shipment",
+        "pos": "n.",
+        "zh": "貨運；一批貨物"
+      }
+    ]
+  },
+  {
+    "id": "toeic_8",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "delegate",
+    "blankWord": "delegate",
+    "pos": "v.",
+    "phonetic": "/ˈdel.ə.ɡeɪt/",
+    "zh": "授權；委派（任務）",
+    "examRef": "TOEIC Part 5 職場管理",
+    "sentence": "Effective managers know how to delegate routine tasks so they can focus on strategic planning.",
+    "sentenceZh": "高效率的管理者懂得委派例行任務，以便專注於策略規劃。",
+    "examNote": "當動詞念 /-ɡeɪt/（委派）；當名詞念 /-ɡət/（代表團成員）。",
+    "enHint": "to entrust a task or responsibility to another person, typically a junior colleague",
+    "sentenceGlossary": [
+      {
+        "en": "routine",
+        "pos": "adj./n.",
+        "zh": "例行的；日常事務"
+      },
+      {
+        "en": "strategic",
+        "pos": "adj.",
+        "zh": "策略性的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_9",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "expedite",
+    "blankWord": "expedite",
+    "pos": "v.",
+    "phonetic": "/ˈek.spə.daɪt/",
+    "zh": "加速處理；加急",
+    "examRef": "TOEIC Part 6 物流客服",
+    "sentence": "We can expedite your order via express courier for an additional twenty-dollar fee.",
+    "sentenceZh": "只要額外支付二十美元，我們就能透過快遞為您加急處理訂單。",
+    "examNote": "字根 ex (出) + ped (腳) -> 讓腳步快起來！多益常考 expedited shipping (加急運送)。",
+    "enHint": "to make an action or process happen sooner or be accomplished more quickly",
+    "sentenceGlossary": [
+      {
+        "en": "courier",
+        "pos": "n.",
+        "zh": "快遞公司；快遞員"
+      },
+      {
+        "en": "additional",
+        "pos": "adj.",
+        "zh": "額外的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_10",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "discrepancy",
+    "blankWord": "discrepancy",
+    "pos": "n.",
+    "phonetic": "/dɪˈskrep.ən.si/",
+    "zh": "差異；不符（帳目、數據）",
+    "examRef": "TOEIC Part 7 會計稽核",
+    "sentence": "The accountant noticed a slight discrepancy between the monthly sales report and the bank statement.",
+    "sentenceZh": "會計師注意到月銷售報告與銀行對帳單之間有細微差異。",
+    "examNote": "多益對帳與客服信件必考字！常考 discrepancy between A and B。",
+    "enHint": "an unexpected difference or mismatch between two figures, facts, or accounts",
+    "sentenceGlossary": [
+      {
+        "en": "bank statement",
+        "pos": "n.",
+        "zh": "銀行對帳單"
+      },
+      {
+        "en": "slight",
+        "pos": "adj.",
+        "zh": "輕微的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_11",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "lucrative",
+    "blankWord": "lucrative",
+    "pos": "adj.",
+    "phonetic": "/ˈluː.krə.t̬ɪv/",
+    "zh": "利潤豐厚的；賺大錢的",
+    "examRef": "TOEIC Part 5 商業合作",
+    "sentence": "Signing the exclusive distribution contract proved to be a highly lucrative deal for the startup.",
+    "sentenceZh": "簽署這份獨家經銷合約對該新創公司而言是一筆利潤極為豐厚的交易。",
+    "examNote": "常考搭配 lucrative contract / lucrative market / lucrative opportunity。",
+    "enHint": "producing a great deal of financial profit; very profitable",
+    "sentenceGlossary": [
+      {
+        "en": "exclusive",
+        "pos": "adj.",
+        "zh": "獨家的；專屬的"
+      },
+      {
+        "en": "distribution",
+        "pos": "n.",
+        "zh": "經銷；配送"
+      }
+    ]
+  },
+  {
+    "id": "toeic_12",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "adjourn",
+    "blankWord": "adjourn",
+    "pos": "v.",
+    "phonetic": "/əˈdʒɝːn/",
+    "zh": "休會；延期",
+    "examRef": "TOEIC Part 3 會議結束",
+    "sentence": "Since all agenda items have been covered, let us adjourn the meeting until next Tuesday.",
+    "sentenceZh": "既然所有議程項目都已討論完畢，我們就先休會到下週二吧。",
+    "examNote": "字根 ad + journ (day 日，同 journal) -> 延到改日再議。常考 adjourn the meeting。",
+    "enHint": "to break off or end a formal meeting or session with the intention of resuming it later",
+    "sentenceGlossary": [
+      {
+        "en": "agenda",
+        "pos": "n.",
+        "zh": "議程"
+      },
+      {
+        "en": "cover",
+        "pos": "v.",
+        "zh": "涵蓋；討論到"
+      }
+    ]
+  },
+  {
+    "id": "toeic_13",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "onboarding",
+    "blankWord": "onboarding",
+    "pos": "n.",
+    "phonetic": "/ˈɑːn.bɔːr.dɪŋ/",
+    "zh": "新人入職培訓；到職引導",
+    "examRef": "TOEIC Part 7 人資公告",
+    "sentence": "All newly hired engineers will attend a three-day onboarding workshop next week.",
+    "sentenceZh": "所有新進工程師下週將參加為期三天的新人入職培訓工作坊。",
+    "examNote": "現代職場與新版多益超高頻字！指讓新員工「上船 (on board)」熟悉公司制度與工具。",
+    "enHint": "the process of integrating and training a new employee into an organization",
+    "sentenceGlossary": [
+      {
+        "en": "workshop",
+        "pos": "n.",
+        "zh": "工作坊；研習會"
+      },
+      {
+        "en": "newly hired",
+        "pos": "adj.",
+        "zh": "新聘任的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_14",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "stipend",
+    "blankWord": "stipend",
+    "pos": "n.",
+    "phonetic": "/ˈstaɪ.pend/",
+    "zh": "津貼；定期補助費",
+    "examRef": "TOEIC Part 6 福利政策",
+    "sentence": "Remote employees receive a monthly stipend to cover home internet and ergonomic office equipment.",
+    "sentenceZh": "遠距員工每月可獲得一筆津貼，用於支付家用網路與人體工學辦公設備。",
+    "examNote": "指固定發放的生活或研究津貼，常考 monthly stipend / travel stipend。",
+    "enHint": "a fixed regular sum of money paid as an allowance or subsidy",
+    "sentenceGlossary": [
+      {
+        "en": "remote",
+        "pos": "adj.",
+        "zh": "遠距的；偏遠的"
+      },
+      {
+        "en": "ergonomic",
+        "pos": "adj.",
+        "zh": "人體工學的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_15",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "turnover",
+    "blankWord": "turnover",
+    "pos": "n.",
+    "phonetic": "/ˈtɝːnˌoʊ.vɚ/",
+    "zh": "人員流動率；營業額",
+    "examRef": "TOEIC Part 5 人資與財務",
+    "sentence": "Improving workplace flexibility helped the firm significantly reduce its annual employee turnover.",
+    "sentenceZh": "提升職場彈性幫助該公司大幅降低了年度員工流動率。",
+    "examNote": "多益一詞多義必考：1) staff turnover (人員離職/流動率)；2) annual turnover (年營業額)。",
+    "enHint": "the rate at which employees leave a workforce and are replaced; or total sales revenue",
+    "sentenceGlossary": [
+      {
+        "en": "flexibility",
+        "pos": "n.",
+        "zh": "彈性；靈活性"
+      },
+      {
+        "en": "significantly",
+        "pos": "adv.",
+        "zh": "顯著地；大幅地"
+      }
+    ]
+  },
+  {
+    "id": "toeic_16",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "solicit",
+    "blankWord": "solicit",
+    "pos": "v.",
+    "phonetic": "/səˈlɪs.ɪt/",
+    "zh": "徵求（意見、報價）；招攬",
+    "examRef": "TOEIC Part 6 市場調查",
+    "sentence": "The marketing team sent out surveys to solicit feedback from loyal customers.",
+    "sentenceZh": "行銷團隊寄出問卷，向忠實客戶徵求回饋意見。",
+    "examNote": "常見搭配 solicit feedback (徵求意見) / solicit bids (招標)。",
+    "enHint": "to ask for, seek, or try to obtain something such as feedback, bids, or support",
+    "sentenceGlossary": [
+      {
+        "en": "survey",
+        "pos": "n.",
+        "zh": "問卷調查"
+      },
+      {
+        "en": "loyal",
+        "pos": "adj.",
+        "zh": "忠實的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_17",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "demographics",
+    "blankWord": "demographics",
+    "pos": "n.",
+    "phonetic": "/ˌdem.əˈɡræf.ɪks/",
+    "zh": "人口統計資料；客群結構",
+    "examRef": "TOEIC Part 7 行銷分析",
+    "sentence": "Understanding target demographics allows advertisers to tailor their campaigns more effectively.",
+    "sentenceZh": "了解目標客群結構能讓廣告商更有效地量身打造行銷活動。",
+    "examNote": "字根 demo (人群) + graph (寫/圖表)。常考 target demographics (目標受眾)。",
+    "enHint": "statistical data relating to the population and particular groups within it (age, income, etc.)",
+    "sentenceGlossary": [
+      {
+        "en": "tailor",
+        "pos": "v.",
+        "zh": "量身打造；調整"
+      },
+      {
+        "en": "campaign",
+        "pos": "n.",
+        "zh": "行銷活動；宣傳活動"
+      }
+    ]
+  },
+  {
+    "id": "toeic_18",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "merchandise",
+    "blankWord": "merchandise",
+    "pos": "n.",
+    "phonetic": "/ˈmɝː.tʃən.daɪs/",
+    "zh": "商品；貨品（不可數名詞）",
+    "examRef": "TOEIC Part 4 零售廣播",
+    "sentence": "Defective merchandise may be exchanged for a full refund within thirty days of purchase.",
+    "sentenceZh": "瑕疵商品可在購買後三十天內退換並獲得全額退款。",
+    "examNote": "注意文法陷阱：merchandise 是集合不可數名詞，絕不加 s！",
+    "enHint": "goods or products to be bought and sold in a store (uncountable noun)",
+    "sentenceGlossary": [
+      {
+        "en": "defective",
+        "pos": "adj.",
+        "zh": "有瑕疵的；故障的"
+      },
+      {
+        "en": "refund",
+        "pos": "n./v.",
+        "zh": "退款"
+      }
+    ]
+  },
+  {
+    "id": "toeic_19",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "warranty",
+    "blankWord": "warranty",
+    "pos": "n.",
+    "phonetic": "/ˈwɔːr.ən.t̬i/",
+    "zh": "保固書；產品保修期",
+    "examRef": "TOEIC Part 7 售後服務",
+    "sentence": "Every espresso machine comes with a two-year limited warranty covering parts and labor.",
+    "sentenceZh": "每台義式咖啡機都附有兩年有限保固，涵蓋零件與維修人工費。",
+    "examNote": "必考搭配 under warranty (在保固期內) / extended warranty (延長保固)。",
+    "enHint": "a written guarantee promising to repair or replace a purchased product within a specified period",
+    "sentenceGlossary": [
+      {
+        "en": "parts and labor",
+        "pos": "phr.",
+        "zh": "零件與工資"
+      },
+      {
+        "en": "limited",
+        "pos": "adj.",
+        "zh": "有限的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_20",
+    "track": "toeic_new",
+    "week": 1,
+    "word": "renovate",
+    "blankWord": "renovate",
+    "pos": "v.",
+    "phonetic": "/ˈren.ə.veɪt/",
+    "zh": "翻新；整修（建築、門市）",
+    "examRef": "TOEIC Part 4 場館公告",
+    "sentence": "The downtown branch will close temporarily next month to renovate its lobby and customer lounge.",
+    "sentenceZh": "市中心分行下個月將暫時關閉，以翻新大廳與客戶休息區。",
+    "examNote": "字根 re (再) + nov (new 新) -> 煥然一新。名詞 renovation (翻修工程)。",
+    "enHint": "to restore and repair an older building or room to a good, modern condition",
+    "sentenceGlossary": [
+      {
+        "en": "temporarily",
+        "pos": "adv.",
+        "zh": "暫時地"
+      },
+      {
+        "en": "branch",
+        "pos": "n.",
+        "zh": "分行；分店"
+      }
+    ]
+  },
+  {
+    "id": "toeic_21",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "appraisal",
+    "blankWord": "appraisal",
+    "pos": "n.",
+    "phonetic": "/əˈpreɪ.zəl/",
+    "zh": "績效評估；估價",
+    "examRef": "TOEIC Part 5 績效考核",
+    "sentence": "During the annual performance appraisal, supervisors review each employee's goals and achievements.",
+    "sentenceZh": "在年度績效評估期間，主管會檢視每位員工的目標與成就。",
+    "examNote": "黃金搭配 performance appraisal (績效考核) / property appraisal (房產估價)。",
+    "enHint": "an act of assessing or evaluating someone's work performance or the value of something",
+    "sentenceGlossary": [
+      {
+        "en": "supervisor",
+        "pos": "n.",
+        "zh": "主管；監督者"
+      },
+      {
+        "en": "achievement",
+        "pos": "n.",
+        "zh": "成就；業績"
+      }
+    ]
+  },
+  {
+    "id": "toeic_22",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "subsidiary",
+    "blankWord": "subsidiary",
+    "pos": "n.",
+    "phonetic": "/səbˈsɪd.i.er.i/",
+    "zh": "子公司；附屬機構",
+    "examRef": "TOEIC Part 7 企業併購",
+    "sentence": "The Tokyo-based conglomerate recently acquired a logistics subsidiary in Singapore.",
+    "sentenceZh": "這家總部位於東京的企業集團最近收購了新加坡的一家物流子公司。",
+    "examNote": "商務閱讀超高頻！常考 wholly owned subsidiary (全資子公司)。",
+    "enHint": "a company controlled or owned by a larger parent holding company",
+    "sentenceGlossary": [
+      {
+        "en": "conglomerate",
+        "pos": "n.",
+        "zh": "大型企業集團"
+      },
+      {
+        "en": "acquire",
+        "pos": "v.",
+        "zh": "收購；取得"
+      }
+    ]
+  },
+  {
+    "id": "toeic_23",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "proprietary",
+    "blankWord": "proprietary",
+    "pos": "adj.",
+    "phonetic": "/prəˈpraɪ.ə.ter.i/",
+    "zh": "專有的；擁有專利的",
+    "examRef": "TOEIC Part 6 科技智財",
+    "sentence": "Contractors must sign a confidentiality agreement before accessing any proprietary software.",
+    "sentenceZh": "承包商在存取任何專有軟體前，必須簽署保密協議。",
+    "examNote": "與 property (財產) 同源 -> 公司專屬財產。常搭配 proprietary technology / information。",
+    "enHint": "relating to an owner or ownership; privately owned and legally protected from copying",
+    "sentenceGlossary": [
+      {
+        "en": "confidentiality",
+        "pos": "n.",
+        "zh": "保密性"
+      },
+      {
+        "en": "contractor",
+        "pos": "n.",
+        "zh": "承包商；約聘人員"
+      }
+    ]
+  },
+  {
+    "id": "toeic_24",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "benchmark",
+    "blankWord": "benchmark",
+    "pos": "n./v.",
+    "phonetic": "/ˈbentʃ.mɑːrk/",
+    "zh": "基準；標竿；衡量標準",
+    "examRef": "TOEIC Part 7 績效評比",
+    "sentence": "Quarterly customer satisfaction scores serve as a key benchmark for regional store managers.",
+    "sentenceZh": "每季的顧客滿意度分數是衡量區域店長績效的關鍵標竿。",
+    "examNote": "多益商業分析高頻字！常考 industry benchmark (產業標竿) / set a benchmark。",
+    "enHint": "a standard or point of reference against which performance or quality is measured",
+    "sentenceGlossary": [
+      {
+        "en": "quarterly",
+        "pos": "adj.",
+        "zh": "每季的"
+      },
+      {
+        "en": "regional",
+        "pos": "adj.",
+        "zh": "區域性的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_25",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "agenda",
+    "blankWord": "agenda",
+    "pos": "n.",
+    "phonetic": "/əˈdʒen.də/",
+    "zh": "議程；待辦事項清單",
+    "examRef": "TOEIC 會議溝通",
+    "sentence": "Please review the meeting agenda before noon so we can finalize the budget items on time.",
+    "sentenceZh": "請在中午前審閱會議議程，以便我們準時敲定預算項目。",
+    "examNote": "商務會議必考字：on the agenda (列入議程)、set the agenda。",
+    "enHint": "a list of items to be discussed at a formal meeting",
+    "sentenceGlossary": [
+      {
+        "en": "finalize",
+        "pos": "v.",
+        "zh": "敲定；定案"
+      }
+    ]
+  },
+  {
+    "id": "toeic_26",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "invoice",
+    "blankWord": "invoice",
+    "pos": "n./v.",
+    "phonetic": "/ˈɪn.vɔɪs/",
+    "zh": "發票；請款單；開立請款單",
+    "examRef": "TOEIC 財務結算",
+    "sentence": "All vendor invoices must be submitted to accounting within fifteen days of delivery.",
+    "sentenceZh": "所有供應商請款單必須在交貨後十五天內提交給會計部門。",
+    "examNote": "多益財會高頻字，注意區分 receipt (收據) 與 invoice (請款發票)。",
+    "enHint": "a commercial document requesting payment for goods or services provided",
+    "sentenceGlossary": [
+      {
+        "en": "vendor",
+        "pos": "n.",
+        "zh": "供應商"
+      }
+    ]
+  },
+  {
+    "id": "toeic_27",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "inventory",
+    "blankWord": "inventory",
+    "pos": "n.",
+    "phonetic": "/ˈɪn.vən.tɔːr.i/",
+    "zh": "庫存；存貨清單",
+    "examRef": "TOEIC 倉儲物流",
+    "sentence": "The warehouse team conducted a full inventory audit ahead of the holiday shipping rush.",
+    "sentenceZh": "倉儲團隊在節慶出貨高峰前進行了全面庫存盤點。",
+    "examNote": "常考搭配 take inventory (盤點庫存)、inventory management (庫存管理)。",
+    "enHint": "a complete list of goods or stock currently held by a business",
+    "sentenceGlossary": [
+      {
+        "en": "warehouse",
+        "pos": "n.",
+        "zh": "倉庫"
+      }
+    ]
+  },
+  {
+    "id": "toeic_28",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "negotiate",
+    "blankWord": "negotiate",
+    "pos": "v.",
+    "phonetic": "/nəˈɡoʊ.ʃi.eɪt/",
+    "zh": "協商；談判；洽談",
+    "examRef": "TOEIC 合約採購",
+    "sentence": "Our legal team will negotiate more flexible lease terms with the commercial landlord next week.",
+    "sentenceZh": "我們法務團隊下週將與商辦房東協商更有彈性的租約條款。",
+    "examNote": "名詞 negotiation (談判)，常搭配 negotiate a contract / terms。",
+    "enHint": "to try to reach an agreement or compromise through formal discussion",
+    "sentenceGlossary": [
+      {
+        "en": "lease",
+        "pos": "n.",
+        "zh": "租約"
+      }
+    ]
+  },
+  {
+    "id": "toeic_30",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "mandatory",
+    "blankWord": "mandatory",
+    "pos": "adj.",
+    "phonetic": "/ˈmæn.də.tɔːr.i/",
+    "zh": "強制的；必須的；規定的",
+    "examRef": "TOEIC 人資公告",
+    "sentence": "Attendance at Friday morning cybersecurity training is mandatory for all full-time employees.",
+    "sentenceZh": "所有全職員工皆須強制參加週五早上的資安訓練。",
+    "examNote": "同義字 compulsory / obligatory；反義字 optional (選修的)。",
+    "enHint": "required by law, policy, or official rules with no option to skip",
+    "sentenceGlossary": [
+      {
+        "en": "attendance",
+        "pos": "n.",
+        "zh": "出席"
+      }
+    ]
+  },
+  {
+    "id": "toeic_31",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "quota",
+    "blankWord": "quota",
+    "pos": "n.",
+    "phonetic": "/ˈkwoʊ.tə/",
+    "zh": "配額；業績定額；限額",
+    "examRef": "TOEIC 業務管理",
+    "sentence": "Every regional sales representative exceeded their quarterly revenue quota by at least twelve percent.",
+    "sentenceZh": "每位區域業務代表都超額達成季度營收配額至少百分之十二。",
+    "examNote": "商務高頻詞：meet/exceed a quota (達成／超越業績目標)。",
+    "enHint": "a fixed target, share, or maximum number assigned to a person or group",
+    "sentenceGlossary": [
+      {
+        "en": "exceed",
+        "pos": "v.",
+        "zh": "超越"
+      }
+    ]
+  },
+  {
+    "id": "toeic_33",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "voucher",
+    "blankWord": "voucher",
+    "pos": "n.",
+    "phonetic": "/ˈvaʊ.tʃɚ/",
+    "zh": "兌換券；抵用券；憑證",
+    "examRef": "TOEIC 客服差旅",
+    "sentence": "Passengers affected by the delayed flight received a meal voucher valid at all airport cafes.",
+    "sentenceZh": "受班機延誤影響的旅客收到一張全機場咖啡廳通用的餐飲抵用券。",
+    "examNote": "多益差旅與客服高頻字：travel voucher / gift voucher / redeem a voucher。",
+    "enHint": "a printed or digital coupon that can be exchanged for goods, discounts, or services",
+    "sentenceGlossary": [
+      {
+        "en": "valid",
+        "pos": "adj.",
+        "zh": "有效的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_34",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "consensus",
+    "blankWord": "consensus",
+    "pos": "n.",
+    "phonetic": "/kənˈsen.səs/",
+    "zh": "共識；一致意見",
+    "examRef": "TOEIC 會議決策",
+    "sentence": "After two hours of debate, the board finally reached a consensus on the expansion timeline.",
+    "sentenceZh": "經過兩小時討論後，董事會終於就擴張時程達成共識。",
+    "examNote": "固定搭配 reach a consensus (達成共識)，拼法注意是 s-e-n-s-u-s。",
+    "enHint": "general agreement reached among members of a group",
+    "sentenceGlossary": [
+      {
+        "en": "expansion",
+        "pos": "n.",
+        "zh": "擴張"
+      }
+    ]
+  },
+  {
+    "id": "toeic_35",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "allocate",
+    "blankWord": "allocate",
+    "pos": "v.",
+    "phonetic": "/ˈæl.ə.keɪt/",
+    "zh": "分配；撥出（預算／資源）",
+    "examRef": "TOEIC 預算規劃",
+    "sentence": "The finance committee decided to allocate additional funds toward automated quality testing.",
+    "sentenceZh": "財務委員會決定撥出額外資金投入自動化品管測試。",
+    "examNote": "名詞 allocation (資源配置)，常搭配 allocate budget / resources to。",
+    "enHint": "to distribute or set aside resources, money, or time for a specific purpose",
+    "sentenceGlossary": [
+      {
+        "en": "automated",
+        "pos": "adj.",
+        "zh": "自動化的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_36",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "outsource",
+    "blankWord": "outsource",
+    "pos": "v.",
+    "phonetic": "/ˈaʊt.sɔːrs/",
+    "zh": "外包；委外處理",
+    "examRef": "TOEIC 營運管理",
+    "sentence": "Several mid-sized retailers outsource payroll processing to specialized accounting firms.",
+    "sentenceZh": "幾家中型零售商將薪資發放作業外包給專業會計事務所。",
+    "examNote": "商業營運必考字，反義為 in-house (內部自辦)。",
+    "enHint": "to contract work or services out to an external company instead of doing them internally",
+    "sentenceGlossary": [
+      {
+        "en": "payroll",
+        "pos": "n.",
+        "zh": "薪資名冊；發薪作業"
+      }
+    ]
+  },
+  {
+    "id": "toeic_37",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "credential",
+    "blankWord": "credential",
+    "pos": "n.",
+    "phonetic": "/krɪˈden.ʃəl/",
+    "zh": "資歷；證書；登入憑證",
+    "examRef": "TOEIC 招募人資",
+    "sentence": "Candidates applying for the senior analyst role must verify their professional credentials online.",
+    "sentenceZh": "應徵資深分析師職位的候選人必須在線上驗證其專業證照資歷。",
+    "examNote": "常用複數 credentials，可指學經歷證書或帳號登入憑證。",
+    "enHint": "a qualification, achievement, or official document proving suitability or identity",
+    "sentenceGlossary": [
+      {
+        "en": "candidate",
+        "pos": "n.",
+        "zh": "候選人；應徵者"
+      }
+    ]
+  },
+  {
+    "id": "toeic_38",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "adjacent",
+    "blankWord": "adjacent",
+    "pos": "adj.",
+    "phonetic": "/əˈdʒeɪ.sənt/",
+    "zh": "鄰近的；毗連的",
+    "examRef": "TOEIC 空間導覽",
+    "sentence": "Complimentary visitor parking is available in the multi-level garage adjacent to the convention center.",
+    "sentenceZh": "毗鄰會議中心的立體停車場提供免費訪客停車位。",
+    "examNote": "多益 Part 1/7 常考介系詞搭配：adjacent to (緊鄰著)。",
+    "enHint": "next to or adjoining something else",
+    "sentenceGlossary": [
+      {
+        "en": "complimentary",
+        "pos": "adj.",
+        "zh": "免費招待的"
+      }
+    ]
+  },
+  {
+    "id": "toeic_39",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "remuneration",
+    "blankWord": "remuneration",
+    "pos": "n.",
+    "phonetic": "/rɪˌmjuː.nəˈreɪ.ʃən/",
+    "zh": "報酬；薪酬；酬勞",
+    "examRef": "TOEIC 薪酬福利",
+    "sentence": "The revised executive remuneration package ties annual bonuses closely to sustainability goals.",
+    "sentenceZh": "修訂後的高階主管薪酬方案將年度獎金與永續目標緊密掛鉤。",
+    "examNote": "多益進階商務字，相當於正式版的 compensation / pay。",
+    "enHint": "money or financial compensation paid for work or a service",
+    "sentenceGlossary": [
+      {
+        "en": "sustainability",
+        "pos": "n.",
+        "zh": "永續發展"
+      }
+    ]
+  },
+  {
+    "id": "toeic_40",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "prototype",
+    "blankWord": "prototype",
+    "pos": "n.",
+    "phonetic": "/ˈproʊ.tə.taɪp/",
+    "zh": "原型；樣機；試作模型",
+    "examRef": "TOEIC 產品研發",
+    "sentence": "Engineers unveiled a working prototype of the foldable solar charger at the Taipei trade show.",
+    "sentenceZh": "工程師在台北商展上發表了可摺疊太陽能充電器的可運作原型機。",
+    "examNote": "產品開發與科技簡報高頻字，字首 proto- 表「最初、原始」。",
+    "enHint": "an early working model of a product built to test a concept before mass production",
+    "sentenceGlossary": [
+      {
+        "en": "unveil",
+        "pos": "v.",
+        "zh": "發表；揭幕"
+      }
+    ]
+  },
+  {
+    "id": "toeic_41",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "dispatch",
+    "blankWord": "dispatch",
+    "pos": "v./n.",
+    "phonetic": "/dɪˈspætʃ/",
+    "zh": "派遣；發貨；迅速寄出",
+    "examRef": "TOEIC 物流配送",
+    "sentence": "Orders confirmed before three o-clock will be dispatched from our central depot the same afternoon.",
+    "sentenceZh": "下午三點前確認的訂單將於當天下午從中央物流中心發貨。",
+    "examNote": "多益物流高頻字：dispatch goods (發貨)、dispatch a technician (派遣技師)。",
+    "enHint": "to send off goods, messages, or personnel promptly to a destination",
+    "sentenceGlossary": [
+      {
+        "en": "depot",
+        "pos": "n.",
+        "zh": "倉庫；轉運站"
+      }
+    ]
+  },
+  {
+    "id": "toeic_42",
+    "track": "toeic_new",
+    "week": 2,
+    "word": "tariff",
+    "blankWord": "tariff",
+    "pos": "n.",
+    "phonetic": "/ˈtær.ɪf/",
+    "zh": "關稅；價目表；費率表",
+    "examRef": "TOEIC 國際貿易",
+    "sentence": "Exporters adjusted their wholesale pricing following the announcement of lower customs tariffs.",
+    "sentenceZh": "出口商在降低海關關稅的消息公布後調整了批發定價。",
+    "examNote": "國際貿易與報價必考字：import tariff (進口關稅)、customs tariff。",
+    "enHint": "a tax or duty imposed on imported or exported goods, or an official schedule of charges",
+    "sentenceGlossary": [
+      {
+        "en": "wholesale",
+        "pos": "adj.",
+        "zh": "批發的"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+# EchoRecall 雲端輕量版相依套件（Google Cloud Run 免費層專用，不含 PyTorch / Whisper）
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-multipart==0.0.20
+scikit-learn==1.6.1
+numpy==2.2.1
+scipy==1.15.0
+google-cloud-storage==2.19.0

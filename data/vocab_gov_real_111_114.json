@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "g114_1",
+    "track": "gov_real",
+    "week": 1,
+    "word": "auction",
+    "blankWord": "auctioned",
+    "pos": "v.",
+    "phonetic": "/ˈɑːk.ʃən/",
+    "zh": "拍賣；競標出售",
+    "examRef": "114高考三級 #21 (正解)",
+    "sentence": "The baseball of the homerun in the All-Star game was auctioned to raise money for charity.",
+    "sentenceZh": "明星賽的全壘打球被拿去拍賣，為慈善機構募款。",
+    "examNote": "常與 audition (試鏡)、authorize (授權) 並列當形似干擾選項！",
+    "enHint": "to sell something publicly to the person who offers the highest price",
+    "sentenceGlossary": [
+      {
+        "en": "charity",
+        "pos": "n.",
+        "zh": "慈善機構"
+      },
+      {
+        "en": "audition",
+        "pos": "v./n.",
+        "zh": "試鏡；試演"
+      }
+    ]
+  },
+  {
+    "id": "g114_2",
+    "track": "gov_real",
+    "week": 1,
+    "word": "advocate",
+    "blankWord": "advocated",
+    "pos": "v.",
+    "phonetic": "/ˈæd.və.keɪt/",
+    "zh": "提倡；主張；公開支持",
+    "examRef": "114高考三級 #22 (正解)",
+    "sentence": "To lower the crime rate, the mayor advocated to get rid of guns and drugs in his term.",
+    "sentenceZh": "為了降低犯罪率，市長在任內力主掃除槍枝與毒品。",
+    "examNote": "字根 ad (向) + voc (呼喊) -> 大聲疾呼支持。當名詞時指「倡議者、擁護者」。",
+    "enHint": "to publicly recommend, support, or argue in favor of a policy or cause",
+    "sentenceGlossary": [
+      {
+        "en": "term",
+        "pos": "n.",
+        "zh": "任期"
+      },
+      {
+        "en": "get rid of",
+        "pos": "phr.",
+        "zh": "擺脫；根除"
+      }
+    ]
+  },
+  {
+    "id": "g114_3",
+    "track": "gov_real",
+    "week": 1,
+    "word": "flutter",
+    "blankWord": "fluttered",
+    "pos": "v.",
+    "phonetic": "/ˈflʌt̬.ɚ/",
+    "zh": "飄動；振翅輕飛",
+    "examRef": "114高考三級 #26 (正解)",
+    "sentence": "Blown out of the open window by a sudden breeze, the letter fluttered to the ground below.",
+    "sentenceZh": "被一陣突如其來的微風吹出窗外，那封信飄落到下方的地面。",
+    "examNote": "同題選項皆為高頻進階動詞：abate (減弱)、elicit (引出)、regress (退步)。",
+    "enHint": "to move lightly, quickly, and irregularly through the air like a leaf or wings",
+    "sentenceGlossary": [
+      {
+        "en": "abate",
+        "pos": "v.",
+        "zh": "減弱；緩和 (#26選項A)"
+      },
+      {
+        "en": "elicit",
+        "pos": "v.",
+        "zh": "引出；套出 (#26選項B)"
+      }
+    ]
+  },
+  {
+    "id": "g114_4",
+    "track": "gov_real",
+    "week": 1,
+    "word": "eavesdrop",
+    "blankWord": "eavesdrop",
+    "pos": "v.",
+    "phonetic": "/ˈiːvz.drɑːp/",
+    "zh": "偷聽（他人私下對話）",
+    "examRef": "114高考三級 #27 (正解)",
+    "sentence": "You should not listen to other people's private conversations; it is not polite to eavesdrop.",
+    "sentenceZh": "你不應該偷聽別人的私人對話；偷聽是很不禮貌的。",
+    "examNote": "原指站在屋簷滴水處 (eavesdrop) 偷聽屋內說話。同題選項 relapse (舊病復發)。",
+    "enHint": "to secretly listen to a private conversation without the speakers knowing",
+    "sentenceGlossary": [
+      {
+        "en": "relapse",
+        "pos": "v./n.",
+        "zh": "舊病復發；故態復萌 (#27選項C)"
+      },
+      {
+        "en": "vitalize",
+        "pos": "v.",
+        "zh": "賦予活力 (#27選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g114_5",
+    "track": "gov_real",
+    "week": 1,
+    "word": "persecution",
+    "blankWord": "persecution",
+    "pos": "n.",
+    "phonetic": "/ˌpɝː.səˈkjuː.ʃən/",
+    "zh": "迫害；殘酷壓迫",
+    "examRef": "114高考三級 #29 (正解)",
+    "sentence": "Refugees were forced to leave their country to find safety in another country because of persecution.",
+    "sentenceZh": "難民因遭受迫害而被迫離開祖國，前往他國尋求安全庇護。",
+    "examNote": "注意區分：persecute (迫害) vs. prosecute (起訴、控告)，公職必考易混字！",
+    "enHint": "cruel, unfair, and persistent ill-treatment, especially because of race, politics, or religion",
+    "sentenceGlossary": [
+      {
+        "en": "refugee",
+        "pos": "n.",
+        "zh": "難民"
+      },
+      {
+        "en": "prosecute",
+        "pos": "v.",
+        "zh": "起訴；檢舉"
+      }
+    ]
+  },
+  {
+    "id": "g114_6",
+    "track": "gov_real",
+    "week": 1,
+    "word": "magnitude",
+    "blankWord": "magnitude",
+    "pos": "n.",
+    "phonetic": "/ˈmæɡ.nə.tuːd/",
+    "zh": "（地震）規模；重大程度",
+    "examRef": "114高考三級 #30 (正解)",
+    "sentence": "A magnitude of 7.0 earthquake attacked the northern part of the country so harshly that it caused hundreds of people to lose their lives.",
+    "sentenceZh": "一場規模 7.0 的地震猛烈襲擊該國北部，導致數百人喪生。",
+    "examNote": "字根 magn (大)。新聞英文指地震規模必用 magnitude；同題選項 manifesto (宣言)。",
+    "enHint": "the great size, extent, or official strength measurement of something such as an earthquake",
+    "sentenceGlossary": [
+      {
+        "en": "manifesto",
+        "pos": "n.",
+        "zh": "宣言；政見聲明 (#30選項D)"
+      },
+      {
+        "en": "harshly",
+        "pos": "adv.",
+        "zh": "猛烈地；嚴酷地"
+      }
+    ]
+  },
+  {
+    "id": "g114_7",
+    "track": "gov_real",
+    "week": 1,
+    "word": "shrivel",
+    "blankWord": "shriveled",
+    "pos": "v.",
+    "phonetic": "/ˈʃrɪv.əl/",
+    "zh": "乾癟；枯萎皺縮",
+    "examRef": "114高考三級 #31 (正解)",
+    "sentence": "The grass turned brown in the summer while the grapes shriveled and died on the vine.",
+    "sentenceZh": "夏天草地轉枯黃，而葡萄則在藤上乾癟枯萎。",
+    "examNote": "形容植物、水果因缺水而皺縮乾枯，常與 wither (枯萎) 連結記憶。",
+    "enHint": "to wrinkle and shrink because of drying out, extreme heat, or aging",
+    "sentenceGlossary": [
+      {
+        "en": "vine",
+        "pos": "n.",
+        "zh": "藤蔓；葡萄藤"
+      },
+      {
+        "en": "scatter",
+        "pos": "v.",
+        "zh": "散開；撒落"
+      }
+    ]
+  },
+  {
+    "id": "g114_8",
+    "track": "gov_real",
+    "week": 1,
+    "word": "installment",
+    "blankWord": "installment",
+    "pos": "n.",
+    "phonetic": "/ɪnˈstɑːl.mənt/",
+    "zh": "分期付款；連載的一期",
+    "examRef": "114高考三級 #34 (正解)",
+    "sentence": "The payment for the tuition can be made in installment to be paid partially each month until the full amount is paid.",
+    "sentenceZh": "學費可以分期付款，每月支付部分金額直到繳清全額。",
+    "examNote": "公職與多益雙料高頻字！常考 in installments / monthly installment。",
+    "enHint": "one of several partial payments spread over a period of time",
+    "sentenceGlossary": [
+      {
+        "en": "tuition",
+        "pos": "n.",
+        "zh": "學費"
+      },
+      {
+        "en": "wholesale",
+        "pos": "n./adj.",
+        "zh": "批發 (#34選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g114_9",
+    "track": "gov_real",
+    "week": 1,
+    "word": "elate",
+    "blankWord": "elate",
+    "pos": "v.",
+    "phonetic": "/iˈleɪt/",
+    "zh": "使興高采烈；振奮情緒",
+    "examRef": "114高考三級 #37 (正解)",
+    "sentence": "Music can improve mood, decrease pain and anxiety; it can elate you when you are down.",
+    "sentenceZh": "音樂能改善情緒、減輕疼痛與焦慮；在你低落時能讓你振奮起來。",
+    "examNote": "形容詞 elated (興高采烈的)。同題選項皆為高難度字：amble (漫步)、glean (蒐集)、libel (誹謗)。",
+    "enHint": "to make someone feel ecstatically happy, uplifted, or proud",
+    "sentenceGlossary": [
+      {
+        "en": "glean",
+        "pos": "v.",
+        "zh": "點滴蒐集(情報) (#37選項C)"
+      },
+      {
+        "en": "libel",
+        "pos": "v./n.",
+        "zh": "文字誹謗 (#37選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g114_10",
+    "track": "gov_real",
+    "week": 1,
+    "word": "ambiguity",
+    "blankWord": "ambiguity",
+    "pos": "n.",
+    "phonetic": "/ˌæm.bɪˈɡjuː.ə.t̬i/",
+    "zh": "模稜兩可；含糊不清",
+    "examRef": "114高考三級 #38 (正解)",
+    "sentence": "The ambiguity in the contract led to disputes between the two parties involved, intensifying misunderstandings.",
+    "sentenceZh": "合約中的含糊之處引發雙方爭端，加劇了彼此的誤解。",
+    "examNote": "同題其他三選項都是反義詞：lucidity (清晰)、precision (精確)、explicitness (明確)！",
+    "enHint": "the quality of being open to more than one interpretation; lack of clarity",
+    "sentenceGlossary": [
+      {
+        "en": "lucidity",
+        "pos": "n.",
+        "zh": "清晰明瞭 (#38選項A)"
+      },
+      {
+        "en": "explicitness",
+        "pos": "n.",
+        "zh": "明確性 (#38選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g114_11",
+    "track": "gov_real",
+    "week": 1,
+    "word": "scarcely",
+    "blankWord": "scarcely",
+    "pos": "adv.",
+    "phonetic": "/ˈskers.li/",
+    "zh": "幾乎不；勉強才",
+    "examRef": "114高考三級 #39 (正解)",
+    "sentence": "The room was scarcely lit, making it difficult to see the details of the painting on the wall.",
+    "sentenceZh": "房間裡幾乎沒有照明，讓人難以看清牆上畫作的細節。",
+    "examNote": "否定副詞，等同 hardly / barely。常考句型 Scarcely had ... when ...。",
+    "enHint": "only just; almost not at all; barely",
+    "sentenceGlossary": [
+      {
+        "en": "densely",
+        "pos": "adv.",
+        "zh": "密集地 (#39選項C)"
+      },
+      {
+        "en": "lit",
+        "pos": "adj.",
+        "zh": "被照亮的 (light 過去分詞)"
+      }
+    ]
+  },
+  {
+    "id": "g114_12",
+    "track": "gov_real",
+    "week": 1,
+    "word": "unfold",
+    "blankWord": "unfolded",
+    "pos": "v.",
+    "phonetic": "/ʌnˈfoʊld/",
+    "zh": "（故事、事件）展開；攤開",
+    "examRef": "114高考三級 #40 (正解)",
+    "sentence": "As the story unfolded, we learned that the boy became an orphan when he was one year old.",
+    "sentenceZh": "隨著故事展開，我們得知這名男孩在一歲時就成了孤兒。",
+    "examNote": "字面是「把摺疊的打開」-> 引申為劇情、局勢逐漸明朗展開。",
+    "enHint": "to gradually develop, reveal itself, or become known over time",
+    "sentenceGlossary": [
+      {
+        "en": "orphan",
+        "pos": "n.",
+        "zh": "孤兒"
+      },
+      {
+        "en": "undone",
+        "pos": "adj.",
+        "zh": "未完成的；解開的"
+      }
+    ]
+  },
+  {
+    "id": "g113_1",
+    "track": "gov_real",
+    "week": 1,
+    "word": "underlying",
+    "blankWord": "underlying",
+    "pos": "adj.",
+    "phonetic": "/ˌʌn.dɚˈlaɪ.ɪŋ/",
+    "zh": "潛在的；根本的；隱含的",
+    "examRef": "113高考三級 #21 (正解)",
+    "sentence": "Pretending to be a superhero allows a child to act out and process any anxiety, thereby resolving or reducing underlying fears.",
+    "sentenceZh": "假裝自己是超級英雄能讓孩子宣洩並處理焦慮，進而化解或減輕潛在的恐懼。",
+    "examNote": "極高頻選項陷阱組：underwriting (承保)、underlying (潛在的)、underlining (畫底線)、undertaking (承擔)。",
+    "enHint": "significant as a root cause or basis of something, even though not immediately obvious",
+    "sentenceGlossary": [
+      {
+        "en": "thereby",
+        "pos": "adv.",
+        "zh": "藉此；從而"
+      },
+      {
+        "en": "undertaking",
+        "pos": "n.",
+        "zh": "事業；承諾 (#21選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g113_2",
+    "track": "gov_real",
+    "week": 1,
+    "word": "prospect",
+    "blankWord": "prospect",
+    "pos": "n.",
+    "phonetic": "/ˈprɑː.spekt/",
+    "zh": "前景；可能性；展望",
+    "examRef": "113高考三級 #22 (正解)",
+    "sentence": "There is every prospect of the weather remaining hot and humid this week.",
+    "sentenceZh": "這週天氣極有可能持續高溫潮濕。",
+    "examNote": "字根 pro (往前) + spect (看) -> 展望未來。對照同題選項 retrospect (回顧過去)。",
+    "enHint": "the possibility or likelihood of some future event occurring",
+    "sentenceGlossary": [
+      {
+        "en": "retrospect",
+        "pos": "n.",
+        "zh": "回顧；追憶 (#22選項B)"
+      },
+      {
+        "en": "humid",
+        "pos": "adj.",
+        "zh": "潮濕的"
+      }
+    ]
+  },
+  {
+    "id": "g113_3",
+    "track": "gov_real",
+    "week": 1,
+    "word": "divert",
+    "blankWord": "divert",
+    "pos": "v.",
+    "phonetic": "/daɪˈvɝːt/",
+    "zh": "轉移（注意力）；使改道",
+    "examRef": "113高考三級 #24 (正解)",
+    "sentence": "The comedian used humor to divert the audience's attention away from the controversial topic.",
+    "sentenceZh": "這位喜劇演員運用幽默感，將觀眾的注意力從爭議話題上轉移開來。",
+    "examNote": "字根 di (分開) + vert (轉) -> 轉向別處。常搭配 divert attention / divert traffic。",
+    "enHint": "to distract or draw someone's attention away from something, or change course",
+    "sentenceGlossary": [
+      {
+        "en": "controversial",
+        "pos": "adj.",
+        "zh": "具爭議性的"
+      },
+      {
+        "en": "engrave",
+        "pos": "v.",
+        "zh": "雕刻；銘記 (#24選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g113_4",
+    "track": "gov_real",
+    "week": 1,
+    "word": "inevitable",
+    "blankWord": "inevitable",
+    "pos": "adj.",
+    "phonetic": "/ɪnˈev.ə.t̬ə.bəl/",
+    "zh": "不可避免的；必然發生的",
+    "examRef": "113高考三級 #26 (正解)",
+    "sentence": "No matter how consistent you are with your habits and good disciplines, it is inevitable that life will interrupt you at some point.",
+    "sentenceZh": "無論你的習慣與自律多麼持之以恆，人生總有某個時刻難免會被打亂節奏。",
+    "examNote": "字根 in (不) + evit (避開) + able -> 無法避開的。常考句型 It is inevitable that...。",
+    "enHint": "certain to happen; unavoidable",
+    "sentenceGlossary": [
+      {
+        "en": "discontent",
+        "pos": "n./adj.",
+        "zh": "不滿 (#26選項B)"
+      },
+      {
+        "en": "consistent",
+        "pos": "adj.",
+        "zh": "始終如一的"
+      }
+    ]
+  },
+  {
+    "id": "g113_5",
+    "track": "gov_real",
+    "week": 1,
+    "word": "gloat",
+    "blankWord": "gloating",
+    "pos": "v.",
+    "phonetic": "/ɡloʊt/",
+    "zh": "幸災樂禍；沾沾自喜",
+    "examRef": "113高考三級 #27 (正解)",
+    "sentence": "He was quiet and timid, so unlikely to go round gloating afterwards if it was a disaster.",
+    "sentenceZh": "他生性安靜又膽怯，就算發生災難也不太可能事後到處幸災樂禍。",
+    "examNote": "公職冷門高鑑別度動詞！同題選項 glisten (閃閃發光)、glimpse (瞥見)。",
+    "enHint": "to dwell on one's own success or another's misfortune with smug, malicious pleasure",
+    "sentenceGlossary": [
+      {
+        "en": "timid",
+        "pos": "adj.",
+        "zh": "膽怯的；害羞的"
+      },
+      {
+        "en": "glisten",
+        "pos": "v.",
+        "zh": "閃閃發光 (#27選項B)"
+      }
+    ]
+  },
+  {
+    "id": "g113_6",
+    "track": "gov_real",
+    "week": 1,
+    "word": "shrug",
+    "blankWord": "shrug",
+    "pos": "n./v.",
+    "phonetic": "/ʃrʌɡ/",
+    "zh": "聳肩（表示不知情或不在乎）",
+    "examRef": "113高考三級 #30 (正解)",
+    "sentence": "She didn't say anything to the salesperson, but gave a small shrug of her shoulders and walked away.",
+    "sentenceZh": "她沒對店員說任何話，只是微微聳了聳肩便轉身離開。",
+    "examNote": "搭配固定用語 give a shrug of one's shoulders / shrug off (對…不以為意)。",
+    "enHint": "to raise one's shoulders slightly to express doubt, ignorance, or indifference",
+    "sentenceGlossary": [
+      {
+        "en": "curtesy",
+        "pos": "n.",
+        "zh": "屈膝禮 (#30選項D)"
+      },
+      {
+        "en": "salesperson",
+        "pos": "n.",
+        "zh": "銷售員"
+      }
+    ]
+  },
+  {
+    "id": "g113_7",
+    "track": "gov_real",
+    "week": 1,
+    "word": "alibi",
+    "blankWord": "alibi",
+    "pos": "n.",
+    "phonetic": "/ˈæl.ə.baɪ/",
+    "zh": "不在場證明",
+    "examRef": "113高考三級 #31 (題幹核心)",
+    "sentence": "The police found his alibi to be suspicious and decided to investigate him further.",
+    "sentenceZh": "警方發現他的不在場證明很可疑，決定進一步調查他。",
+    "examNote": "111與113高考三級兩度現身！源自拉丁文「在別處」。同題選項 foolproof (萬無一失的)。",
+    "enHint": "a claim or piece of evidence that one was elsewhere when an alleged crime took place",
+    "sentenceGlossary": [
+      {
+        "en": "suspicious",
+        "pos": "adj.",
+        "zh": "可疑的 (#31正解)"
+      },
+      {
+        "en": "foolproof",
+        "pos": "adj.",
+        "zh": "萬無一失的 (#31選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g113_8",
+    "track": "gov_real",
+    "week": 1,
+    "word": "revolve",
+    "blankWord": "revolved",
+    "pos": "v.",
+    "phonetic": "/rɪˈvɑːlv/",
+    "zh": "圍繞…打轉；旋轉（接 around）",
+    "examRef": "113高考三級 #32 (正解)",
+    "sentence": "This family's mealtime conversations often revolved around their children's schoolwork activities to monitor their progress.",
+    "sentenceZh": "這家人的餐桌話題經常圍繞著孩子的課業活動打轉，以掌握他們的進度。",
+    "examNote": "黃金片語 revolve around (以…為中心)。別跟 resolve (解決) 搞混！",
+    "enHint": "to have something as a central focus or main topic (used with around)",
+    "sentenceGlossary": [
+      {
+        "en": "dissolve",
+        "pos": "v.",
+        "zh": "溶解；解散 (#32選項A)"
+      },
+      {
+        "en": "provoke",
+        "pos": "v.",
+        "zh": "激怒；挑起 (#32選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g113_9",
+    "track": "gov_real",
+    "week": 2,
+    "word": "showcase",
+    "blankWord": "showcase",
+    "pos": "v./n.",
+    "phonetic": "/ˈʃoʊ.keɪs/",
+    "zh": "展示；炫耀；陳列櫃",
+    "examRef": "113高考三級 #35 (正解)",
+    "sentence": "Some people like buying high street clothes to wear, whereas others prefer outfits with designer brands as they tend to showcase their high social status.",
+    "sentenceZh": "有些人喜歡買平價服飾，而另一些人偏愛名牌穿搭，因為他們傾向藉此展示崇高的社會地位。",
+    "examNote": "同題選項 relinquish (放棄、交出) 也是高考極高頻生僻字！",
+    "enHint": "to exhibit or display the best qualities, abilities, or status of something",
+    "sentenceGlossary": [
+      {
+        "en": "relinquish",
+        "pos": "v.",
+        "zh": "放棄；讓出 (#35選項B)"
+      },
+      {
+        "en": "conceive",
+        "pos": "v.",
+        "zh": "構想；懷孕 (#35選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g113_10",
+    "track": "gov_real",
+    "week": 2,
+    "word": "fugitive",
+    "blankWord": "fugitive",
+    "pos": "n./adj.",
+    "phonetic": "/ˈfjuː.dʒə.t̬ɪv/",
+    "zh": "逃犯；亡命之徒",
+    "examRef": "113高考三級 #36 (題幹核心)",
+    "sentence": "A fugitive billionaire was arrested in New York on charges related to a $1 billion fraud scheme.",
+    "sentenceZh": "一名在逃億萬富翁在紐約因涉及十億美元詐欺案的指控而被捕。",
+    "examNote": "字根 fug (逃跑，同 refugee 難民)。固定搭配 arrest sb. on charges of (以…罪名逮捕)。",
+    "enHint": "a person who has escaped from custody or is running away to avoid arrest",
+    "sentenceGlossary": [
+      {
+        "en": "fraud",
+        "pos": "n.",
+        "zh": "詐欺罪"
+      },
+      {
+        "en": "scheme",
+        "pos": "n.",
+        "zh": "陰謀詭計"
+      }
+    ]
+  },
+  {
+    "id": "g113_11",
+    "track": "gov_real",
+    "week": 2,
+    "word": "vulnerable",
+    "blankWord": "vulnerable",
+    "pos": "adj.",
+    "phonetic": "/ˈvʌl.nɚ.ə.bəl/",
+    "zh": "脆弱的；易受攻擊/感染的（接 to）",
+    "examRef": "113高考三級 #37 (正解)",
+    "sentence": "Children and the elderly are the most vulnerable to flu infection, so they should get vaccinated as early as possible.",
+    "sentenceZh": "兒童與長者最容易感染流感，因此應儘早接種疫苗。",
+    "examNote": "公職與多益必考！113與114高考三級連續出現！必背搭配 be vulnerable to。",
+    "enHint": "susceptible to physical, emotional, or medical harm or attack (used with to)",
+    "sentenceGlossary": [
+      {
+        "en": "infection",
+        "pos": "n.",
+        "zh": "感染"
+      },
+      {
+        "en": "vaccinate",
+        "pos": "v.",
+        "zh": "接種疫苗"
+      }
+    ]
+  },
+  {
+    "id": "g113_12",
+    "track": "gov_real",
+    "week": 2,
+    "word": "absolution",
+    "blankWord": "absolution",
+    "pos": "n.",
+    "phonetic": "/ˌæb.səˈluː.ʃən/",
+    "zh": "赦免；宣告無罪；解脫",
+    "examRef": "113高考三級 #45 (克漏字正解)",
+    "sentence": "In following Josef K.'s struggle toward absolution, the novel presents a moving account of facing an incomprehensible system.",
+    "sentenceZh": "隨著約瑟夫・K 爭取無罪赦免的掙扎，小說呈現出面對無法理解體制的動人描寫。",
+    "examNote": "動詞 absolve (赦免、免除罪責)。源自卡夫卡《審判》克漏字真題！",
+    "enHint": "formal release from guilt, obligation, or punishment; forgiveness",
+    "sentenceGlossary": [
+      {
+        "en": "ensnare",
+        "pos": "v.",
+        "zh": "使陷入羅網 (#41-45題幹)"
+      },
+      {
+        "en": "devout",
+        "pos": "adj.",
+        "zh": "虔誠的；堅定的"
+      }
+    ]
+  },
+  {
+    "id": "g112_1",
+    "track": "gov_real",
+    "week": 2,
+    "word": "impose",
+    "blankWord": "impose",
+    "pos": "v.",
+    "phonetic": "/ɪmˈpoʊz/",
+    "zh": "課徵（稅）；強制實施（接 on）",
+    "examRef": "112高考三級 #21 (正解)",
+    "sentence": "The government plans to impose a new tax on luxury goods in order to generate additional revenue for social welfare programs.",
+    "sentenceZh": "政府計畫對奢侈品課徵新稅，以替社會福利計畫創造額外稅收。",
+    "examNote": "公職法政必背動詞！常考 impose a tax / ban / sanction on...。同題選項 immerse (沉浸)。",
+    "enHint": "to officially force a new tax, rule, or restriction to be accepted (used with on)",
+    "sentenceGlossary": [
+      {
+        "en": "revenue",
+        "pos": "n.",
+        "zh": "政府稅收；營收"
+      },
+      {
+        "en": "immerse",
+        "pos": "v.",
+        "zh": "沉浸；浸入 (#21選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g112_2",
+    "track": "gov_real",
+    "week": 2,
+    "word": "composure",
+    "blankWord": "composure",
+    "pos": "n.",
+    "phonetic": "/kəmˈpoʊ.ʒɚ/",
+    "zh": "沉著；鎮定；冷靜",
+    "examRef": "112高考三級 #22 (正解)",
+    "sentence": "Everyone was impressed with their dignity and composure while they were in vigil for their late mother.",
+    "sentenceZh": "大家在他們為亡母守夜時展現的莊重與沉著冷靜深感敬佩。",
+    "examNote": "動詞 compose oneself (讓自己冷靜下來)。題幹 vigil (守夜) 也是罕見字！",
+    "enHint": "the state or feeling of being calm, self-controlled, and dignified under stress",
+    "sentenceGlossary": [
+      {
+        "en": "vigil",
+        "pos": "n.",
+        "zh": "守夜；守望 (#22題幹)"
+      },
+      {
+        "en": "dignity",
+        "pos": "n.",
+        "zh": "尊嚴；莊重"
+      }
+    ]
+  },
+  {
+    "id": "g112_3",
+    "track": "gov_real",
+    "week": 2,
+    "word": "underprivileged",
+    "blankWord": "underprivileged",
+    "pos": "adj.",
+    "phonetic": "/ˌʌn.dɚˈprɪv.əl.ɪdʒd/",
+    "zh": "弱勢的；處於社會底層的",
+    "examRef": "112高考三級 #26 (正解)",
+    "sentence": "The charity was established to offer essential assistance to underprivileged children who lack access to basic education and healthcare.",
+    "sentenceZh": "該慈善機構的成立旨在為缺乏基本教育與醫療資源的弱勢兒童提供必要協助。",
+    "examNote": "under (不足) + privileged (享有特權的) -> 資源匱乏、弱勢的。",
+    "enHint": "not enjoying the same standard of living or rights as the majority of society; disadvantaged",
+    "sentenceGlossary": [
+      {
+        "en": "overwhelming",
+        "pos": "adj.",
+        "zh": "壓倒性的 (#26選項D)"
+      },
+      {
+        "en": "underdeveloped",
+        "pos": "adj.",
+        "zh": "開發不足的"
+      }
+    ]
+  },
+  {
+    "id": "g112_4",
+    "track": "gov_real",
+    "week": 2,
+    "word": "cripple",
+    "blankWord": "crippled",
+    "pos": "v.",
+    "phonetic": "/ˈkrɪp.əl/",
+    "zh": "重創；使陷入癱瘓",
+    "examRef": "112高考三級 #27 (正解)",
+    "sentence": "The industry is being crippled by high interest rates and inflation; investors and economists are seriously worried.",
+    "sentenceZh": "該產業正受到高利率與通貨膨脹的重創；投資人與經濟學家對此深感憂慮。",
+    "examNote": "原意為「使跛腳」-> 財經新聞常用來形容經濟、產業遭「重創癱瘓」。",
+    "enHint": "to cause severe damage to an economy, industry, or system so it can no longer function properly",
+    "sentenceGlossary": [
+      {
+        "en": "dispense",
+        "pos": "v.",
+        "zh": "分發；配藥 (#27選項A)"
+      },
+      {
+        "en": "inflation",
+        "pos": "n.",
+        "zh": "通貨膨脹"
+      }
+    ]
+  },
+  {
+    "id": "g112_5",
+    "track": "gov_real",
+    "week": 2,
+    "word": "legacy",
+    "blankWord": "legacy",
+    "pos": "n.",
+    "phonetic": "/ˈleɡ.ə.si/",
+    "zh": "遺產；深遠影響；傳承",
+    "examRef": "112高考三級 #28 (正解)",
+    "sentence": "The founder's donation left a lasting legacy, funding scholarships for generations of deserving students to come.",
+    "sentenceZh": "創辦人的捐款留下了深遠的遺澤，資助了世世代代優秀學子的獎學金。",
+    "examNote": "黃金搭配 leave a lasting legacy (留下永恆傳承/深遠影響)。",
+    "enHint": "money, property, or long-lasting impact handed down from a predecessor or past era",
+    "sentenceGlossary": [
+      {
+        "en": "scholarship",
+        "pos": "n.",
+        "zh": "獎學金"
+      },
+      {
+        "en": "deserving",
+        "pos": "adj.",
+        "zh": "值得幫助的"
+      }
+    ]
+  },
+  {
+    "id": "g112_6",
+    "track": "gov_real",
+    "week": 2,
+    "word": "deputy",
+    "blankWord": "deputy",
+    "pos": "n.",
+    "phonetic": "/ˈdep.jə.t̬i/",
+    "zh": "副手；代理人；副主管",
+    "examRef": "112高考三級 #29 (正解)",
+    "sentence": "As the captain of the ship, he appointed the first mate as his deputy to take over in case of emergencies.",
+    "sentenceZh": "身為船長，他任命大副為副手，以便在緊急情況下接管船務。",
+    "examNote": "公職機關職稱必背！deputy director (副處長/副局長)。同題選項 poacher (盜獵者)、hypocrite (偽君子)。",
+    "enHint": "a person appointed to act as a substitute or second-in-command for a superior",
+    "sentenceGlossary": [
+      {
+        "en": "poacher",
+        "pos": "n.",
+        "zh": "盜獵者 (#29選項B)"
+      },
+      {
+        "en": "hypocrite",
+        "pos": "n.",
+        "zh": "偽君子 (#29選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g112_7",
+    "track": "gov_real",
+    "week": 2,
+    "word": "tranquil",
+    "blankWord": "tranquil",
+    "pos": "adj.",
+    "phonetic": "/ˈtræŋ.kwəl/",
+    "zh": "寧靜的；平靜無波的",
+    "examRef": "112高考三級 #30 (正解)",
+    "sentence": "Despite the chaos and commotion around him, the wise old man remained tranquil and continued to meditate in peace.",
+    "sentenceZh": "儘管周遭一片混亂騷動，這位智者依然保持平靜，繼續安詳地冥想。",
+    "examNote": "名詞 tranquility (寧靜)。題幹 commotion (騷動、喧囂) 也是常考字！",
+    "enHint": "free from disturbance; calm, peaceful, and quiet",
+    "sentenceGlossary": [
+      {
+        "en": "commotion",
+        "pos": "n.",
+        "zh": "騷動；混亂 (#30題幹)"
+      },
+      {
+        "en": "meditate",
+        "pos": "v.",
+        "zh": "冥想；沉思"
+      }
+    ]
+  },
+  {
+    "id": "g112_8",
+    "track": "gov_real",
+    "week": 2,
+    "word": "incentive",
+    "blankWord": "incentive",
+    "pos": "n.",
+    "phonetic": "/ɪnˈsen.t̬ɪv/",
+    "zh": "誘因；激勵措施；動機",
+    "examRef": "112高考三級 #31 (正解)",
+    "sentence": "With the plague severity decreasing over time, there is little or no incentive for people to get vaccinated now.",
+    "sentenceZh": "隨著疫情嚴重度逐漸下降，人們現在幾乎沒有接種疫苗的誘因。",
+    "examNote": "對照同題選項 deterrent (威懾因素、阻礙) 與 resentment (怨恨)，是政策英文超級核心組！",
+    "enHint": "a thing that motivates or encourages someone to do something",
+    "sentenceGlossary": [
+      {
+        "en": "deterrent",
+        "pos": "n.",
+        "zh": "威懾物；阻礙 (#31選項A)"
+      },
+      {
+        "en": "resentment",
+        "pos": "n.",
+        "zh": "怨恨；不滿 (#31選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g112_9",
+    "track": "gov_real",
+    "week": 2,
+    "word": "unleash",
+    "blankWord": "unleash",
+    "pos": "v.",
+    "phonetic": "/ʌnˈliːʃ/",
+    "zh": "釋放（潛力、創意）；解除束縛",
+    "examRef": "112高考三級 #32 (正解)",
+    "sentence": "My art teacher always says that using the non-dominant hand could free the imagination and unleash creativity.",
+    "sentenceZh": "我的美術老師總說，使用非慣用手能解放想像力並釋放創造力。",
+    "examNote": "leash 是牽狗繩 -> un + leash 解開繩索 -> 盡情釋放力量或創意！",
+    "enHint": "to release a strong force, emotion, or creative energy that was previously held back",
+    "sentenceGlossary": [
+      {
+        "en": "dominant",
+        "pos": "adj.",
+        "zh": "主導的；慣用的"
+      },
+      {
+        "en": "lease",
+        "pos": "v./n.",
+        "zh": "租賃 (#32選項A)"
+      }
+    ]
+  },
+  {
+    "id": "g112_10",
+    "track": "gov_real",
+    "week": 2,
+    "word": "biodegradable",
+    "blankWord": "biodegradable",
+    "pos": "adj.",
+    "phonetic": "/ˌbaɪ.oʊ.dɪˈɡreɪ.də.bəl/",
+    "zh": "可生物分解的",
+    "examRef": "112高考三級 #33 (正解)",
+    "sentence": "Plastic bags are not biodegradable; decades after they are buried in a landfill, they remain plastic bags.",
+    "sentenceZh": "塑膠袋無法生物分解；埋在垃圾掩埋場數十年後，它們依然是塑膠袋。",
+    "examNote": "bio (生物) + degrade (降解) + able。同題選項 combustible (易燃的)。",
+    "enHint": "capable of being naturally decomposed by bacteria or other living organisms",
+    "sentenceGlossary": [
+      {
+        "en": "landfill",
+        "pos": "n.",
+        "zh": "垃圾掩埋場"
+      },
+      {
+        "en": "combustible",
+        "pos": "adj.",
+        "zh": "可燃的 (#33選項A)"
+      }
+    ]
+  },
+  {
+    "id": "g112_11",
+    "track": "gov_real",
+    "week": 2,
+    "word": "coincide",
+    "blankWord": "coincide",
+    "pos": "v.",
+    "phonetic": "/ˌkoʊ.ɪnˈsaɪd/",
+    "zh": "同時發生；巧合；一致（接 with）",
+    "examRef": "112高考三級 #36 (正解)",
+    "sentence": "The project deadline happens to coincide with my vacation plans, so I need to ensure all work is completed before I leave.",
+    "sentenceZh": "專案截止日剛好與我的休假計畫撞期，所以我必須確保在出發前完成所有工作。",
+    "examNote": "必考搭配 coincide with (與…重疊/同時發生)。名詞 coincidence (巧合)。",
+    "enHint": "to occur at or during the same time, or to correspond closely (used with with)",
+    "sentenceGlossary": [
+      {
+        "en": "confer",
+        "pos": "v.",
+        "zh": "商議；授予 (#36選項D)"
+      },
+      {
+        "en": "deadline",
+        "pos": "n.",
+        "zh": "截止日期"
+      }
+    ]
+  },
+  {
+    "id": "g112_12",
+    "track": "gov_real",
+    "week": 2,
+    "word": "opus",
+    "blankWord": "opus",
+    "pos": "n.",
+    "phonetic": "/ˈoʊ.pəs/",
+    "zh": "重要藝術作品；鉅作",
+    "examRef": "112高考三級 #40 (正解)",
+    "sentence": "The artist's tireless dedication to his craft resulted in an opus of work that was both beautiful and thought-provoking.",
+    "sentenceZh": "這位藝術家對工藝不懈的投入，造就了一部既優美又發人深省的鉅作。",
+    "examNote": "頂級生僻字！源自拉丁文「作品」（常用片語 magnum opus 代表作）。同題選項 blunder (大錯)、debris (殘骸)。",
+    "enHint": "a major artistic, literary, or musical work of high quality",
+    "sentenceGlossary": [
+      {
+        "en": "blunder",
+        "pos": "n.",
+        "zh": "愚蠢的大錯 (#40選項A)"
+      },
+      {
+        "en": "debris",
+        "pos": "n.",
+        "zh": "碎片；殘骸 (#40選項B)"
+      }
+    ]
+  },
+  {
+    "id": "g111_1",
+    "track": "gov_real",
+    "week": 2,
+    "word": "whereabouts",
+    "blankWord": "whereabouts",
+    "pos": "n.",
+    "phonetic": "/ˈwer.ə.baʊts/",
+    "zh": "行蹤；下落",
+    "examRef": "111高考三級 #33 (正解)",
+    "sentence": "Robert used Alice as his alibi when the police came over to question his whereabouts on the night of the crime.",
+    "sentenceZh": "當警方前來訊問案發當晚他的行蹤時，羅伯特找艾莉絲當他的不在場證明。",
+    "examNote": "固定加 s，可當單數或複數名詞使用。司法與新聞英文必考！",
+    "enHint": "the place where someone or something is located",
+    "sentenceGlossary": [
+      {
+        "en": "circumstance",
+        "pos": "n.",
+        "zh": "情況；環境 (#33選項A)"
+      },
+      {
+        "en": "alibi",
+        "pos": "n.",
+        "zh": "不在場證明"
+      }
+    ]
+  },
+  {
+    "id": "g111_2",
+    "track": "gov_real",
+    "week": 2,
+    "word": "implication",
+    "blankWord": "implications",
+    "pos": "n.",
+    "phonetic": "/ˌɪm.pləˈkeɪ.ʃən/",
+    "zh": "深遠影響；含義；暗示",
+    "examRef": "111高考三級 #34 (正解)",
+    "sentence": "The ever declining birthrate could have pretty serious implications for the country's future development.",
+    "sentenceZh": "持續下滑的生育率可能對國家未來發展產生相當嚴重的影響。",
+    "examNote": "常用複數 have serious implications for...。同題選項 impeachment (彈劾)、imperative (必要之事)。",
+    "enHint": "a likely consequence or indirect effect of an action or trend",
+    "sentenceGlossary": [
+      {
+        "en": "impeachment",
+        "pos": "n.",
+        "zh": "彈劾 (#34選項B)"
+      },
+      {
+        "en": "imperative",
+        "pos": "n./adj.",
+        "zh": "當務之急；必要的 (#34選項A)"
+      }
+    ]
+  },
+  {
+    "id": "g111_3",
+    "track": "gov_real",
+    "week": 2,
+    "word": "liability",
+    "blankWord": "liability",
+    "pos": "n.",
+    "phonetic": "/ˌlaɪ.əˈbɪl.ə.t̬i/",
+    "zh": "拖油瓶；包袱；法律責任；負債",
+    "examRef": "111高考三級 #35 (正解)",
+    "sentence": "The tall left-handed pitcher, once thought to be a rising star, has become a liability to his team since a severe shoulder injury.",
+    "sentenceZh": "這位曾被視為明日之星的高大左投，自從左肩重傷後已成為球隊的包袱。",
+    "examNote": "一詞多義必考：1) 包袱/不利因素（反義 asset 資產）；2) 法律賠償責任。同題選項 tenacity (毅力)、propensity (傾向)、frugality (節儉)。",
+    "enHint": "a person or thing whose presence causes difficulty or disadvantage; or legal financial responsibility",
+    "sentenceGlossary": [
+      {
+        "en": "tenacity",
+        "pos": "n.",
+        "zh": "堅韌；毅力 (#35選項D)"
+      },
+      {
+        "en": "propensity",
+        "pos": "n.",
+        "zh": "傾向；癖好 (#35選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g111_4",
+    "track": "gov_real",
+    "week": 2,
+    "word": "glaring",
+    "blankWord": "glaring",
+    "pos": "adj.",
+    "phonetic": "/ˈɡler.ɪŋ/",
+    "zh": "刺眼的；顯而易見的（錯誤）",
+    "examRef": "111高考三級 #36 (正解)",
+    "sentence": "When Patricia walked out to the beach for a stroll, she could hardly open her eyes because of the glaring sunlight.",
+    "sentenceZh": "派翠西亞走到海灘散步時，刺眼的陽光讓她幾乎睜不開眼。",
+    "examNote": "延伸常考搭配 glaring error (顯而易見的嚴重錯誤)。同題選項 oust (驅逐免職)、jeer (嘲弄)。",
+    "enHint": "giving out a fierce, dazzling light; or extremely obvious and conspicuous",
+    "sentenceGlossary": [
+      {
+        "en": "oust",
+        "pos": "v.",
+        "zh": "驅逐；免職 (#36選項D)"
+      },
+      {
+        "en": "jeer",
+        "pos": "v.",
+        "zh": "嘲笑；喝倒采 (#36選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g111_5",
+    "track": "gov_real",
+    "week": 3,
+    "word": "trajectory",
+    "blankWord": "trajectories",
+    "pos": "n.",
+    "phonetic": "/trəˈdʒek.tɚ.i/",
+    "zh": "發展軌跡；彈道",
+    "examRef": "111高考三級 #37 (正解)",
+    "sentence": "Studies have shown that early adversity can have a profound lifelong effect on one's social relationships and career trajectories.",
+    "sentenceZh": "研究顯示，早年的逆境會對一個人的社交互動與職涯發展軌跡產生深遠的終身影響。",
+    "examNote": "字根 tra (跨過) + ject (投射) -> 物體飛行的軌道 -> 人生或經濟的發展軌跡。",
+    "enHint": "the path followed by a projectile, or the long-term course of a career or trend",
+    "sentenceGlossary": [
+      {
+        "en": "adversity",
+        "pos": "n.",
+        "zh": "逆境；困境"
+      },
+      {
+        "en": "profound",
+        "pos": "adj.",
+        "zh": "深遠的"
+      }
+    ]
+  },
+  {
+    "id": "g111_6",
+    "track": "gov_real",
+    "week": 3,
+    "word": "succumb",
+    "blankWord": "succumbed",
+    "pos": "v.",
+    "phonetic": "/səˈkʌm/",
+    "zh": "屈服；抵擋不住；因…而倒下（接 to）",
+    "examRef": "111高考三級 #38 (正解)",
+    "sentence": "New projects succumbed to years of fighting among interest groups and endless political quarrels.",
+    "sentenceZh": "新計畫最終不敵利益團體多年的內鬥與無休止的政治爭執而胎死腹中。",
+    "examNote": "必考介系詞搭配：succumb to + 誘惑/疾病/壓力（注意字尾 b 不發音！）。",
+    "enHint": "to fail to resist pressure, temptation, opposition, or illness (used with to)",
+    "sentenceGlossary": [
+      {
+        "en": "interest group",
+        "pos": "n.",
+        "zh": "利益團體"
+      },
+      {
+        "en": "quarrel",
+        "pos": "n./v.",
+        "zh": "爭吵；紛爭"
+      }
+    ]
+  },
+  {
+    "id": "g111_7",
+    "track": "gov_real",
+    "week": 3,
+    "word": "contentious",
+    "blankWord": "contentious",
+    "pos": "adj.",
+    "phonetic": "/kənˈten.ʃəs/",
+    "zh": "具爭議性的；愛爭辯的",
+    "examRef": "111高考三級 #39 (正解)",
+    "sentence": "Many scholars have reported that a recent publication on the gender pay gap is highly contentious; they criticize the sampling procedure.",
+    "sentenceZh": "許多學者指出，近期一篇關於性別薪資差距的發表極具爭議；他們特別批評其抽樣程序。",
+    "examNote": "與 contend (爭論、主張) 同源。同義 controversial。同題選項 commendable (值得讚揚的)。",
+    "enHint": "causing or likely to cause heated argument or public controversy",
+    "sentenceGlossary": [
+      {
+        "en": "commendable",
+        "pos": "adj.",
+        "zh": "值得稱讚的 (#39選項C)"
+      },
+      {
+        "en": "sampling",
+        "pos": "n.",
+        "zh": "抽樣"
+      }
+    ]
+  },
+  {
+    "id": "g111_8",
+    "track": "gov_real",
+    "week": 3,
+    "word": "transfusion",
+    "blankWord": "transfusions",
+    "pos": "n.",
+    "phonetic": "/trænsˈfjuː.ʒən/",
+    "zh": "輸血；注入（資金、新血）",
+    "examRef": "111高考三級 #40 (正解)",
+    "sentence": "Countless lives are saved each year because transfusions of blood make certain surgical procedures possible.",
+    "sentenceZh": "每年有無數生命得以挽救，因為輸血讓某些外科手術得以進行。",
+    "examNote": "字根 trans (轉移) + fus (傾倒、注入) -> 把血輸入另一個人體內。",
+    "enHint": "an act of transferring donated blood or fluid into a patient's bloodstream",
+    "sentenceGlossary": [
+      {
+        "en": "surgical",
+        "pos": "adj.",
+        "zh": "外科手術的"
+      },
+      {
+        "en": "procedure",
+        "pos": "n.",
+        "zh": "程序；手術"
+      }
+    ]
+  },
+  {
+    "id": "g111_9",
+    "track": "gov_real",
+    "week": 3,
+    "word": "go awry",
+    "blankWord": "go awry",
+    "pos": "phr.",
+    "phonetic": "/ɡoʊ əˈraɪ/",
+    "zh": "出差錯；偏離計畫",
+    "examRef": "111高考三級 #41 (克漏字正解)",
+    "sentence": "However good business or personal plans may be, they can sometimes go awry because of unexpected events.",
+    "sentenceZh": "無論商業或個人計畫多麼周詳，有時仍可能因突發事件而偏離軌道、出差錯。",
+    "examNote": "高頻閱讀片語！awry 原指「歪斜的」，go awry = go wrong。",
+    "enHint": "to go wrong or away from the expected, planned course",
+    "sentenceGlossary": [
+      {
+        "en": "contingency",
+        "pos": "n.",
+        "zh": "突發事件；應變 (#41題幹)"
+      },
+      {
+        "en": "unexpected",
+        "pos": "adj.",
+        "zh": "出乎意料的"
+      }
+    ]
+  },
+  {
+    "id": "g111_10",
+    "track": "gov_real",
+    "week": 3,
+    "word": "proactive",
+    "blankWord": "proactive",
+    "pos": "adj.",
+    "phonetic": "/ˌproʊˈæk.tɪv/",
+    "zh": "主動出擊的；未雨綢繆的",
+    "examRef": "111高考三級 #42 (克漏字正解)",
+    "sentence": "Contingency planning is so important because it allows active risk management and proactive preparation rather than reactive decisions.",
+    "sentenceZh": "應變計畫之所以重要，在於它能促成積極的風險管理與超前準備，而非事後被動反應。",
+    "examNote": "與後文 reactive (被動反應的) 形成精準對比！同題選項 formidable (令人敬畏的/艱鉅的)。",
+    "enHint": "creating or controlling a situation by acting in advance rather than just reacting to it",
+    "sentenceGlossary": [
+      {
+        "en": "reactive",
+        "pos": "adj.",
+        "zh": "被動反應的"
+      },
+      {
+        "en": "formidable",
+        "pos": "adj.",
+        "zh": "艱鉅的；令人敬畏的 (#42選項B)"
+      }
+    ]
+  },
+  {
+    "id": "g111_11",
+    "track": "gov_real",
+    "week": 3,
+    "word": "pinpoint",
+    "blankWord": "pinpoint",
+    "pos": "v.",
+    "phonetic": "/ˈpɪn.pɔɪnt/",
+    "zh": "精準定位；確切指出",
+    "examRef": "111高考三級 #45 (克漏字正解)",
+    "sentence": "It should be a normal part of the business planning process to pinpoint potential threats and opportunities.",
+    "sentenceZh": "精準找出潛在威脅與機會，應該成為企業規劃流程的常態。",
+    "examNote": "像用大頭針 (pin) 精準釘在地圖上 -> 確切查明原因或位置。",
+    "enHint": "to find, identify, or locate something with complete accuracy and precision",
+    "sentenceGlossary": [
+      {
+        "en": "windfall",
+        "pos": "n.",
+        "zh": "意外之財；橫財 (#43題幹)"
+      },
+      {
+        "en": "out of the blue",
+        "pos": "phr.",
+        "zh": "出乎意料地 (#44正解)"
+      }
+    ]
+  },
+  {
+    "id": "g111_12",
+    "track": "gov_real",
+    "week": 3,
+    "word": "anecdote",
+    "blankWord": "anecdotes",
+    "pos": "n.",
+    "phonetic": "/ˈæn.ɪk.doʊt/",
+    "zh": "趣聞；軼事；簡短個人故事",
+    "examRef": "111高考三級 #48 (閱讀考字)",
+    "sentence": "Today, people merely read about anecdotes regarding how knocker-ups woke up their clients creatively.",
+    "sentenceZh": "如今，人們只會讀到關於「叫醒工」如何發揮創意叫醒客戶的歷史軼事。",
+    "examNote": "閱讀測驗高頻考字！注意別與 antidote (解毒劑) 混淆！",
+    "enHint": "a short, amusing, or interesting story about a real incident or person",
+    "sentenceGlossary": [
+      {
+        "en": "antidote",
+        "pos": "n.",
+        "zh": "解毒劑（易混字）"
+      },
+      {
+        "en": "rouse",
+        "pos": "v.",
+        "zh": "喚醒；激起 (#46-50題幹)"
+      }
+    ]
+  },
+  {
+    "id": "g11x_1",
+    "track": "gov_real",
+    "week": 3,
+    "word": "eradicate",
+    "blankWord": "eradicate",
+    "pos": "v.",
+    "phonetic": "/ɪˈræd.ə.keɪt/",
+    "zh": "根除；徹底消滅",
+    "examRef": "112高考三級 #46-50 (閱讀核心)",
+    "sentence": "Could humans harness the biological abilities of the immortal jellyfish to eradicate ageing completely?",
+    "sentenceZh": "人類能否善用燈塔水母的生物能力，徹底根除老化現象？",
+    "examNote": "字根 e (出) + radic (root 根) -> 連根拔除！常搭配 eradicate poverty / disease。",
+    "enHint": "to destroy completely; to put an end to something undesirable",
+    "sentenceGlossary": [
+      {
+        "en": "harness",
+        "pos": "v.",
+        "zh": "駕馭；善加利用"
+      },
+      {
+        "en": "immortal",
+        "pos": "adj.",
+        "zh": "永生的；不朽的"
+      }
+    ]
+  },
+  {
+    "id": "g11x_2",
+    "track": "gov_real",
+    "week": 3,
+    "word": "sporadically",
+    "blankWord": "sporadically",
+    "pos": "adv.",
+    "phonetic": "/spəˈræd.ɪ.kəl.i/",
+    "zh": "零星地；偶發地；不定期地",
+    "examRef": "112 & 113高考三級 (雙年考字)",
+    "sentence": "These jellyfish have only been studied sporadically since the early 1980s, meaning experts have limited data.",
+    "sentenceZh": "這些水母自 1980 年代初期以來僅被零星研究過，意味著專家掌握的數據有限。",
+    "examNote": "112高考閱讀題幹與113高考 #50 連續出現！反義 constantly / continuously。",
+    "enHint": "occurring at irregular intervals or only in a few scattered places; not continuously",
+    "sentenceGlossary": [
+      {
+        "en": "paradox",
+        "pos": "n.",
+        "zh": "悖論；矛盾現象"
+      },
+      {
+        "en": "regeneration",
+        "pos": "n.",
+        "zh": "再生；復原"
+      }
+    ]
+  },
+  {
+    "id": "g11x_3",
+    "track": "gov_real",
+    "week": 3,
+    "word": "sturdy",
+    "blankWord": "sturdy",
+    "pos": "adj.",
+    "phonetic": "/ˈstɝː.di/",
+    "zh": "強健的；結實穩固的",
+    "examRef": "112高考三級 #41 (克漏字正解)",
+    "sentence": "People who engage constantly in sporting and fitness exercises do it for the purpose of staying sound and sturdy.",
+    "sentenceZh": "持續從事運動與健身的人，目的是為了保持身心健康且體魄強健。",
+    "examNote": "反義即同題選項 feeble (虛弱的)；tardy (遲緩的、遲到的)。",
+    "enHint": "strongly and solidly built; physically strong and healthy",
+    "sentenceGlossary": [
+      {
+        "en": "tardy",
+        "pos": "adj.",
+        "zh": "遲到的；緩慢的 (#41選項D)"
+      },
+      {
+        "en": "overlook",
+        "pos": "v.",
+        "zh": "忽略；俯瞰 (#42正解)"
+      }
+    ]
+  },
+  {
+    "id": "g11x_4",
+    "track": "gov_real",
+    "week": 3,
+    "word": "tactical",
+    "blankWord": "tactical",
+    "pos": "adj.",
+    "phonetic": "/ˈtæk.tɪ.kəl/",
+    "zh": "戰術上的；策略性的",
+    "examRef": "112高考三級 #34 (正解)",
+    "sentence": "Two companies have agreed to close a division of their business as a tactical move to avoid public criticism.",
+    "sentenceZh": "兩家公司同意關閉旗下某個業務部門，作為避免公眾批評的策略性舉措。",
+    "examNote": "名詞 tactic (戰術、策略)。常考 tactical move / tactical advantage。",
+    "enHint": "showing careful planning aimed at achieving a specific short-term advantage",
+    "sentenceGlossary": [
+      {
+        "en": "synthetic",
+        "pos": "adj.",
+        "zh": "合成的 (#34選項A)"
+      },
+      {
+        "en": "illiterate",
+        "pos": "adj.",
+        "zh": "不識字的 (#34選項B)"
+      }
+    ]
+  },
+  {
+    "id": "g11x_5",
+    "track": "gov_real",
+    "week": 3,
+    "word": "smuggle",
+    "blankWord": "smuggling",
+    "pos": "v.",
+    "phonetic": "/ˈsmʌɡ.əl/",
+    "zh": "走私；偷運",
+    "examRef": "112高考三級 #37 (正解)",
+    "sentence": "The poachers killed the elephants so they could make a fortune by smuggling the ivories overseas.",
+    "sentenceZh": "盜獵者獵殺大象，藉此將象牙走私到海外大發橫財。",
+    "examNote": "同題選項皆為 s 開頭動詞：struggle (掙扎)、strangle (勒死)、smear (塗抹、抹黑)。",
+    "enHint": "to move goods illegally into or out of a country without paying duties",
+    "sentenceGlossary": [
+      {
+        "en": "strangle",
+        "pos": "v.",
+        "zh": "勒死；扼殺 (#37選項C)"
+      },
+      {
+        "en": "smear",
+        "pos": "v.",
+        "zh": "塗抹；惡意抹黑 (#37選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g11x_6",
+    "track": "gov_real",
+    "week": 3,
+    "word": "interval",
+    "blankWord": "intervals",
+    "pos": "n.",
+    "phonetic": "/ˈɪn.t̬ɚ.vəl/",
+    "zh": "間隔時間；間距",
+    "examRef": "112 & 113高考三級 (雙年考字)",
+    "sentence": "Dana visits her parents in New York at regular intervals, usually every three months.",
+    "sentenceZh": "黛娜定期去紐約探望父母，通常是每隔三個月一次。",
+    "examNote": "黃金片語 at regular intervals (定期地、每隔固定時間)，112 #38 與 113 導盲犬閱讀皆考出！",
+    "enHint": "an intervening period of time or space between two events",
+    "sentenceGlossary": [
+      {
+        "en": "utensil",
+        "pos": "n.",
+        "zh": "器皿；餐具 (#38選項D)"
+      },
+      {
+        "en": "assess",
+        "pos": "v.",
+        "zh": "評估；評量"
+      }
+    ]
+  },
+  {
+    "id": "g11x_7",
+    "track": "gov_real",
+    "week": 3,
+    "word": "geriatric",
+    "blankWord": "geriatric",
+    "pos": "adj.",
+    "phonetic": "/ˌdʒer.iˈæt.rɪk/",
+    "zh": "老年醫學的；高齡的",
+    "examRef": "114高考三級 #46-50 (閱讀主題)",
+    "sentence": "Geriatric medicine is a growing medical specialty that focuses on the care and treatment of older people.",
+    "sentenceZh": "老年醫學是一門日益發展的醫學專科，專注於長者的照護與治療。",
+    "examNote": "字根 ger (老) + iatr (醫療，同 pediatric 小兒科)。衍生字 geriatrician (老年科醫師)。",
+    "enHint": "relating to old people, especially with regard to their healthcare and medical treatment",
+    "sentenceGlossary": [
+      {
+        "en": "hypertension",
+        "pos": "n.",
+        "zh": "高血壓 (#46-50題幹)"
+      },
+      {
+        "en": "dementia",
+        "pos": "n.",
+        "zh": "失智症 (#46-50題幹)"
+      }
+    ]
+  },
+  {
+    "id": "g11x_8",
+    "track": "gov_real",
+    "week": 3,
+    "word": "subordinate",
+    "blankWord": "subordinates",
+    "pos": "n./adj.",
+    "phonetic": "/səˈbɔːr.dən.ət/",
+    "zh": "部屬；下屬；次要的",
+    "examRef": "113高考三級 #40 (題幹核心)",
+    "sentence": "Peter abused his power as supervisor by frequently asking his subordinates to do his personal matters.",
+    "sentenceZh": "彼得濫用主管職權，頻繁要求下屬替他處理私人事務。",
+    "examNote": "字根 sub (在下方) + ordin (順序) -> 位階在下方的人。反義 superior (上司)。",
+    "enHint": "a person under the authority or control of another within an organization",
+    "sentenceGlossary": [
+      {
+        "en": "abuse",
+        "pos": "v.",
+        "zh": "濫用(職權) (#40正解)"
+      },
+      {
+        "en": "allege",
+        "pos": "v.",
+        "zh": "宣稱；指控 (#40選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g11x_9",
+    "track": "gov_real",
+    "week": 3,
+    "word": "temperament",
+    "blankWord": "temperament",
+    "pos": "n.",
+    "phonetic": "/ˈtem.pɚ.ə.mənt/",
+    "zh": "性情；氣質；脾性",
+    "examRef": "113高考三級 #47 (閱讀核心)",
+    "sentence": "Enormous focus is given to physical health and characteristics like intelligence, good temperament, and stability.",
+    "sentenceZh": "篩選導盲犬時高度重視身體健康，以及聰明、溫和性情與穩定度等特質。",
+    "examNote": "指天生的性格氣質（常搭配 good/calm temperament），別跟 temperature (溫度) 搞混！",
+    "enHint": "a person's or animal's natural disposition, character, and emotional stability",
+    "sentenceGlossary": [
+      {
+        "en": "abide by",
+        "pos": "phr.",
+        "zh": "遵守(規定)"
+      },
+      {
+        "en": "make the cut",
+        "pos": "phr.",
+        "zh": "符合資格；入選 (#46正解)"
+      }
+    ]
+  },
+  {
+    "id": "g11x_10",
+    "track": "gov_real",
+    "week": 3,
+    "word": "apprehensive",
+    "blankWord": "apprehensive",
+    "pos": "adj.",
+    "phonetic": "/ˌæp.rəˈhen.sɪv/",
+    "zh": "憂慮的；擔憂不安的",
+    "examRef": "113高考三級 #49 (選項核心)",
+    "sentence": "Many residents felt apprehensive about the economic impact of the sudden factory closure.",
+    "sentenceZh": "許多居民對工廠突然關閉帶來的經濟衝擊感到憂心忡忡。",
+    "examNote": "同題選項 incredulous (懷疑不信的)、exceptional (傑出的)、malicious (惡意的) 皆為高考閱讀語氣題必備字！",
+    "enHint": "anxious or fearful that something bad or unpleasant will happen",
+    "sentenceGlossary": [
+      {
+        "en": "incredulous",
+        "pos": "adj.",
+        "zh": "懷疑的；難以置信的 (#49選項B)"
+      },
+      {
+        "en": "cynical",
+        "pos": "adj.",
+        "zh": "憤世嫉俗的 (#48選項A)"
+      }
+    ]
+  },
+  {
+    "id": "g11x_11",
+    "track": "gov_real",
+    "week": 3,
+    "word": "abate",
+    "blankWord": "abated",
+    "pos": "v.",
+    "phonetic": "/əˈbeɪt/",
+    "zh": "（風暴、疼痛、危機）減弱；平息",
+    "examRef": "114高考三級 #26 (選項高頻)",
+    "sentence": "Emergency crews waited until the fierce typhoon winds abated before restoring power lines.",
+    "sentenceZh": "搶修人員等到猛烈的颱風風勢減弱後，才開始修復電力線路。",
+    "examNote": "公職與 GRE 高頻動詞！常搭配 storm / pain / pressure abates。",
+    "enHint": "to become less intense, severe, or widespread; to subside",
+    "sentenceGlossary": [
+      {
+        "en": "fierce",
+        "pos": "adj.",
+        "zh": "猛烈的"
+      },
+      {
+        "en": "restore",
+        "pos": "v.",
+        "zh": "修復；恢復"
+      }
+    ]
+  },
+  {
+    "id": "g11x_12",
+    "track": "gov_real",
+    "week": 3,
+    "word": "relinquish",
+    "blankWord": "relinquish",
+    "pos": "v.",
+    "phonetic": "/rɪˈlɪŋ.kwɪʃ/",
+    "zh": "放棄；讓出（權力、控制權）",
+    "examRef": "113高考三級 #35 (選項高頻)",
+    "sentence": "After three decades leading the foundation, the director decided to relinquish control to a younger board.",
+    "sentenceZh": "領導該基金會三十年後，館長決定將控制權交棒給更年輕的董事會。",
+    "examNote": "正式書面動詞，常搭配 relinquish power / control / claim。",
+    "enHint": "to voluntarily give up, surrender, or let go of power, control, or a possession",
+    "sentenceGlossary": [
+      {
+        "en": "foundation",
+        "pos": "n.",
+        "zh": "基金會"
+      },
+      {
+        "en": "decade",
+        "pos": "n.",
+        "zh": "十年"
+      }
+    ]
+  },
+  {
+    "id": "g115_1",
+    "track": "gov_real",
+    "week": 4,
+    "word": "discredit",
+    "blankWord": "discredited",
+    "pos": "v.",
+    "phonetic": "/dɪˈskred.ɪt/",
+    "zh": "使名譽受損；使喪失信譽",
+    "examRef": "115高考三級 #21 (題幹核心)",
+    "sentence": "Whistle-blowers often pay a high price for their actions because there is a risk of being retaliated or discredited.",
+    "sentenceZh": "吹哨者常為自己的行動付出高昂代價，因為面臨遭報復或名譽掃地的風險。",
+    "examNote": "dis (否定) + credit (信用) -> 毀掉信用。題幹 whistle-blower (吹哨者) 亦是公職必備字！",
+    "enHint": "to harm the good reputation of someone or cause people to stop trusting them",
+    "sentenceGlossary": [
+      {
+        "en": "whistle-blower",
+        "pos": "n.",
+        "zh": "吹哨者；揭弊者"
+      },
+      {
+        "en": "retaliate",
+        "pos": "v.",
+        "zh": "報復 (#21正解)"
+      }
+    ]
+  },
+  {
+    "id": "g115_2",
+    "track": "gov_real",
+    "week": 4,
+    "word": "extract",
+    "blankWord": "extracted",
+    "pos": "v.",
+    "phonetic": "/ɪkˈstrækt/",
+    "zh": "提煉；萃取；拔出",
+    "examRef": "115高考三級 #25 (正解)",
+    "sentence": "Chocolate is extracted from the seeds of cacao trees by a complex process of grinding, heating, and blending.",
+    "sentenceZh": "巧克力是透過研磨、加熱與混合等複雜工序，從可可樹種子中提煉出來的。",
+    "examNote": "字根 ex (出) + tract (拉) -> 拉出來、萃取。常考 extract oil / data from...。",
+    "enHint": "to remove, pull out, or obtain a substance from something by effort or processing",
+    "sentenceGlossary": [
+      {
+        "en": "blend",
+        "pos": "v.",
+        "zh": "混合；調和"
+      },
+      {
+        "en": "grind",
+        "pos": "v.",
+        "zh": "研磨"
+      }
+    ]
+  },
+  {
+    "id": "g115_3",
+    "track": "gov_real",
+    "week": 4,
+    "word": "feasible",
+    "blankWord": "feasible",
+    "pos": "adj.",
+    "phonetic": "/ˈfiː.zə.bəl/",
+    "zh": "可行的；切實可辦到的",
+    "examRef": "115高考三級 #28 (選項高頻)",
+    "sentence": "Engineers conducted a study to determine whether building an underground rail link is economically feasible.",
+    "sentenceZh": "工程師進行研究，以評估興建地下鐵路連線在經濟上是否可行。",
+    "examNote": "公職與多益雙料超高頻形容詞！同義 viable / practical。名詞 feasibility (可行性)。",
+    "enHint": "possible and practical to do easily or conveniently",
+    "sentenceGlossary": [
+      {
+        "en": "determine",
+        "pos": "v.",
+        "zh": "決定；查明"
+      },
+      {
+        "en": "economically",
+        "pos": "adv.",
+        "zh": "在經濟上"
+      }
+    ]
+  },
+  {
+    "id": "g115_4",
+    "track": "gov_real",
+    "week": 4,
+    "word": "thoroughly",
+    "blankWord": "thoroughly",
+    "pos": "adv.",
+    "phonetic": "/ˈθɝː.oʊ.li/",
+    "zh": "徹底地；非常享受地",
+    "examRef": "115高考三級 #30 (正解)",
+    "sentence": "I thoroughly enjoyed reading the novel, as the author had taken great care to develop the plot in a clear way.",
+    "sentenceZh": "我非常享受閱讀這本小說，因為作者用心且清晰地鋪陳劇情。",
+    "examNote": "同題其他三個選項也是高考常客：painstakingly (費盡心思地)、negligently (疏忽地)、superficially (膚淺地)。",
+    "enHint": "completely, very much, and with great attention to every detail",
+    "sentenceGlossary": [
+      {
+        "en": "plot",
+        "pos": "n.",
+        "zh": "情節；陰謀"
+      },
+      {
+        "en": "superficially",
+        "pos": "adv.",
+        "zh": "表面地；膚淺地 (#30選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g115_5",
+    "track": "gov_real",
+    "week": 4,
+    "word": "offset",
+    "blankWord": "offset",
+    "pos": "v.",
+    "phonetic": "/ˌɑːfˈset/",
+    "zh": "抵銷；彌補（損失、碳排）",
+    "examRef": "115高考三級 #32 (選項高頻)",
+    "sentence": "The airline invested in reforestation projects to offset carbon emissions from long-haul flights.",
+    "sentenceZh": "該航空公司投資造林計畫，以抵銷長程航班產生的碳排放。",
+    "examNote": "財經與 ESG 環保英文必考動詞！常考 carbon offset (碳抵換) / offset the cost。",
+    "enHint": "to counterbalance, compensate for, or cancel out the effect of something",
+    "sentenceGlossary": [
+      {
+        "en": "reforestation",
+        "pos": "n.",
+        "zh": "重新造林"
+      },
+      {
+        "en": "emission",
+        "pos": "n.",
+        "zh": "排放物"
+      }
+    ]
+  },
+  {
+    "id": "g115_6",
+    "track": "gov_real",
+    "week": 4,
+    "word": "eligible",
+    "blankWord": "eligible",
+    "pos": "adj.",
+    "phonetic": "/ˈel.ə.dʒə.bəl/",
+    "zh": "符合資格的；有條件的（接 for）",
+    "examRef": "115高考三級 #39 (選項高頻)",
+    "sentence": "Full-time employees who have worked for over one year are eligible for paid parental leave.",
+    "sentenceZh": "任職滿一年的全職員工即符合申請帶薪育嬰假的資格。",
+    "examNote": "必背介系詞搭配：be eligible for + 名詞 / be eligible to + 原形動詞。",
+    "enHint": "having the right to do or obtain something by meeting official requirements (used with for)",
+    "sentenceGlossary": [
+      {
+        "en": "parental leave",
+        "pos": "n.",
+        "zh": "育嬰假"
+      },
+      {
+        "en": "requirement",
+        "pos": "n.",
+        "zh": "必要條件"
+      }
+    ]
+  },
+  {
+    "id": "g115_7",
+    "track": "gov_real",
+    "week": 4,
+    "word": "fluctuate",
+    "blankWord": "fluctuate",
+    "pos": "v.",
+    "phonetic": "/ˈflʌk.tʃu.eɪt/",
+    "zh": "波動；上下起伏（價格、匯率）",
+    "examRef": "115高考三級 #40 & #44 (雙題現身)",
+    "sentence": "Global oil prices tend to fluctuate sharply whenever geopolitical tensions rise in major producing regions.",
+    "sentenceZh": "每當主要產油區的地緣政治緊張局勢升溫時，全球油價往往會劇烈波動。",
+    "examNote": "字根 flu (流動) -> 如水波般起伏不定。名詞 fluctuation (波動)。",
+    "enHint": "to rise and fall irregularly in number, level, or amount",
+    "sentenceGlossary": [
+      {
+        "en": "geopolitical",
+        "pos": "adj.",
+        "zh": "地緣政治的"
+      },
+      {
+        "en": "sharply",
+        "pos": "adv.",
+        "zh": "劇烈地；急遽地"
+      }
+    ]
+  },
+  {
+    "id": "g115_8",
+    "track": "gov_real",
+    "week": 4,
+    "word": "formulate",
+    "blankWord": "formulate",
+    "pos": "v.",
+    "phonetic": "/ˈfɔːr.mjə.leɪt/",
+    "zh": "制定（政策、計畫）；精確闡述",
+    "examRef": "115高考三級 #40 (選項高頻)",
+    "sentence": "Urban planners worked with climate scientists to formulate a comprehensive flood prevention strategy.",
+    "sentenceZh": "都市規劃師與氣候科學家合作，制定了一套全面的防洪策略。",
+    "examNote": "與 formula (公式) 同源 -> 把政策像公式一樣嚴謹規劃出來。常搭配 formulate a policy。",
+    "enHint": "to create, devise, or prepare a strategy, policy, or plan methodically",
+    "sentenceGlossary": [
+      {
+        "en": "comprehensive",
+        "pos": "adj.",
+        "zh": "全面的；綜合的"
+      },
+      {
+        "en": "prevention",
+        "pos": "n.",
+        "zh": "預防；防治"
+      }
+    ]
+  },
+  {
+    "id": "g115_9",
+    "track": "gov_real",
+    "week": 4,
+    "word": "recede",
+    "blankWord": "receding",
+    "pos": "v.",
+    "phonetic": "/rɪˈsiːd/",
+    "zh": "消退；逐漸遠去；退去",
+    "examRef": "115高考三級 #46-50 (閱讀核心)",
+    "sentence": "Now that the pandemic disruption is receding, the board appears poised to renew its policy agenda.",
+    "sentenceZh": "隨著疫情帶來的干擾逐漸消退，委員會似乎準備好重啟其政策議程。",
+    "examNote": "字根 re (往後) + cede (走) -> 往後退去。常搭配 floodwaters / memories / crisis recede。",
+    "enHint": "to move back, fade away, or gradually diminish in intensity",
+    "sentenceGlossary": [
+      {
+        "en": "poised",
+        "pos": "adj.",
+        "zh": "蓄勢待發的；準備好的"
+      },
+      {
+        "en": "agenda",
+        "pos": "n.",
+        "zh": "議程；施政計畫"
+      }
+    ]
+  },
+  {
+    "id": "g114d_1",
+    "track": "gov_real",
+    "week": 4,
+    "word": "concise",
+    "blankWord": "concise",
+    "pos": "adj.",
+    "phonetic": "/kənˈsaɪs/",
+    "zh": "簡明扼要的；精煉的",
+    "examRef": "114地特三等 #23 (正解)",
+    "sentence": "Please only include relevant information in your report to make it concise.",
+    "sentenceZh": "請在報告中只納入相關資訊，使其簡明扼要。",
+    "examNote": "字根 con + cise (切) -> 把多餘廢話切掉！反義即同題選項 wordy (冗長的)、lengthy (漫長的)。",
+    "enHint": "giving a lot of information clearly and in a few words; brief and to the point",
+    "sentenceGlossary": [
+      {
+        "en": "relevant",
+        "pos": "adj.",
+        "zh": "相關的；切題的"
+      },
+      {
+        "en": "wordy",
+        "pos": "adj.",
+        "zh": "冗長囉嗦的 (#23選項A)"
+      }
+    ]
+  },
+  {
+    "id": "g114d_2",
+    "track": "gov_real",
+    "week": 4,
+    "word": "allowance",
+    "blankWord": "allowance",
+    "pos": "n.",
+    "phonetic": "/əˈlaʊ.əns/",
+    "zh": "零用錢；津貼；容許額度",
+    "examRef": "114地特三等 #24 (正解)",
+    "sentence": "He saved part of his weekly allowance to buy a video game at the end of the month.",
+    "sentenceZh": "他把每週零用錢存下一部分，打算在月底買一款電玩遊戲。",
+    "examNote": "多益與公職常考：1) 零用錢；2) 差旅/行李額度 (baggage allowance / housing allowance)。",
+    "enHint": "a sum of money paid regularly to a person for expenses or pocket money",
+    "sentenceGlossary": [
+      {
+        "en": "withholding",
+        "pos": "n.",
+        "zh": "扣繳；保留 (#24選項D)"
+      },
+      {
+        "en": "refusal",
+        "pos": "n.",
+        "zh": "拒絕"
+      }
+    ]
+  },
+  {
+    "id": "g114d_3",
+    "track": "gov_real",
+    "week": 4,
+    "word": "counter",
+    "blankWord": "counter",
+    "pos": "v.",
+    "phonetic": "/ˈkaʊn.t̬ɚ/",
+    "zh": "反制；對抗；反擊",
+    "examRef": "114地特三等 #25 (正解)",
+    "sentence": "To counter excessive tourism, the city is going to limit group sizes and introduce tourist taxes.",
+    "sentenceZh": "為了反制過度觀光，這座城市將限制旅遊團人數並開徵觀光稅。",
+    "examNote": "當動詞時表示「反制、抵消負面現象」，常搭配 counter inflation / counter terrorism。",
+    "enHint": "to speak or act in opposition to something in order to stop or reduce its negative effect",
+    "sentenceGlossary": [
+      {
+        "en": "conceive",
+        "pos": "v.",
+        "zh": "構想；設想 (#25選項A)"
+      },
+      {
+        "en": "excessive",
+        "pos": "adj.",
+        "zh": "過度的"
+      }
+    ]
+  },
+  {
+    "id": "g114d_4",
+    "track": "gov_real",
+    "week": 4,
+    "word": "blur",
+    "blankWord": "blur",
+    "pos": "v./n.",
+    "phonetic": "/blɝː/",
+    "zh": "（使）模糊不清",
+    "examRef": "114地特三等 #26 (正解)",
+    "sentence": "Tears filled her eyes so quickly that the words on the page began to blur, turning sharp letters into fuzzy shapes.",
+    "sentenceZh": "淚水迅速盈滿她的眼眶，紙上的文字開始變得模糊，銳利的字體化作一片朦朧。",
+    "examNote": "形容詞 blurry (模糊的)。常考延伸用法 blur the line between A and B (模糊 A 與 B 的界線)。",
+    "enHint": "to make or become unclear, hazy, or less distinct to see",
+    "sentenceGlossary": [
+      {
+        "en": "fuzzy",
+        "pos": "adj.",
+        "zh": "模糊的；毛茸茸的"
+      },
+      {
+        "en": "unreadable",
+        "pos": "adj.",
+        "zh": "無法辨讀的"
+      }
+    ]
+  },
+  {
+    "id": "g114d_5",
+    "track": "gov_real",
+    "week": 4,
+    "word": "resolve",
+    "blankWord": "resolving",
+    "pos": "v.",
+    "phonetic": "/rɪˈzɑːlv/",
+    "zh": "解決（衝突、問題）；決心",
+    "examRef": "114地特三等 #28 (正解)",
+    "sentence": "This sophisticated manager is known for her incredible talent in resolving the conflict among team members.",
+    "sentenceZh": "這位幹練的主管以擅長化解團隊成員間的衝突而聞名。",
+    "examNote": "同題四個 re- 動詞是經典形似題組：resolve (解決)、revolve (旋轉)、reserve (保留)、resign (辭職)！",
+    "enHint": "to settle or find a satisfactory solution to a conflict, dispute, or problem",
+    "sentenceGlossary": [
+      {
+        "en": "sophisticated",
+        "pos": "adj.",
+        "zh": "老練的；精密的"
+      },
+      {
+        "en": "resign",
+        "pos": "v.",
+        "zh": "辭職 (#28選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g114d_6",
+    "track": "gov_real",
+    "week": 4,
+    "word": "applaud",
+    "blankWord": "applauded",
+    "pos": "v.",
+    "phonetic": "/əˈplɑːd/",
+    "zh": "讚賞；鼓掌喝采",
+    "examRef": "114地特三等 #29 (題幹核心)",
+    "sentence": "The company's new CEO has been greatly applauded for his success in triggering a dramatic transformation.",
+    "sentenceZh": "該公司的新任執行長因成功引發戲劇性轉型而備受讚譽。",
+    "examNote": "新聞英文極常用 be applauded for... 表示「因某政績或作為而獲得高度肯定」。",
+    "enHint": "to show strong approval or praise for an achievement, often by clapping",
+    "sentenceGlossary": [
+      {
+        "en": "trigger",
+        "pos": "v.",
+        "zh": "引發；觸發 (#29正解)"
+      },
+      {
+        "en": "transformation",
+        "pos": "n.",
+        "zh": "轉型；變革"
+      }
+    ]
+  },
+  {
+    "id": "g114d_7",
+    "track": "gov_real",
+    "week": 4,
+    "word": "disguise",
+    "blankWord": "disguise",
+    "pos": "n./v.",
+    "phonetic": "/dɪsˈɡaɪz/",
+    "zh": "偽裝；假扮（常考 a blessing in disguise）",
+    "examRef": "114地特三等 #32 (正解)",
+    "sentence": "Being laid off turned out to be a blessing in disguise because within a month I got a much better job.",
+    "sentenceZh": "遭到資遣結果竟是塞翁失馬，因為不到一個月我就找到了一份好得多的工作。",
+    "examNote": "114地特 #32 與 115高考 #35 連續兩年考出習語 a blessing in disguise (因禍得福／塞翁失馬)！",
+    "enHint": "a means of altering appearance to conceal identity; in the idiom 'a blessing in disguise' (hidden good fortune)",
+    "sentenceGlossary": [
+      {
+        "en": "lay off",
+        "pos": "phr.",
+        "zh": "資遣；裁員"
+      },
+      {
+        "en": "blessing",
+        "pos": "n.",
+        "zh": "福氣；幸事"
+      }
+    ]
+  },
+  {
+    "id": "g114d_8",
+    "track": "gov_real",
+    "week": 4,
+    "word": "insight",
+    "blankWord": "insight",
+    "pos": "n.",
+    "phonetic": "/ˈɪn.saɪt/",
+    "zh": "深刻見解；洞察力（接 into）",
+    "examRef": "114地特三等 #41 (克漏字正解)",
+    "sentence": "The exhibition provides a moving insight into the destruction caused by the atomic bombs in 1945.",
+    "sentenceZh": "這場展覽針對 1945 年原子彈造成的毀滅提供了令人動容的深刻洞察。",
+    "examNote": "必考介系詞搭配：provide/gain insight into + 名詞（深入了解…）。",
+    "enHint": "a deep, clear understanding of a complex person, event, or issue (used with into)",
+    "sentenceGlossary": [
+      {
+        "en": "exhibition",
+        "pos": "n.",
+        "zh": "展覽"
+      },
+      {
+        "en": "destruction",
+        "pos": "n.",
+        "zh": "毀滅；破壞"
+      }
+    ]
+  },
+  {
+    "id": "g114d_9",
+    "track": "gov_real",
+    "week": 4,
+    "word": "portray",
+    "blankWord": "has portrayed",
+    "pos": "v.",
+    "phonetic": "/pɔːrˈtreɪ/",
+    "zh": "描繪；刻畫；扮演",
+    "examRef": "114地特三等 #43 (克漏字正解)",
+    "sentence": "The renowned French photographer has portrayed the survivors from Hiroshima and Nagasaki with deep dignity.",
+    "sentenceZh": "這位著名的法國攝影師以深沉的尊嚴刻畫了廣島與長崎的倖存者。",
+    "examNote": "與 portrait (肖像畫) 同源。常考 portray sb. as... (將某人描繪為…)。",
+    "enHint": "to depict, describe, or represent someone or something in a work of art, film, or writing",
+    "sentenceGlossary": [
+      {
+        "en": "renowned",
+        "pos": "adj.",
+        "zh": "享譽國際的；著名的"
+      },
+      {
+        "en": "archival",
+        "pos": "adj.",
+        "zh": "檔案的；歷史紀錄的"
+      }
+    ]
+  },
+  {
+    "id": "g113d_1",
+    "track": "gov_real",
+    "week": 4,
+    "word": "mentality",
+    "blankWord": "mentality",
+    "pos": "n.",
+    "phonetic": "/menˈtæl.ə.t̬i/",
+    "zh": "心態；思維模式",
+    "examRef": "113地特三等 #24 (正解)",
+    "sentence": "The sad fact is that most college students have the mentality that getting by is good enough.",
+    "sentenceZh": "令人遺憾的事實是，多數大學生抱持著「得過且過就好」的心態。",
+    "examNote": "與 mental (心智的) 同源。同題選項 authenticity (真實性) 也是常考名詞！",
+    "enHint": "the characteristic attitude of mind or way of thinking of a person or group",
+    "sentenceGlossary": [
+      {
+        "en": "get by",
+        "pos": "phr.",
+        "zh": "勉強度日；得過且過"
+      },
+      {
+        "en": "authenticity",
+        "pos": "n.",
+        "zh": "真實性；可靠性 (#24選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g113d_2",
+    "track": "gov_real",
+    "week": 4,
+    "word": "horoscope",
+    "blankWord": "horoscope",
+    "pos": "n.",
+    "phonetic": "/ˈhɔːr.ə.skoʊp/",
+    "zh": "星座運勢；星象占卜",
+    "examRef": "113地特三等 #31 (正解)",
+    "sentence": "Tom was excited because the horoscope forecast predicted new job offers for him.",
+    "sentenceZh": "湯姆非常興奮，因為星座運勢預測他將會收到新的工作錄取通知。",
+    "examNote": "字根 horo (時辰) + scope (看)。同題選項 telescope (望遠鏡)、telegraph (電報)。",
+    "enHint": "a forecast of a person's future based on the relative positions of the stars and planets",
+    "sentenceGlossary": [
+      {
+        "en": "forecast",
+        "pos": "n./v.",
+        "zh": "預測；預報"
+      },
+      {
+        "en": "predict",
+        "pos": "v.",
+        "zh": "預言；預測"
+      }
+    ]
+  },
+  {
+    "id": "g113d_3",
+    "track": "gov_real",
+    "week": 5,
+    "word": "abundant",
+    "blankWord": "abundant",
+    "pos": "adj.",
+    "phonetic": "/əˈbʌn.dənt/",
+    "zh": "豐富的；充裕的",
+    "examRef": "113地特三等 #38 (正解)",
+    "sentence": "Thanks to the frequent rainfall in spring, there should be an abundant supply of fresh water for the villagers this summer.",
+    "sentenceZh": "多虧春季頻繁降雨，今年夏天村民應該會有充裕的淡水供應。",
+    "examNote": "名詞 abundance (豐富)。反義 scarce (稀缺的)。同題選項 obscure (晦澀不明的)。",
+    "enHint": "existing or available in large quantities; plentiful",
+    "sentenceGlossary": [
+      {
+        "en": "obscure",
+        "pos": "adj.",
+        "zh": "晦澀的；鮮為人知的 (#38選項D)"
+      },
+      {
+        "en": "explicit",
+        "pos": "adj.",
+        "zh": "明確的 (#38選項B)"
+      }
+    ]
+  },
+  {
+    "id": "g113d_4",
+    "track": "gov_real",
+    "week": 5,
+    "word": "underscore",
+    "blankWord": "underscore",
+    "pos": "v.",
+    "phonetic": "/ˌʌn.dɚˈskɔːr/",
+    "zh": "強調；凸顯（重要性）",
+    "examRef": "113地特三等 #41-45 (克漏字題幹)",
+    "sentence": "All the findings above underscore the importance of fair labor practices between employers and laborers.",
+    "sentenceZh": "上述所有發現都凸顯了雇主與勞工之間公平勞動慣例的重要性。",
+    "examNote": "原意為「在文字底下畫線」-> 引申為「強烈強調、凸顯」。同義 highlight / emphasize。",
+    "enHint": "to emphasize or show clearly the importance of something",
+    "sentenceGlossary": [
+      {
+        "en": "laborer",
+        "pos": "n.",
+        "zh": "勞工"
+      },
+      {
+        "en": "incur",
+        "pos": "v.",
+        "zh": "招致；蒙受(費用)"
+      }
+    ]
+  },
+  {
+    "id": "g113d_5",
+    "track": "gov_real",
+    "week": 5,
+    "word": "biodegrade",
+    "blankWord": "biodegrade",
+    "pos": "v.",
+    "phonetic": "/ˌbaɪ.oʊ.dɪˈɡreɪd/",
+    "zh": "（經由生物作用）自然分解",
+    "examRef": "113地特三等 #46-50 (閱讀核心)",
+    "sentence": "Plastic goods do not biodegrade easily; instead, they break down into smaller microplastic pieces.",
+    "sentenceZh": "塑膠製品不易自然生物分解；相反地，它們會碎裂成更細小的塑膠微粒。",
+    "examNote": "112高考考形容詞 biodegradable，113地特考動詞 biodegrade，環保考題連莊！",
+    "enHint": "to be decomposed naturally by bacteria or other living organisms",
+    "sentenceGlossary": [
+      {
+        "en": "ingest",
+        "pos": "v.",
+        "zh": "攝取；吞入 (#46-50題幹)"
+      },
+      {
+        "en": "marine",
+        "pos": "adj.",
+        "zh": "海洋的"
+      }
+    ]
+  },
+  {
+    "id": "g113d_6",
+    "track": "gov_real",
+    "week": 5,
+    "word": "tackle",
+    "blankWord": "tackle",
+    "pos": "v.",
+    "phonetic": "/ˈtæk.əl/",
+    "zh": "著手處理；克服（難題）",
+    "examRef": "113地特三等 #46 & 112高考 #23",
+    "sentence": "Marine plastic pollution in the North Pacific Ocean is a global environmental challenge that is difficult to tackle.",
+    "sentenceZh": "北太平洋的海洋塑膠污染是一項難以克服的全球環境挑戰。",
+    "examNote": "原指橄欖球擒抱 -> 新聞與公職英文最愛用 tackle a problem / tackle climate change！",
+    "enHint": "to make determined efforts to deal with a difficult problem or task",
+    "sentenceGlossary": [
+      {
+        "en": "spectacle",
+        "pos": "n.",
+        "zh": "奇觀；場面 (#46選項D)"
+      },
+      {
+        "en": "decomposition",
+        "pos": "n.",
+        "zh": "分解 (#46選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g112d_1",
+    "track": "gov_real",
+    "week": 5,
+    "word": "deploy",
+    "blankWord": "deployed",
+    "pos": "v.",
+    "phonetic": "/dɪˈplɔɪ/",
+    "zh": "部署；調度使用（人員、系統）",
+    "examRef": "112地特三等 #21 (選項高頻)",
+    "sentence": "The city plans to deploy AI traffic sensors at fifty major intersections to reduce rush-hour congestion.",
+    "sentenceZh": "該市計畫在五十個主要路口部署 AI 交通感測器，以減少尖峰時段壅塞。",
+    "examNote": "科技、防災與國防新聞超高頻字！名詞 deployment (部署)。",
+    "enHint": "to bring resources, troops, or technology into effective action or position",
+    "sentenceGlossary": [
+      {
+        "en": "intersection",
+        "pos": "n.",
+        "zh": "十字路口"
+      },
+      {
+        "en": "congestion",
+        "pos": "n.",
+        "zh": "交通壅塞"
+      }
+    ]
+  },
+  {
+    "id": "g112d_2",
+    "track": "gov_real",
+    "week": 5,
+    "word": "supervise",
+    "blankWord": "supervise",
+    "pos": "v.",
+    "phonetic": "/ˈsuː.pɚ.vaɪz/",
+    "zh": "監督；指導管理",
+    "examRef": "112地特三等 #27 (正解)",
+    "sentence": "Lina is the leader of this group project; she needs to supervise and help improve her group members' work performance.",
+    "sentenceZh": "莉娜是這個小組專案的組長；她需要監督並協助提升組員的工作表現。",
+    "examNote": "字根 super (上方) + vis (看) -> 從上往下看管。名詞 supervisor (主管)、supervision (監督)。",
+    "enHint": "to observe, direct, and oversee the execution of a task or activity",
+    "sentenceGlossary": [
+      {
+        "en": "duplicate",
+        "pos": "v.",
+        "zh": "複製；重複 (#27選項B)"
+      },
+      {
+        "en": "performance",
+        "pos": "n.",
+        "zh": "績效；表現"
+      }
+    ]
+  },
+  {
+    "id": "g112d_3",
+    "track": "gov_real",
+    "week": 5,
+    "word": "deprive",
+    "blankWord": "deprived",
+    "pos": "v.",
+    "phonetic": "/dɪˈpraɪv/",
+    "zh": "剝奪；使喪失（接 of）",
+    "examRef": "112地特三等 #28 (選項高頻)",
+    "sentence": "Severe drought deprived thousands of farmers of the irrigation water needed for their spring crops.",
+    "sentenceZh": "嚴重乾旱剝奪了數千名農民春季作物所需的灌溉用水。",
+    "examNote": "必背介系詞搭配：deprive sb. of sth. (剝奪某人的某物)。",
+    "enHint": "to prevent a person or place from having or using something essential (used with of)",
+    "sentenceGlossary": [
+      {
+        "en": "drought",
+        "pos": "n.",
+        "zh": "乾旱"
+      },
+      {
+        "en": "irrigation",
+        "pos": "n.",
+        "zh": "灌溉"
+      }
+    ]
+  },
+  {
+    "id": "g112d_4",
+    "track": "gov_real",
+    "week": 5,
+    "word": "recruit",
+    "blankWord": "recruit",
+    "pos": "v./n.",
+    "phonetic": "/rɪˈkruːt/",
+    "zh": "招募；徵才；新進人員",
+    "examRef": "112地特三等 #31 (正解)",
+    "sentence": "The high-tech company planned to recruit new program engineers who specialized in troubleshooting computer systems.",
+    "sentenceZh": "這家高科技公司計畫招募專精於電腦系統故障排除的新程式工程師。",
+    "examNote": "公職與多益人資必考字！同題選項 recur (再次發生)、recollect (回想)。",
+    "enHint": "to enlist or hire new people to join a company, team, or organization",
+    "sentenceGlossary": [
+      {
+        "en": "troubleshoot",
+        "pos": "v.",
+        "zh": "排除故障；解決問題"
+      },
+      {
+        "en": "recur",
+        "pos": "v.",
+        "zh": "再次發生 (#31選項A)"
+      }
+    ]
+  },
+  {
+    "id": "g112d_5",
+    "track": "gov_real",
+    "week": 5,
+    "word": "violation",
+    "blankWord": "violation",
+    "pos": "n.",
+    "phonetic": "/ˌvaɪ.əˈleɪ.ʃən/",
+    "zh": "違反（法規）；違規行為",
+    "examRef": "112地特三等 #33 (正解)",
+    "sentence": "If you park next to the No Parking sign, you will get a ticket for a traffic violation.",
+    "sentenceZh": "如果你把車停在禁止停車標誌旁，將會因交通違規而收到罰單。",
+    "examNote": "動詞 violate (違反)。公職法規常見 in violation of the law (違法)。",
+    "enHint": "the action of breaking or failing to comply with a rule, law, or agreement",
+    "sentenceGlossary": [
+      {
+        "en": "ventilation",
+        "pos": "n.",
+        "zh": "通風設備 (#33選項A)"
+      },
+      {
+        "en": "victimization",
+        "pos": "n.",
+        "zh": "受害；迫害 (#33選項C)"
+      }
+    ]
+  },
+  {
+    "id": "g112d_6",
+    "track": "gov_real",
+    "week": 5,
+    "word": "persuasive",
+    "blankWord": "persuasive",
+    "pos": "adj.",
+    "phonetic": "/pɚˈsweɪ.sɪv/",
+    "zh": "有說服力的；令人信服的",
+    "examRef": "112地特三等 #35 (正解)",
+    "sentence": "The lawyer's persuasive argument, with its logical reasoning and supporting evidence, convinced the jury of his client's innocence.",
+    "sentenceZh": "律師具說服力的論點結合邏輯推理與佐證，說服陪審團相信委託人的清白。",
+    "examNote": "動詞 persuade (說服)。同題另外三個選項都是「無說服力」的同義字：feeble, ineffective, unconvincing。",
+    "enHint": "good at convincing someone to do or believe something through reasoning",
+    "sentenceGlossary": [
+      {
+        "en": "jury",
+        "pos": "n.",
+        "zh": "陪審團"
+      },
+      {
+        "en": "innocence",
+        "pos": "n.",
+        "zh": "清白；無罪"
+      }
+    ]
+  },
+  {
+    "id": "g112d_7",
+    "track": "gov_real",
+    "week": 5,
+    "word": "proportion",
+    "blankWord": "proportion",
+    "pos": "n.",
+    "phonetic": "/prəˈpɔːr.ʃən/",
+    "zh": "比例；部分；份額",
+    "examRef": "112地特三等 #39 (正解)",
+    "sentence": "The newly-married couple found it hard to save money because they had to spend a large proportion of their budget on food and rent.",
+    "sentenceZh": "這對新婚夫妻覺得很難存錢，因為預算中很大比例都花在伙食與房租上。",
+    "examNote": "常搭配 a large proportion of (很大比例的…) / in proportion to (與…成比例)。",
+    "enHint": "a part, share, or percentage considered in relation to a whole",
+    "sentenceGlossary": [
+      {
+        "en": "budget",
+        "pos": "n.",
+        "zh": "預算"
+      },
+      {
+        "en": "progression",
+        "pos": "n.",
+        "zh": "進展；演進 (#39選項D)"
+      }
+    ]
+  },
+  {
+    "id": "g112d_8",
+    "track": "gov_real",
+    "week": 5,
+    "word": "assert",
+    "blankWord": "assert",
+    "pos": "v.",
+    "phonetic": "/əˈsɝːt/",
+    "zh": "主張；維護（權威、權利）；斷言",
+    "examRef": "112地特三等 #41-45 (克漏字題幹)",
+    "sentence": "What makes a gray wolf decide to strike out on its own and assert leadership of its pack?",
+    "sentenceZh": "是什麼促使一隻灰狼決定自立門戶並宣示狼群的領導地位？",
+    "examNote": "形容詞 assertive (堅定自信的)。常考 assert one's rights / assert authority。",
+    "enHint": "to state a fact or belief confidently, or to cause others to recognize one's authority",
+    "sentenceGlossary": [
+      {
+        "en": "pack",
+        "pos": "n.",
+        "zh": "狼群；一群"
+      },
+      {
+        "en": "parasite",
+        "pos": "n.",
+        "zh": "寄生蟲 (#41-45題幹)"
+      }
+    ]
+  },
+  {
+    "id": "g112d_9",
+    "track": "gov_real",
+    "week": 5,
+    "word": "predecessor",
+    "blankWord": "predecessors",
+    "pos": "n.",
+    "phonetic": "/ˈpred.ə.ses.ɚ/",
+    "zh": "前任；前身（舊款技術）",
+    "examRef": "112地特三等 #46-50 (閱讀核心)",
+    "sentence": "Predecessors to modern AI chatbots have been used for years to flood online forums with automated comments.",
+    "sentenceZh": "現代 AI 聊天機器人的前身多年來一直被用來在網路論壇灌水自動留言。",
+    "examNote": "字根 pre (前) + decess (離開) -> 前任者。反義 successor (繼任者)。",
+    "enHint": "a person who held a job before the current holder, or an earlier version of a technology",
+    "sentenceGlossary": [
+      {
+        "en": "successor",
+        "pos": "n.",
+        "zh": "繼任者；後繼產品"
+      },
+      {
+        "en": "disclose",
+        "pos": "v.",
+        "zh": "揭露；公開"
+      }
+    ]
+  },
+  {
+    "id": "g111d_1",
+    "track": "gov_real",
+    "week": 5,
+    "word": "implement",
+    "blankWord": "implements",
+    "pos": "v.",
+    "phonetic": "/ˈɪm.plə.ment/",
+    "zh": "實施；落實執行（政策、計畫）",
+    "examRef": "111地特三等 #37 (正解)",
+    "sentence": "Studies show that how a teacher implements classroom assessment policies influences both what and how students learn.",
+    "sentenceZh": "研究顯示，教師如何落實課堂評量政策，不僅影響學生學什麼，也影響他們如何學習。",
+    "examNote": "公職行政與多益管理超高頻動詞！名詞 implementation (執行、落實)。",
+    "enHint": "to put a decision, plan, policy, or agreement into practical effect",
+    "sentenceGlossary": [
+      {
+        "en": "assessment",
+        "pos": "n.",
+        "zh": "評量；評估"
+      },
+      {
+        "en": "prolong",
+        "pos": "v.",
+        "zh": "延長 (#37選項B)"
+      }
+    ]
+  },
+  {
+    "id": "g111d_2",
+    "track": "gov_real",
+    "week": 5,
+    "word": "convey",
+    "blankWord": "convey",
+    "pos": "v.",
+    "phonetic": "/kənˈveɪ/",
+    "zh": "傳達（訊息、情感）；運送",
+    "examRef": "111地特三等 #41-45 (克漏字題幹)",
+    "sentence": "The relationship between high heels and power depends on history; in fact, they were originally worn to convey masculinity.",
+    "sentenceZh": "高跟鞋與權力的關係取決於歷史時期；事實上，它們最初是為了傳達陽剛氣概而穿著的。",
+    "examNote": "字根 con + vey (路，同 way) -> 沿著路傳遞出去。常考 convey a message / convey feelings。",
+    "enHint": "to communicate or make an idea, impression, or feeling known to someone",
+    "sentenceGlossary": [
+      {
+        "en": "masculinity",
+        "pos": "n.",
+        "zh": "陽剛氣質 (#41正解)"
+      },
+      {
+        "en": "stirrup",
+        "pos": "n.",
+        "zh": "馬鐙"
+      }
+    ]
+  },
+  {
+    "id": "g111d_3",
+    "track": "gov_real",
+    "week": 5,
+    "word": "discern",
+    "blankWord": "discern",
+    "pos": "v.",
+    "phonetic": "/dɪˈsɝːn/",
+    "zh": "辨別；看清；察覺（真偽）",
+    "examRef": "112地特三等 #46 (選項高頻)",
+    "sentence": "Media literacy workshops train citizens to discern verified journalism from AI-generated misinformation.",
+    "sentenceZh": "媒體識讀工作坊訓練民眾辨別經查證的新聞報導與 AI 生成的假訊息。",
+    "examNote": "字根 dis (分開) + cern (篩選) -> 細心分辨出差異。形容詞 discerning (有眼光的)。",
+    "enHint": "to perceive, recognize, or distinguish something clearly with the mind or senses",
+    "sentenceGlossary": [
+      {
+        "en": "literacy",
+        "pos": "n.",
+        "zh": "素養；識讀能力"
+      },
+      {
+        "en": "misinformation",
+        "pos": "n.",
+        "zh": "錯誤訊息"
+      }
+    ]
+  },
+  {
+    "id": "g111d_4",
+    "track": "gov_real",
+    "week": 5,
+    "word": "consolidate",
+    "blankWord": "consolidate",
+    "pos": "v.",
+    "phonetic": "/kənˈsɑː.lə.deɪt/",
+    "zh": "鞏固；整合；合併",
+    "examRef": "公職英語核心詞彙",
+    "sentence": "The ministry plans to consolidate three regional agencies to reduce overlapping administrative costs.",
+    "sentenceZh": "該部會計畫整合三個區域機關，以降低重疊的行政成本。",
+    "examNote": "字根 con (一起) + solid (堅固) -> 合併鞏固。常用於政策整合、財務報表合併。",
+    "enHint": "to combine several things into a single stronger or more effective whole",
+    "sentenceGlossary": [
+      {
+        "en": "overlapping",
+        "pos": "adj.",
+        "zh": "重疊的"
+      },
+      {
+        "en": "administrative",
+        "pos": "adj.",
+        "zh": "行政的"
+      }
+    ]
+  },
+  {
+    "id": "g111d_5",
+    "track": "gov_real",
+    "week": 5,
+    "word": "prevalent",
+    "blankWord": "prevalent",
+    "pos": "adj.",
+    "phonetic": "/ˈprev.əl.ənt/",
+    "zh": "普遍的；盛行的；常見的",
+    "examRef": "公職英語核心詞彙",
+    "sentence": "Remote work arrangements have become increasingly prevalent across both public and private sectors.",
+    "sentenceZh": "遠距辦公安排在公私部門都變得越來越普遍。",
+    "examNote": "字根 pre (在先) + val (強大) -> 佔上風而普遍盛行。名詞 prevalence (盛行率)。",
+    "enHint": "widespread or commonly occurring in a particular area or at a particular time",
+    "sentenceGlossary": [
+      {
+        "en": "arrangement",
+        "pos": "n.",
+        "zh": "安排"
+      },
+      {
+        "en": "sector",
+        "pos": "n.",
+        "zh": "部門；領域"
+      }
+    ]
+  },
+  {
+    "id": "g111d_6",
+    "track": "gov_real",
+    "week": 5,
+    "word": "mitigate",
+    "blankWord": "mitigate",
+    "pos": "v.",
+    "phonetic": "/ˈmɪt.ə.ɡeɪt/",
+    "zh": "減輕；緩和；降低（風險）",
+    "examRef": "公職英語核心詞彙",
+    "sentence": "Coastal wetlands help mitigate severe flood damage during extreme monsoon storms.",
+    "sentenceZh": "沿海濕地有助於在極端季風暴雨期間減輕嚴重洪災損害。",
+    "examNote": "公職與新聞超高頻動詞！常搭配 mitigate risks / mitigate climate impacts。",
+    "enHint": "to make something harmful, unpleasant, or bad less severe or serious",
+    "sentenceGlossary": [
+      {
+        "en": "wetland",
+        "pos": "n.",
+        "zh": "濕地"
+      },
+      {
+        "en": "monsoon",
+        "pos": "n.",
+        "zh": "季風"
+      }
+    ]
+  },
+  {
+    "id": "g111d_7",
+    "track": "gov_real",
+    "week": 5,
+    "word": "scrutinize",
+    "blankWord": "scrutinize",
+    "pos": "v.",
+    "phonetic": "/ˈskruː.tən.aɪz/",
+    "zh": "仔細審查；嚴格檢視",
+    "examRef": "公職英語核心詞彙",
+    "sentence": "Independent auditors will scrutinize every public infrastructure contract exceeding ten million dollars.",
+    "sentenceZh": "獨立審計人員將嚴格審查每一筆超過一千萬元的公共建設合約。",
+    "examNote": "名詞 scrutiny (詳細審查)，常見搭配 under close scrutiny (在嚴密檢視下)。",
+    "enHint": "to examine or inspect something very carefully and thoroughly",
+    "sentenceGlossary": [
+      {
+        "en": "auditor",
+        "pos": "n.",
+        "zh": "審計員"
+      },
+      {
+        "en": "infrastructure",
+        "pos": "n.",
+        "zh": "基礎建設"
+      }
+    ]
+  }
+]
