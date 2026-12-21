@@ -26,7 +26,8 @@ apk/
 *.aab
 *.zip
 
-# OS & Legacy Backup
+# OS, Reports & Legacy Backup
 .DS_Store
 legacy/
+reports/
 *.pdf

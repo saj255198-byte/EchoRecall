@@ -189,12 +189,24 @@
     }
 
     async init() {
+      const hideSplash = () => {
+        const sp = document.getElementById('appSplashScreen');
+        if (!sp || sp.dataset.hidden) return;
+        sp.dataset.hidden = '1';
+        sp.classList.add('opacity-0', 'pointer-events-none');
+        setTimeout(() => sp.remove(), 320);
+      };
+      setTimeout(hideSplash, 2500);
       speechEngine.init();
       this.bindKeyboard();
-      await this.ensureSession();
-      await this.fetchBootstrap();
-      this.updateAzureBadge();
-      this.showScreen('study');
+      try {
+        await this.ensureSession();
+        await this.fetchBootstrap();
+        this.updateAzureBadge();
+        this.showScreen('study');
+      } finally {
+        setTimeout(hideSplash, 250);
+      }
     }
 
     bindKeyboard() {

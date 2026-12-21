@@ -4,8 +4,6 @@
 
 🌐 **Live Demo**: https://echorecall-657004203399.us-west1.run.app
 
-![EchoRecall 一頁專題簡報](./reports/EchoRecall_一頁專題簡報_2026-12-20.png)
-
 ---
 
 ## 核心特色

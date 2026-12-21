@@ -147,6 +147,16 @@
   </style>
 </head>
 <body class="min-h-[100dvh] flex flex-col font-sans antialiased overflow-x-hidden pb-20">
+  <!-- 啟動畫面（Logo ＋ 放大 EchoRecall，無中文） -->
+  <div id="appSplashScreen" class="fixed inset-0 z-[100] bg-[#FAF6F0] flex flex-col items-center justify-center gap-4 transition-opacity duration-300">
+    <div class="w-24 h-24 rounded-3xl bg-[#1E5B47] flex items-center justify-center shadow-lg">
+      <svg class="w-14 h-14" viewBox="0 0 192 192" aria-hidden="true">
+        <path d="M26 96h24l18-44 26 88 22-60 18 36h24" stroke="#FAF6F0" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="154" cy="48" r="15" fill="#E9967A"/>
+      </svg>
+    </div>
+    <div class="font-serif text-4xl font-extrabold tracking-tight text-[#1C1917]">Echo<span class="text-[#1E5B47]">Recall</span></div>
+  </div>
 
   <!-- 手機優先精簡頂部狀態列 -->
   <header id="appTopHeader" class="sticky top-0 z-30 bg-[#FAF6F0]/95 backdrop-blur-md border-b border-[#E5DCCD]">
@@ -910,8 +920,8 @@
     </div>
   </div>
 
-  <script src="/static/js/speech.js?v=20261221_3"></script>
-  <script src="/static/js/app.js?v=20261221_3"></script>
+  <script src="/static/js/speech.js?v=20261221_4"></script>
+  <script src="/static/js/app.js?v=20261221_4"></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {

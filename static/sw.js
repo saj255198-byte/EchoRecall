@@ -1,4 +1,4 @@
-const CACHE_NAME = 'echorecall-shell-v1';
+const CACHE_NAME = 'echorecall-shell-v2';
 const AUDIO_CACHE = 'echorecall-audio-v1';
 const SHELL_ASSETS = ['/', '/static/manifest.json'];
 
