@@ -36,4 +36,4 @@ uvicorn server:app --host 127.0.0.1 --port 8088
 
 ## 雲端部署（Google Cloud Run）
 
-請參閱 [DEPLOY_GOOGLE_CLOUD_RUN.md](./DEPLOY_GOOGLE_CLOUD_RUN.md)（所有金鑰皆透過環境變數注入，程式碼內無任何硬編碼密鑰）。
+本專案支援以容器部署至 Google Cloud Run（所有金鑰皆透過環境變數注入，程式碼內無任何硬編碼密鑰）。

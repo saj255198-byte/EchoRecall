@@ -26,8 +26,9 @@ apk/
 *.aab
 *.zip
 
-# OS, Reports & Legacy Backup
+# OS, Reports, Internal Docs & Legacy Backup
 .DS_Store
 legacy/
 reports/
+DEPLOY_GOOGLE_CLOUD_RUN.md
 *.pdf
