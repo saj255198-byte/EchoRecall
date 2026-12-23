@@ -211,6 +211,27 @@ class LexiPulseCoreTests(unittest.TestCase):
         pace_res = server.api_set_pace(server.SetPacePayload(pace=20), uid=uid)
         self.assertEqual(pace_res["me"]["weekly_pace"], 10)
         self.assertEqual(pace_res["me"]["pending_weekly_pace"], 20)
+        self.assertEqual(pace_res["me"]["gold_accelerated_weeks_left"], 1)
+
+        # 完成第 1 週（10字）自動升格為 20字，再完成該週（20字）7 天後消耗金會員 1 週加速額度並自動回到 10 字
+        for d in range(1, 8):
+            r_w1 = server.complete_unit(
+                server.UnitCompletionPayload(session_id=f"g_w1_d{d}", day_key=f"gov_real-p10-w1-d{d}", track="gov_real", week=1, day=d, pace=10, accuracy=90, xp=0, duration_sec=40),
+                uid=uid,
+            )
+        self.assertTrue(r_w1["week_completed"])
+        self.assertEqual(r_w1["pace_promoted_to"], 20)
+
+        for d in range(1, 8):
+            r_w2 = server.complete_unit(
+                server.UnitCompletionPayload(session_id=f"g_w2_d{d}", day_key=f"gov_real-p20-w2-d{d}", track="gov_real", week=2, day=d, pace=20, accuracy=90, xp=0, duration_sec=40),
+                uid=uid,
+            )
+        self.assertTrue(r_w2["gold_week_quota_used"])
+        self.assertEqual(r_w2["pace_promoted_to"], 10)
+        with self.assertRaises(server.HTTPException) as ctx4:
+            server.api_set_pace(server.SetPacePayload(pace=20), uid=uid)
+        self.assertEqual(ctx4.exception.status_code, 403)
 
     def test_server_side_xp_anti_tamper_and_idempotency(self):
         uid = "usr_xp_guard_01"
@@ -372,12 +393,13 @@ class LexiPulseCoreTests(unittest.TestCase):
             server.api_claim_weekly_echo(server.WeeklyEchoClaimPayload(track="gov_real", week=1, pace=10), uid=uid)
 
         for d in range(5, 8):
-            server.complete_unit(
+            last_res = server.complete_unit(
                 server.UnitCompletionPayload(
                     session_id=f"ses_dim_{d}", day_key=f"gov_real-p10-w1-d{d}", track="gov_real", week=1, day=d, pace=10, accuracy=95, xp=0, duration_sec=60
                 ),
                 uid=uid,
             )
+        self.assertTrue(last_res["week_completed"])
         echo_res = server.api_claim_weekly_echo(server.WeeklyEchoClaimPayload(track="gov_real", week=1, pace=10), uid=uid)
         self.assertEqual(echo_res["xp_gained"], 60)
         self.assertGreaterEqual(echo_res["points_gained"], 30)

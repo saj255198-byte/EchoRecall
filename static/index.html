@@ -252,8 +252,8 @@
       <div class="w-10 h-1 bg-stone-300 rounded-full mx-auto sm:hidden"></div>
       <div class="flex items-center justify-between border-b border-slate-100 pb-3">
         <div>
-          <h3 class="font-serif text-lg font-bold text-stone-900">調整每週練習單字量</h3>
-          <p class="text-xs text-stone-500 mt-0.5">各方案的每週進度表獨立保存，單字記憶狀態完全共用不遺失。</p>
+          <h3 class="font-serif text-lg font-bold text-stone-900">調整每週期單字量</h3>
+          <p class="text-xs text-stone-500 mt-0.5">每個週期包含 7 關聽說讀寫；切換後將於下個週期生效（練完本週期 7 關即切換，不必等滿七天）。</p>
         </div>
         <button type="button" onclick="app.closePaceSheet()" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-stone-500 font-bold text-lg" aria-label="關閉">✕</button>
       </div>
@@ -546,8 +546,8 @@
           <p class="text-xs text-stone-600 leading-relaxed">每天完成 1 個單元即可延續連勝；若手感正熱，完成第 2～3 個單元可獲得額外加碼獎勵。超過 3 個單元後獎勵會大幅遞減，並提醒你讓大腦好好休息——每天持續一點點，比單日苦讀更能形成長期記憶。</p>
         </div>
         <div class="editorial-card rounded-2xl p-4 space-y-1.5">
-          <div class="text-sm font-bold text-[#1E5B47]">3. 每週字數下週生效 ＋ 難度自動調校</div>
-          <p class="text-xs text-stone-600 leading-relaxed">調整每週 10 / 20 / 30 字會從「下週」生效，本週進度不會歸零。系統初始會以均衡步調陪你暖身，滿一週後自動依據你的作答表現微調題目強度，不需要自己傷腦筋設定。</p>
+          <div class="text-sm font-bold text-[#1E5B47]">3. 單字量「下個週期」生效 ＋ 難度自動調校</div>
+          <p class="text-xs text-stone-600 leading-relaxed">調整單週期 10 / 20 / 30 字會於「下個週期」生效（不需要等滿七天，只要練完本週期 7 關就會立刻自動切換），本週期進度不會歸零。系統初始以均衡步調陪你暖身，滿 7 個鍛鍊日後自動依據你的表現微調題目強度。</p>
         </div>
         <div class="editorial-card rounded-2xl p-4 space-y-1.5">
           <div class="text-sm font-bold text-[#1E5B47]">4. 連勝日曆、休息券與會員權益</div>
@@ -920,8 +920,8 @@
     </div>
   </div>
 
-  <script src="/static/js/speech.js?v=20261221_4"></script>
-  <script src="/static/js/app.js?v=20261221_4"></script>
+  <script src="/static/js/speech.js?v=20261222_6"></script>
+  <script src="/static/js/app.js?v=20261222_6"></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {

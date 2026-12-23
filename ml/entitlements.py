@@ -66,9 +66,13 @@ def resolve_tier(profile: Dict[str, Any], now: Optional[datetime] = None) -> str
     return TIER_SILVER
 
 
-def allowed_paces(tier: str) -> List[int]:
-    if tier in (TIER_GOLD, TIER_PLATINUM):
+def allowed_paces(tier: str, gold_accelerated_weeks_left: Optional[int] = None) -> List[int]:
+    if tier == TIER_PLATINUM:
         return [10, 20, 30]
+    if tier == TIER_GOLD:
+        if gold_accelerated_weeks_left is None or int(gold_accelerated_weeks_left) > 0:
+            return [10, 20, 30]
+        return [10]
     return [10]
 
 
@@ -87,9 +91,9 @@ def can_download_certificate(tier: str) -> bool:
     return tier == TIER_PLATINUM
 
 
-def effective_pace(requested_pace: int, tier: str) -> int:
-    """若會員到期導致原先 pace 超出權限，自動降回允許範圍（不刪進度）。"""
-    paces = allowed_paces(tier)
+def effective_pace(requested_pace: int, tier: str, gold_accelerated_weeks_left: Optional[int] = None) -> int:
+    """若會員到期或金會員 1 週加速額度已用畢，自動降回允許範圍（不刪進度）。"""
+    paces = allowed_paces(tier, gold_accelerated_weeks_left)
     if requested_pace in paces:
         return requested_pace
     return paces[0]
@@ -104,22 +108,26 @@ def effective_strategy(requested_strategy: str, tier: str) -> str:
 
 def build_entitlements_view(profile: Dict[str, Any], now: Optional[datetime] = None) -> Dict[str, Any]:
     tier = resolve_tier(profile, now)
+    gold_weeks_raw = profile.get("gold_accelerated_weeks_left")
+    gold_weeks_left = int(gold_weeks_raw) if gold_weeks_raw is not None else (1 if tier == TIER_GOLD else 0)
     stored_pace = int(profile.get("weekly_pace") or 10)
-    active_pace = effective_pace(stored_pace, tier)
+    active_pace = effective_pace(stored_pace, tier, gold_weeks_left)
     pending_raw = profile.get("pending_weekly_pace")
     pending_pace = int(pending_raw) if pending_raw else None
-    if pending_pace and pending_pace not in allowed_paces(tier):
+    avail_paces = allowed_paces(tier, gold_weeks_left)
+    if pending_pace and pending_pace not in avail_paces:
         pending_pace = None
     return {
         "tier": tier,
         "tier_label": TIER_LABELS.get(tier, "銀"),
         "gold_until": profile.get("gold_until"),
+        "gold_accelerated_weeks_left": gold_weeks_left if tier == TIER_GOLD else 0,
         "platinum_until": profile.get("platinum_until"),
         "weekly_pace": active_pace,
         "pending_weekly_pace": pending_pace,
         "stored_weekly_pace": stored_pace,
         "pace_downgraded": active_pace != stored_pace,
-        "allowed_paces": allowed_paces(tier),
+        "allowed_paces": avail_paces,
         "allowed_strategies": allowed_strategies(tier),
         "can_use_azure": can_use_azure(tier),
         "can_download_certificate": can_download_certificate(tier),

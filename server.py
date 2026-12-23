@@ -53,6 +53,7 @@ from ml.database import (
     init_db,
     insert_review_log,
     load_vocab_datasets,
+    maybe_promote_pending_pace,
     record_unit_completion,
     redeem_gold_week,
     reset_user_data,
@@ -580,23 +581,34 @@ def api_set_pace(
 ):
     profile = get_or_create_profile(uid)
     tier = resolve_tier(profile)
-    if payload.pace not in allowed_paces(tier):
+    gold_left = int(profile.get("gold_accelerated_weeks_left") or 0) if tier == "gold" else None
+    avail = allowed_paces(tier, gold_left)
+    if payload.pace not in avail:
+        msg = (
+            "本次點數兌換的金會員 1 週加速體驗已完成，升級白金會員即可每週不限週次使用 20／30 字！"
+            if tier == "gold"
+            else f"每週 {payload.pace} 字需金會員或白金會員才可啟用，目前銀會員預設每週 10 字。"
+        )
         raise HTTPException(
             status_code=403,
             detail={
                 "code": "PACE_LOCKED",
-                "message": f"每週 {payload.pace} 字需金會員或白金會員才可啟用，目前銀會員預設每週 10 字。",
-                "allowed_paces": allowed_paces(tier),
+                "message": msg,
+                "allowed_paces": avail,
             },
         )
     updated = set_user_pace(uid, payload.pace)
+    promoted = maybe_promote_pending_pace(uid)
+    if promoted:
+        updated = get_or_create_profile(uid)
     ent = build_entitlements_view(updated)
     ent["points_balance"] = get_points_balance(uid)
-    msg = (
-        f"已預約下週調整為每週 {payload.pace} 字（本週維持 {ent['weekly_pace']} 字，進度不會歸零）"
-        if ent.get("pending_weekly_pace")
-        else f"下週將維持每週 {ent['weekly_pace']} 字"
-    )
+    if promoted:
+        msg = f"偵測到您已完成上個週期，已立即為您切換為每週期 {promoted} 字！"
+    elif ent.get("pending_weekly_pace"):
+        msg = f"已預約下個週期改為 {payload.pace} 字（本週期維持 {ent['weekly_pace']} 字不歸零，練完本週期 7 關即自動切換）"
+    else:
+        msg = f"下個週期將維持每週期 {ent['weekly_pace']} 字"
     return {"status": "ok", "message": msg, "me": ent}
 
 
@@ -736,7 +748,7 @@ def api_dev_set_tier(
         conn.execute("UPDATE user_profile SET gold_until = NULL, platinum_until = NULL, platinum_source = NULL WHERE user_id = ?", (uid,))
     elif payload.tier == "gold":
         until = (now + timedelta(days=7)).isoformat()
-        conn.execute("UPDATE user_profile SET gold_until = ?, platinum_until = NULL, platinum_source = NULL WHERE user_id = ?", (until, uid))
+        conn.execute("UPDATE user_profile SET gold_until = ?, gold_accelerated_weeks_left = 1, platinum_until = NULL, platinum_source = NULL WHERE user_id = ?", (until, uid))
     else:
         until = (now + timedelta(days=365)).isoformat()
         conn.execute("UPDATE user_profile SET platinum_until = ?, platinum_source = 'dev_test' WHERE user_id = ?", (until, uid))
@@ -769,7 +781,7 @@ def api_admin_activate_tier(
         conn.execute("UPDATE user_profile SET gold_until = NULL, platinum_until = NULL, platinum_source = NULL WHERE user_id = ?", (uid,))
     elif payload.tier == "gold":
         until = (now + timedelta(days=7)).isoformat()
-        conn.execute("UPDATE user_profile SET gold_until = ?, platinum_until = NULL, platinum_source = NULL WHERE user_id = ?", (until, uid))
+        conn.execute("UPDATE user_profile SET gold_until = ?, gold_accelerated_weeks_left = 1, platinum_until = NULL, platinum_source = NULL WHERE user_id = ?", (until, uid))
     else:
         until = (now + timedelta(days=365)).isoformat()
         conn.execute("UPDATE user_profile SET platinum_until = ?, platinum_source = 'admin_key' WHERE user_id = ?", (until, uid))
@@ -786,6 +798,7 @@ def api_admin_activate_tier(
 @app.get("/api/bootstrap")
 def get_bootstrap(uid: str = Depends(require_user_id)):
     engine = get_user_engine(uid)
+    maybe_promote_pending_pace(uid)
     profile = get_or_create_profile(uid)
     me = build_entitlements_view(profile)
     me["user_id"] = uid
@@ -993,7 +1006,7 @@ def get_adaptive_plan(
         diagnostic_reason = (
             f"AI 診斷動態調題：偵測「{weak_names}」較需強化"
             + (f"（{acc_desc}）" if acc_desc else "")
-            + f"，已依記憶保留率重排題型，並從題庫池混入 {len(bonus_words)} 題跨週加強字。"
+            + "，已依記憶保留率為您重排本週單字的練習題型。"
         )
     else:
         diagnostic_reason = (
@@ -1294,6 +1307,9 @@ def complete_unit(
         "reward_tier": res.get("reward_tier", "daily_goal"),
         "rest_reminder": res.get("rest_reminder", False),
         "pacing_note": res.get("pacing_note", ""),
+        "week_completed": res.get("week_completed", False),
+        "pace_promoted_to": res.get("pace_promoted_to"),
+        "gold_week_quota_used": res.get("gold_week_quota_used", False),
         "already_settled": res["already_settled"],
         "progress": res["progress"],
     }

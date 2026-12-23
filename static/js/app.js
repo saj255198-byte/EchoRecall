@@ -248,9 +248,25 @@
       const uidEl = document.getElementById('anonSessionLabel');
       if (uidEl) uidEl.innerText = `學習檔案編號：${this.userId}`;
 
+      if (!this._didAutoSelectWeek) {
+        this._didAutoSelectWeek = true;
+        this.currentWeek = this.findFirstIncompleteWeek();
+      }
       this.renderTopMetrics();
       this.renderStudyDashboard();
       this.scheduleDailyReminderTimer();
+    }
+
+    findFirstIncompleteWeek(trackId = this.currentTrackId) {
+      const total = this.getTotalWeeks(trackId);
+      for (let w = 1; w <= total; w++) {
+        let done = 0;
+        for (let d = 1; d <= 7; d++) {
+          if (this.getCompletedDayRecord(d, w, trackId)) done++;
+        }
+        if (done < 7) return w;
+      }
+      return total;
     }
 
     async resetDemoSession() {
@@ -269,21 +285,53 @@
     }
 
     getCurrentTrack() { return this.tracks[this.currentTrackId] || Object.values(this.tracks)[0]; }
-    getTotalWeeks(trackId = this.currentTrackId) {
+    getCompletedDayRecord(dayNum, week = this.currentWeek, trackId = this.currentTrackId) {
+      const map = this.progress?.completed_days || {};
+      const curPaceKey = `${trackId}-p${this.me?.weekly_pace || 10}-w${week}-d${dayNum}`;
+      if (map[curPaceKey]) return map[curPaceKey];
+      for (const [k, rec] of Object.entries(map)) {
+        if (rec && rec.track === trackId && Number(rec.week) === Number(week) && Number(rec.day) === Number(dayNum)) {
+          return rec;
+        }
+        if (new RegExp(`^${trackId}-(?:p\\d+-)?w${week}-d${dayNum}$`).test(k)) {
+          return rec;
+        }
+      }
+      return null;
+    }
+    getWeekEffectivePace(week = this.currentWeek, trackId = this.currentTrackId) {
+      for (let d = 1; d <= 7; d++) {
+        const rec = this.getCompletedDayRecord(d, week, trackId);
+        if (rec && rec.pace) return Number(rec.pace);
+      }
+      return Number(this.me?.weekly_pace || this.getCurrentTrack()?.wordsPerWeek || 10);
+    }
+    getWeekSchedule(trackId = this.currentTrackId) {
       const t = this.tracks[trackId];
-      return t ? Math.max(1, Math.ceil(t.words.length / (t.wordsPerWeek || 20))) : 1;
+      if (!t || !t.words.length) return [];
+      const schedule = [];
+      let offset = 0;
+      let w = 1;
+      while (offset < t.words.length && w <= 50) {
+        const per = Math.max(1, this.getWeekEffectivePace(w, trackId));
+        schedule.push({ week: w, pace: per, words: t.words.slice(offset, offset + per) });
+        offset += per;
+        w++;
+      }
+      return schedule;
+    }
+    getTotalWeeks(trackId = this.currentTrackId) {
+      return Math.max(1, this.getWeekSchedule(trackId).length);
     }
     getWeekWords(week = this.currentWeek, trackId = this.currentTrackId) {
-      const t = this.tracks[trackId];
-      if (!t) return [];
-      const per = t.wordsPerWeek || 20;
-      return t.words.slice((week - 1) * per, week * per);
+      const entry = this.getWeekSchedule(trackId).find(item => item.week === Number(week));
+      return entry ? entry.words : [];
     }
     getDayKey(dayNum, week = this.currentWeek, trackId = this.currentTrackId) {
-      const pace = this.me?.weekly_pace || this.getCurrentTrack()?.wordsPerWeek || 10;
+      const pace = this.getWeekEffectivePace(week, trackId);
       return `${trackId}-p${pace}-w${week}-d${dayNum}`;
     }
-    isDayCompleted(dayNum) { return Boolean(this.progress.completed_days?.[this.getDayKey(dayNum)]); }
+    isDayCompleted(dayNum) { return Boolean(this.getCompletedDayRecord(dayNum, this.currentWeek, this.currentTrackId)); }
     getRecommendedDay() { for (let d = 1; d <= 7; d++) if (!this.isDayCompleted(d)) return d; return 7; }
     shuffleArray(arr) {
       const copy = [...arr];
@@ -364,10 +412,10 @@
       const curPace = Number(me.weekly_pace || 10);
       const pendingPace = me.pending_weekly_pace ? Number(me.pending_weekly_pace) : null;
       const hasPendingPace = pendingPace && pendingPace !== curPace;
-      setTxt('studyPaceBtnLabel', hasPendingPace ? `${curPace}→${pendingPace}字` : `${curPace}字/週`);
+      setTxt('studyPaceBtnLabel', hasPendingPace ? `${curPace}→${pendingPace}字` : `${curPace}字/週期`);
       setTxt('heroPaceSummary', hasPendingPace
-        ? `本週 ${curPace} 字（下週起改為 ${pendingPace} 字）`
-        : `每週 ${curPace} 字 · 聽說讀寫循環`);
+        ? `本週期 ${curPace} 字（下個週期改為 ${pendingPace} 字）`
+        : `每週期 ${curPace} 字 · 聽說讀寫循環`);
       const blindBtn = document.getElementById('btnWeekBlindTest');
       if (blindBtn) blindBtn.innerText = `${me.weekly_pace || 10}字盲測`;
       const lexWeekBtn = document.getElementById('lexTab_currentWeek');
@@ -446,7 +494,7 @@
       for (let w = 1; w <= this.getTotalWeeks(); w++) {
         const active = w === this.currentWeek;
         let wDone = 0;
-        for (let d = 1; d <= 7; d++) if (this.progress.completed_days?.[this.getDayKey(d, w)]) wDone++;
+        for (let d = 1; d <= 7; d++) if (this.getCompletedDayRecord(d, w)) wDone++;
         wHtml += `<button onclick="app.selectWeek(${w})" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition border shrink-0 ${
           active ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-600 border-slate-200 hover:border-indigo-300'
         }">Week ${w} · ${wDone}/7</button>`;
@@ -496,7 +544,7 @@
 
       // 溫暖人性化鼓勵橫幅（依今日鍛鍊量、連勝與本週進度給予情緒價值與適度休息提醒）
       const coachBanner = document.getElementById('studyCoachBanner');
-      const pace = Number(this.me?.weekly_pace || 10);
+      const pace = this.getWeekEffectivePace(this.currentWeek, this.currentTrackId);
       const echoKey = `${this.currentTrackId}:p${pace}:w${this.currentWeek}`;
       const echoClaimed = (this.progress.claimed_echo_weeks || []).includes(echoKey);
       const todayUnits = Number(this.progress.today_units || 0);
@@ -582,7 +630,7 @@
       const nodesHtml = WEEKLY_DAYS.map((d, idx) => {
         const done = this.isDayCompleted(d.day);
         const rec = d.day === recDay && !done;
-        const record = this.progress.completed_days?.[this.getDayKey(d.day)];
+        const record = this.getCompletedDayRecord(d.day, this.currentWeek, this.currentTrackId);
         const offset = waveOffsets[idx] || 0;
         const pills = d.skills.map(s => `<span class="px-1.5 py-0.5 rounded border text-[10px] font-semibold ${SKILL_PILL[s]}">${s}</span>`).join('');
         const circleCls = done
@@ -644,7 +692,7 @@
 
     async claimWeeklyEcho() {
       try {
-        const pace = Number(this.me?.weekly_pace || 10);
+        const pace = this.getWeekEffectivePace(this.currentWeek, this.currentTrackId);
         const res = await this.apiFetch('/api/rewards/weekly-echo', {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ track: this.currentTrackId, week: this.currentWeek, pace })
@@ -660,7 +708,23 @@
       }
     }
 
-    async startWeeklyDay(dayNum) {
+    async startWeeklyDay(dayNum, bypassBingeGuard = false) {
+      const todayKey = this.progress?.today_date || new Date().toISOString().slice(0, 10);
+      const todayUnits = Number(this.progress?.today_units || 0);
+      let weekDone = 0;
+      for (let d = 1; d <= 7; d++) if (this.isDayCompleted(d)) weekDone++;
+      // 軟性記憶保護：同一天內已練完一整週（>= 7 單元）且正要開啟全新一週時，給一次溫馨提醒但保留衝刺選擇權
+      if (!bypassBingeGuard && todayUnits >= 7 && weekDone === 0 && this._bingeAckDate !== todayKey) {
+        this.showConfirm(
+          '🧠 記憶教練溫馨提醒',
+          '您今天已經完成一整週的進度了！一次吸收過多新字容易互相干擾，建議明天睡一覺再開啟新週次記憶效果最好。若您正在考前衝刺，也可以繼續挑戰下一週。',
+          () => {
+            this._bingeAckDate = todayKey;
+            this.startWeeklyDay(dayNum, true);
+          }
+        );
+        return;
+      }
       soundFx.playPop();
       const weekWords = this.getWeekWords();
       if (weekWords.length === 0) return;
@@ -757,7 +821,6 @@
           queue.push({ mode: 'match_pairs', wordObj: shuffled[0], pairWords: shuffled.slice(0, 6) });
           queue.push({ mode: 'match_pairs', wordObj: shuffled[6] || shuffled[0], pairWords: shuffled.slice(6, 12).length >= 4 ? shuffled.slice(6, 12) : shuffled.slice(0, 6) });
         }
-        bonusWords.slice(0, 2).forEach(w => queue.push({ mode: pickBonusMode(w, 'en_to_zh'), wordObj: w, isMlScheduled: true }));
         return queue;
       }
       if (dayNum === 2) {
@@ -766,45 +829,39 @@
           const mode = (i % 4 === 3 && overrides[w.id]) ? overrides[w.id] : baseMode;
           queue.push({ mode, wordObj: w });
         });
-        const dialoguePool = [...weekDialogues.slice(0, 2), ...otherTrackDialogues.slice(0, 1)];
+        const dialoguePool = weekDialogues.length > 0 ? weekDialogues.slice(0, 2) : otherTrackDialogues.slice(0, 1);
         dialoguePool.forEach(dlg => {
           queue.push({ mode: 'listening_dialogue', dialogueObj: dlg, wordObj: wordById[dlg.word_id] || shuffled[0] });
         });
-        bonusWords.slice(0, 2).forEach(w => queue.push({ mode: pickBonusMode(w, 'listen_pick'), wordObj: w, isMlScheduled: true }));
         return this.shuffleArray(queue);
       }
       if (dayNum === 3) {
         shuffled.slice(0, half).forEach(w => queue.push({ mode: 'speak_word', wordObj: w }));
         shuffled.slice(half).forEach(w => queue.push({ mode: 'speak_sentence', wordObj: w }));
-        bonusWords.slice(0, 2).forEach((w, idx) => queue.push({ mode: idx % 2 === 0 ? 'speak_word' : 'speak_sentence', wordObj: w, isMlScheduled: true }));
         return queue;
       }
       if (dayNum === 4) {
         shuffled.slice(0, half).forEach((w, i) => queue.push({ mode: (i % 3 === 2 && overrides[w.id]) ? overrides[w.id] : 'letter_scramble', wordObj: w }));
         shuffled.slice(half).forEach((w, i) => queue.push({ mode: (i % 3 === 2 && overrides[w.id]) ? overrides[w.id] : 'dictation_spell', wordObj: w }));
-        bonusWords.slice(0, 2).forEach(w => queue.push({ mode: pickBonusMode(w, 'dictation_spell'), wordObj: w, isMlScheduled: true }));
         return queue;
       }
       if (dayNum === 5) {
         shuffled.slice(0, half).forEach((w, i) => queue.push({ mode: (i % 3 === 2 && overrides[w.id]) ? overrides[w.id] : 'sentence_cloze', wordObj: w }));
         shuffled.slice(half).forEach((w, i) => queue.push({ mode: (i % 3 === 2 && overrides[w.id]) ? overrides[w.id] : 'sentence_builder', wordObj: w }));
-        bonusWords.slice(0, 2).forEach(w => queue.push({ mode: pickBonusMode(w, 'sentence_cloze'), wordObj: w, isMlScheduled: true }));
         return queue;
       }
       if (dayNum === 6) {
         shuffled.slice(0, half).forEach((w, i) => queue.push({ mode: (i % 3 === 2 && overrides[w.id]) ? overrides[w.id] : 'blind_recall', wordObj: w }));
         shuffled.slice(half).forEach((w, i) => queue.push({ mode: (i % 3 === 2 && overrides[w.id]) ? overrides[w.id] : 'mini_write', wordObj: w }));
-        bonusWords.slice(0, 2).forEach(w => queue.push({ mode: pickBonusMode(w, 'blind_recall'), wordObj: w, isMlScheduled: true }));
         return queue;
       }
+      // Day 7 總複習：嚴格限縮於本週已學單字，不混入未學過的跨週新字
       const bossModes = ['listen_pick', 'speak_word', 'dictation_spell', 'sentence_cloze', 'en_clue_pick', 'speak_sentence', 'letter_scramble', 'sentence_builder', 'blind_recall', 'mini_write', 'zh_to_en', 'listen_sentence_pick'];
       shuffled.forEach((w, i) => queue.push({ mode: overrides[w.id] || bossModes[i % bossModes.length], wordObj: w }));
-      const bossDialoguePool = [...weekDialogues, ...otherTrackDialogues];
-      if (bossDialoguePool.length > 0) {
-        const dlg = bossDialoguePool[0];
+      if (weekDialogues.length > 0) {
+        const dlg = weekDialogues[0];
         queue.push({ mode: 'listening_dialogue', dialogueObj: dlg, wordObj: wordById[dlg.word_id] || shuffled[0] });
       }
-      bonusWords.slice(0, 4).forEach((w, i) => queue.push({ mode: pickBonusMode(w, i % 2 === 0 ? 'sentence_cloze' : 'listen_pick'), wordObj: w, isMlScheduled: true }));
       return this.shuffleArray(queue);
     }
 
@@ -1414,12 +1471,8 @@
           <input id="miniWriteInput" type="text" autocomplete="off" spellcheck="false"
             oninput="document.getElementById('btnCheckAnswer').disabled = this.value.trim().length < 2"
             onkeydown="if(event.key==='Enter' && !document.getElementById('btnCheckAnswer').disabled) app.checkCurrentAnswer();"
-            placeholder="請直接輸入填入空格的英文單字（含正確詞形變化）..."
-            class="w-full p-4 rounded-xl border border-slate-300 focus:border-indigo-600 focus:outline-none text-lg font-mono text-slate-900 bg-white">
-          <div class="flex justify-between text-xs text-slate-400">
-            <span>無字母數與首尾提示 · 須精確符合句中詞形（按 Enter 送出）</span>
-            <span>字根提示：${escapeHtml(w.pos)}</span>
-          </div>
+            placeholder="輸入單字（留意時態／詞形）"
+            class="w-full p-3.5 rounded-xl border border-slate-300 focus:border-indigo-600 focus:outline-none text-base font-mono text-slate-900 bg-white">
         </div>`;
       setTimeout(() => document.getElementById('miniWriteInput')?.focus(), 100);
     }
@@ -1706,6 +1759,16 @@
         else this._lastPointsGained = 0;
         if (navigator.vibrate) navigator.vibrate([20, 40, 25]);
         await this.fetchBootstrap();
+        if (lastSettleRes?.week_completed) {
+          const nextW = Math.min(this.getTotalWeeks(), (this.activeSession?.week || this.currentWeek) + 1);
+          this.currentWeek = nextW;
+          const promoMsg = lastSettleRes.gold_week_quota_used
+            ? `🎉 本週 7 天全通關！本次金會員的 1 週加速體驗已完成，第 ${nextW} 週將自動回到免費每週 10 字（升級白金可不限週次衝刺）。`
+            : lastSettleRes.pace_promoted_to
+              ? `🎉 本週 7 天全通關！已自動進入第 ${nextW} 週，並套用您預約的每週 ${lastSettleRes.pace_promoted_to} 字方案！`
+              : `🎉 本週 7 天全通關！已自動為您開啟第 ${nextW} 週鍛鍊！`;
+          this.showToast(promoMsg, 'success');
+        }
       } catch (e) {}
 
       const pacingEl = document.getElementById('victoryPacingNote');
@@ -1970,19 +2033,19 @@
       const curPace = Number(me.weekly_pace || 10);
       const pendingPace = me.pending_weekly_pace ? Number(me.pending_weekly_pace) : null;
       const options = [
-        { pace: 10, title: '每週 10 字 · 輕鬆節奏', desc: '約 10 分鐘／日，免費銀會員即可完整使用' },
-        { pace: 20, title: '每週 20 字 · 進階加速', desc: '自動拆分 2 節（每節 ≤ 16 題），金／白金會員專享' },
-        { pace: 30, title: '每週 30 字 · 衝刺考期', desc: '自動拆分多節訓練，快速累積詞彙量，金／白金會員專享' }
+        { pace: 10, title: '每週期 10 字 · 輕鬆節奏', desc: '約 10 分鐘／關，免費銀會員即可完整使用' },
+        { pace: 20, title: '每週期 20 字 · 進階加速', desc: '自動拆分 2 節（每節 ≤ 16 題），金／白金會員專享' },
+        { pace: 30, title: '每週期 30 字 · 衝刺考期', desc: '自動拆分多節訓練，快速累積詞彙量，金／白金會員專享' }
       ];
       const notice = `
         <div class="rounded-xl bg-[#ECF5F1] border border-[#B7D7CA] px-3 py-2.5 text-xs text-[#174939] leading-relaxed">
-          💡 切換每週單字量會於<strong>下週生效</strong>，本週進度完全保留不歸零；本週結束前可隨時重新調整。
+          💡 切換字數將於<strong>下個週期生效</strong>（不必等滿 7 天，只要練完本週期 7 關就會自動切換！本週期進度完全保留不歸零）。
         </div>`;
       list.innerHTML = notice + options.map(opt => {
         const allowed = (me.allowed_paces || [10]).includes(opt.pace);
         const isCurrent = curPace === opt.pace;
         const isPending = pendingPace === opt.pace && pendingPace !== curPace;
-        const badgeText = isPending ? '已預約下週' : isCurrent ? (pendingPace ? '本週使用中' : '使用中') : allowed ? '預約下週' : '🔒 金/白金';
+        const badgeText = isPending ? '已預約下週期' : isCurrent ? (pendingPace ? '本週期使用中' : '使用中') : allowed ? '預約下週期' : '🔒 金/白金';
         const badgeCls = isPending
           ? 'bg-[#C45733] text-white'
           : isCurrent ? 'bg-[#1E5B47] text-white'
@@ -2019,10 +2082,11 @@
           body: JSON.stringify({ pace })
         });
         if (res.me) this.me = res.me;
+        await this.fetchBootstrap();
         this.renderTopMetrics();
         if (this.currentScreen === 'profile') await this.loadAndRenderProfile();
         soundFx.playCorrect();
-        this.showToast(res.message || `已預約下週改為每週 ${pace} 字，本週進度不受影響！`, 'success');
+        this.showToast(res.message || `已預約下個週期改為 ${pace} 字，練完本週期 7 關即自動切換！`, 'success');
       } catch (err) {
         this.showToast(err.message || '調整失敗', 'error');
       }
@@ -2047,7 +2111,9 @@
         if (me.tier === 'platinum' && me.platinum_until) {
           setTxt('profileTierExpiry', `白金效期至 ${me.platinum_until.slice(0, 10)} · 已解鎖 10/20/30 字、魔鬼模式與 Azure 評分`);
         } else if (me.tier === 'gold' && me.gold_until) {
-          setTxt('profileTierExpiry', `金會員效期至 ${me.gold_until.slice(0, 10)} · 已解鎖 10/20/30 字與魔鬼模式`);
+          const leftW = Number(me.gold_accelerated_weeks_left || 0);
+          const quotaTxt = leftW > 0 ? `剩餘 ${leftW} 週次 20／30 字加速體驗` : '本次 1 週加速體驗已完成（升級白金可不限週次）';
+          setTxt('profileTierExpiry', `金會員效期至 ${me.gold_until.slice(0, 10)} · ${quotaTxt}`);
         } else {
           setTxt('profileTierExpiry', '無期限 · 免費享有完整 7 天聽說讀寫與 AI 記憶排程');
         }
@@ -2151,7 +2217,7 @@
     async redeemGoldMember(weeks = 1) {
       this.showConfirm(
         `以 ${weeks * 250} 點兌換 ${weeks} 週（7 天）金會員？`,
-        '兌換後即刻生效 7 天，可預約下週 20／30 字方案（每 30 天限兌換 1 週；Azure 發音評分為白金專屬）。',
+        '兌換後 7 天內享 1 個完整週次的 20／30 字加速體驗（完成該週後下週自動回到 10 字；每 30 天限兌換 1 週；Azure 發音評分為白金專屬）。',
         async () => {
           try {
             const res = await this.apiFetch('/api/rewards/redeem', {

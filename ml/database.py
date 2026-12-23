@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from ml.entitlements import (
     ECON_CONFIG,
     TIER_PLATINUM,
+    allowed_paces,
     levelup_points_reward,
     resolve_tier,
 )
@@ -264,6 +265,16 @@ def _run_migrations(conn: sqlite3.Connection) -> None:
             conn.execute("UPDATE points_ledger SET expires_at = ? WHERE id = ?", (exp_iso, pr["id"]))
         conn.execute(
             "INSERT OR IGNORE INTO schema_version (version, applied_at) VALUES (5, ?)",
+            (now_iso,),
+        )
+
+    if current_v < 6:
+        now_iso = utc_now_iso()
+        up_cols = [r["name"] for r in conn.execute("PRAGMA table_info(user_profile)").fetchall()]
+        if "gold_accelerated_weeks_left" not in up_cols:
+            conn.execute("ALTER TABLE user_profile ADD COLUMN gold_accelerated_weeks_left INTEGER NOT NULL DEFAULT 0")
+        conn.execute(
+            "INSERT OR IGNORE INTO schema_version (version, applied_at) VALUES (6, ?)",
             (now_iso,),
         )
 
@@ -793,8 +804,44 @@ def set_user_timezone(user_id: str, tz_name: str) -> str:
     return cleaned
 
 
+def maybe_promote_pending_pace(user_id: str) -> Optional[int]:
+    """若使用者已預約下個週期字數，且目前已完成的週期皆已達 7/7 關（沒有進行中半途的週期），立即升格為新字數。"""
+    prof = get_or_create_profile(user_id)
+    pending_pace = prof.get("pending_weekly_pace")
+    if not pending_pace:
+        return None
+    tier = resolve_tier(prof)
+    gold_left = int(prof.get("gold_accelerated_weeks_left") or 0) if tier == "gold" else None
+    if int(pending_pace) not in allowed_paces(tier, gold_left):
+        return None
+
+    cur_pace = int(prof.get("weekly_pace") or 10)
+    conn = get_conn()
+    rows = conn.execute(
+        """
+        SELECT track, week, COUNT(DISTINCT day) AS done_cnt
+        FROM completed_days
+        WHERE user_id = ? AND (pace = ? OR pace IS NULL)
+        GROUP BY track, week
+        """,
+        (user_id, cur_pace),
+    ).fetchall()
+    has_full_cycle = any(int(r["done_cnt"]) >= 7 for r in rows)
+    has_partial_cycle = any(0 < int(r["done_cnt"]) < 7 for r in rows)
+    if has_full_cycle and not has_partial_cycle:
+        conn.execute(
+            "UPDATE user_profile SET weekly_pace = ?, pending_weekly_pace = NULL WHERE user_id = ?",
+            (int(pending_pace), user_id),
+        )
+        conn.commit()
+        conn.close()
+        return int(pending_pace)
+    conn.close()
+    return None
+
+
 def set_user_pace(user_id: str, pace: int) -> Dict[str, Any]:
-    """預約下週單字量（本週維持原進度不歸零；本週結束前可隨時更改下週字數）。"""
+    """預約下個週期單字量（本週期維持原進度不歸零；完成本週期 7 關後即自動切換）。"""
     prof = get_or_create_profile(user_id)
     current_pace = int(prof.get("weekly_pace") or 10)
     pending_val = None if int(pace) == current_pace else int(pace)
@@ -1035,6 +1082,9 @@ def settle_practice_session(
         (sid, user_id, day_key, int(part_no), now_iso, int(awarded_xp)),
     )
 
+    week_completed = False
+    pace_promoted_to: Optional[int] = None
+    gold_week_quota_used = False
     if day_key and int(part_no) >= max(1, int(total_parts)):
         conn.execute(
             """
@@ -1049,6 +1099,36 @@ def settle_practice_session(
             """,
             (user_id, day_key, track, week, day, today, accuracy, awarded_xp, duration_sec, int(pace)),
         )
+        done_rows = conn.execute(
+            """
+            SELECT DISTINCT day FROM completed_days
+            WHERE user_id = ? AND track = ? AND week = ? AND (pace = ? OR pace IS NULL)
+            """,
+            (user_id, track, int(week), int(pace)),
+        ).fetchall()
+        if len(done_rows) >= 7:
+            week_completed = True
+            tier = resolve_tier(profile)
+            gold_left = int(profile.get("gold_accelerated_weeks_left") or 0)
+            # 若金會員剛完成一整個 20/30 字加速週次，消耗本次 1 週體驗額度並於下週自動回到 10 字（白金會員不限週次）
+            if tier == "gold" and int(pace) >= 20 and gold_left > 0:
+                new_left = max(0, gold_left - 1)
+                conn.execute(
+                    "UPDATE user_profile SET gold_accelerated_weeks_left = ?, weekly_pace = ?, pending_weekly_pace = NULL WHERE user_id = ?",
+                    (new_left, 10 if new_left == 0 else int(pace), user_id),
+                )
+                if new_left == 0:
+                    gold_week_quota_used = True
+                    pace_promoted_to = 10
+            else:
+                pending_pace = profile.get("pending_weekly_pace")
+                if pending_pace:
+                    if int(pending_pace) in allowed_paces(tier, gold_left):
+                        conn.execute(
+                            "UPDATE user_profile SET weekly_pace = ?, pending_weekly_pace = NULL WHERE user_id = ?",
+                            (int(pending_pace), user_id),
+                        )
+                        pace_promoted_to = int(pending_pace)
 
     conn.execute(
         """
@@ -1078,6 +1158,9 @@ def settle_practice_session(
         "reward_tier": reward_tier,
         "rest_reminder": rest_reminder,
         "pacing_note": pacing_note,
+        "week_completed": week_completed,
+        "pace_promoted_to": pace_promoted_to,
+        "gold_week_quota_used": gold_week_quota_used,
         "already_settled": False,
         "progress": progress,
     }
@@ -1192,8 +1275,8 @@ def redeem_gold_week(user_id: str, weeks: int = 1) -> Dict[str, Any]:
         (user_id, -cost, ref_key, now.isoformat()),
     )
     conn.execute(
-        "UPDATE user_profile SET gold_until = ? WHERE user_id = ?",
-        (new_gold.isoformat(), user_id),
+        "UPDATE user_profile SET gold_until = ?, gold_accelerated_weeks_left = ? WHERE user_id = ?",
+        (new_gold.isoformat(), weeks, user_id),
     )
     conn.commit()
     conn.close()
