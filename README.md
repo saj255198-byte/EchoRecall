@@ -37,3 +37,17 @@ uvicorn server:app --host 127.0.0.1 --port 8088
 ## 雲端部署（Google Cloud Run）
 
 本專案支援以容器部署至 Google Cloud Run（所有金鑰皆透過環境變數注入，程式碼內無任何硬編碼密鑰）。
+
+---
+
+## 工程與技術文件（Documentation）
+
+完整規格、架構圖與驗收測試文件請見 [文件中心（docs/README.md）](./docs/README.md)：
+
+| 文件 | 說明 |
+|---|---|
+| [01. 產品需求規格書 (PRD)](./docs/01_PRD_需求規格書.md) | 銀／金／白金權限矩陣、功能需求與 Given-When-Then 可執行驗收標準 |
+| [02. 技術規格書 (Technical Spec)](./docs/02_TECH_SPEC_技術規格書.md) | 雙模式依賴、SQLite WAL / Schema v6、8 維 ML 預測與 TF-IDF NLP 引擎、API 契約與資安設計 |
+| [03. 系統架構與資料流圖 (Architecture)](./docs/03_ARCHITECTURE_系統架構圖.md) | Cloud Run 拓撲圖、口說雙路徑分流圖、模組依賴圖、序列圖與完整 ER 圖（Mermaid） |
+| [04. QA 測試與驗收計畫 (Test Plan)](./docs/04_TEST_PLAN_QA測試與驗收計畫.md) | 16 項核心自動化測試矩陣、資安邊界測試與行動端／PWA 實機驗收檢查表 |
+| [05. 部署與維運手冊 (Runbook)](./docs/05_OPERATIONS_部署與維運手冊.md) | 環境變數、Docker / Cloud Run 部署步驟、GCS 快照災難復原與 PostgreSQL 擴展路徑 |
